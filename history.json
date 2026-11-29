@@ -17,133 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Студенты в Словакии протестуют против роста цен на жилье и военных расходов",
-      "title_en": "Студенты в Словакии вышли на митинг против роста цен на жилье и военных расходов",
-      "date": "2026-11-21",
-      "summary": "Студенты в Словакии провели митинг, критикуя власти за недостаточное финансирование образования и здравоохранения, отсутствие мер по борьбе с климатическими изменениями и рост цен на жилье. Также протест направлен против увеличения военных расходов.",
-      "category": "life",
-      "region": "Словакия",
-      "sources": [
-        "www.belta.by"
-      ],
-      "links": [
-        "https://belta.by/world/view/studenty-v-slovakii-vyshli-na-miting-protiv-rosta-tsen-na-zhilje-i-voennyh-rashodov-811975-2026/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "ad0eaaaa678b"
-    },
-    {
-      "title_ru": "В Кривом Роге число пострадавших от обстрелов выросло до 60",
-      "title_en": "У Кривому Розі кількість постраждалих через ворожі обстріли зросла до 60",
-      "date": "2026-11-21",
-      "summary": "Количество пострадавших в результате обстрелов Кривого Рога увеличилось до 60 человек. В больницах остаются 28 пострадавших.",
-      "category": "life",
-      "region": "Украина",
-      "sources": [
-        "www.ukrinform.ua"
-      ],
-      "links": [
-        "https://www.ukrinform.ua/rubric-regions/4187075-u-krivomu-rozi-kilkist-postrazdalih-cerez-vorozi-obstrili-zrosla-do-60.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "9b670eb32b65"
-    },
-    {
-      "title_ru": "Международный суд признал Мьянму виновной в геноциде рохинджа",
-      "title_en": "Myanmar committed genocide against Rohingya, ICJ rules in landmark verdict",
-      "date": "2026-11-21",
-      "summary": "Международный суд в Гааге признал Мьянму виновной в геноциде против мусульман-рохинджа. Суд установил, что единственным разумным объяснением действий военных было намерение уничтожить значительную часть рохинджа.",
-      "category": "conflicts",
-      "region": "Мьянма",
-      "sources": [
-        "asia.nikkei.com",
-        "www.presstv.ir",
-        "www.theglobeandmail.com",
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/politics/international-relations/myanmar-committed-genocide-against-rohingya-icj-rules-in-landmark-verdict",
-        "https://presstv.co.uk/Detail/2026/11/19/781113/worlds-top-court-myanmar-committed-genocide-against-rohingya-minority",
-        "https://www.theglobeandmail.com/world/article-rohingya-bangladesh-genocide-verdict-want-to-go-home-to-myanmar/",
-        "https://www.dailysabah.com/politics/turkiye-welcomes-landmark-icj-ruling-on-myanmars-rohingya-genocide/news"
-      ],
-      "is_development": true,
-      "first_reported": "2026-11-21",
-      "id": "565b598bfaf8"
-    },
-    {
-      "title_ru": "США требуют от Украины заключить мирное соглашение с Россией к январю",
-      "title_en": "US pushing Ukraine to reach peace deal with Russia before Democrats take Congress - report",
-      "date": "2026-11-21",
-      "summary": "США требуют от Украины достичь мирного соглашения с Россией к началу января 2027 года. Белый дом надеется заключить сделку до того, как демократы получат контроль над Конгрессом.",
-      "category": "svo",
-      "region": "США",
-      "sources": [
-        "www.jpost.com",
-        "tass.com"
-      ],
-      "links": [
-        "https://www.jpost.com/international/internationalrussia-ukraine-war/article-915625",
-        "https://tass.com/world/2222687"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "29344847526f"
-    },
-    {
-      "title_ru": "Власти Замбии подвергли критике за нарушения прав человека",
-      "title_en": "Zambia Church Council Voices Rights Concern",
-      "date": "2026-11-21",
-      "summary": "Совет церквей Замбии выразил обеспокоенность ростом нетерпимости и произвольными арестами в стране. Организация призвала правительство уважать свободы и права человека.",
-      "category": "politics",
-      "region": "Замбия",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/zambia-council-of-churches-arbitrary-arrests-concern/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "637c041c8374"
-    },
-    {
-      "title_ru": "Пакистан отправит первого астронавта на китайском космическом корабле",
-      "title_en": "Pakistan to send 1st astronaut on Chinese space mission",
-      "date": "2026-11-21",
-      "summary": "Пакистан готовится отправить своего первого астронавта в космос на борту китайского пилотируемого корабля. Это станет важной вехой в космической программе страны и развитии сотрудничества с Китаем.",
-      "category": "culture",
-      "region": "Пакистан",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/world/asia-pacific/pakistan-to-send-1st-astronaut-on-chinese-space-mission"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "b99b3124a7f9"
-    },
-    {
-      "title_ru": "В Новосибирске создан Центр коллективного пользования «Сибирский кольцевой источник фотонов»",
-      "title_en": "SKIF. Who draws from the source of photons?",
-      "date": "2026-11-21",
-      "summary": "В наукограде Кольцово под Новосибирском создан суперсовременный научный объект — источник синхротронного излучения. Центр коллективного пользования «Сибирский кольцевой источник фотонов» предназначен для научных исследований.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/physics/skif-kto-cherpaet-iz-istochnika-fotonov"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "dd7b5fff8976"
-    },
-    {
       "title_ru": "Китай тайно скупает ИИ-чипы, обходя ограничения США",
       "title_en": "China’s secret AI chip hunt: How its spyverse is helping firms bypass US curbs",
       "date": "2026-11-22",
@@ -212,23 +85,6 @@
       "id": "e3571fb08907"
     },
     {
-      "title_ru": "Генсек НАТО Рютте пообещал защищать «каждый дюйм» территории Польши после инцидента с ракетами",
-      "title_en": "NATO will defend 'every inch' of Polish territory after missile incident",
-      "date": "2026-11-21",
-      "summary": "Генеральный секретарь НАТО Марк Рютте заявил, что альянс будет защищать «каждый дюйм» территории Польши после обнаружения обломков двух ракет на польской территории. Он обсудил нарушения воздушного пространства с премьер-министром Польши Дональдом Туском.",
-      "category": "svo",
-      "region": "Польша",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9127196"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "3789c5015928"
-    },
-    {
       "title_ru": "Экспорт южнокорейского рамёна приблизится к 2 млрд долларов в этом году",
       "title_en": "Ramyeon exports set to approach US$2 bln this year on global popularity",
       "date": "2026-11-22",
@@ -263,23 +119,6 @@
       "id": "2d37c993eeaa"
     },
     {
-      "title_ru": "В ЮАР проходят похороны первой женщины-вице-президента Фумзиле Мламбо-Нгкуки",
-      "title_en": "Tributes pour in for Mlambo-Ngcuka",
-      "date": "2026-11-21",
-      "summary": "В ЮАР проходят похороны доктора Фумзиле Мламбо-Нгкуки, первой женщины-вице-президента страны и бывшего исполнительного директора структуры «ООН-женщины». Со всей страны и мира поступают соболезнования.",
-      "category": "politics",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-11-21-tributes-pour-in-for-mlambo-ngcuka/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "2a61c2af7a7d"
-    },
-    {
       "title_ru": "Белорусские правоохранители заблокировали платежи по 30 иностранным реквизитам за сутки",
       "title_en": "Law enforcement blocked payments on 30 foreign requisites in the past day",
       "date": "2026-11-22",
@@ -312,40 +151,6 @@
       "is_development": false,
       "first_reported": "2026-11-22",
       "id": "c816a93ef80d"
-    },
-    {
-      "title_ru": "Фотограф создал самодельную цифровую дальномерную камеру из двух старых Canon",
-      "title_en": "This Photographer Built a DIY Digital Rangefinder Using Two Old Canon Cameras",
-      "date": "2026-11-21",
-      "summary": "Фотограф и создатель Mr. 50mm построил самодельную цифровую дальномерную камеру, используя детали, спасенные от советского дальномера FED 5 и камеры Panasonic GF3 Micro Four Thirds. Проект демонстрирует возможности кастомной сборки фототехники.",
-      "category": "photo",
-      "region": "Мир",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/11/21/this-photographer-built-a-diy-digital-rangefinder-using-two-old-canon-cameras/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "f8cc61a963c5"
-    },
-    {
-      "title_ru": "Лесная служба США опубликовала отчеты о предполагаемых встречах со снежным человеком",
-      "title_en": "US Forest Service releases reports on alleged Bigfoot encounters",
-      "date": "2026-11-21",
-      "summary": "Лесная служба США обнародовала ранее засекреченные правительственные документы с отчетами о предполагаемых встречах со снежным человеком в американских лесах. Материалы содержат описания инцидентов и расследования.",
-      "category": "ecology",
-      "region": "США",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9126975"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-21",
-      "id": "f6bc07ade59f"
     },
     {
       "title_ru": "Иран откроет железную дорогу Чабахар-Захедан в феврале",
@@ -2076,10 +1881,265 @@
       "is_development": false,
       "first_reported": "2026-11-26",
       "id": "8622328326bf"
+    },
+    {
+      "title_ru": "Астрономы оценили массу гипотетической девятой планеты в две земных",
+      "title_en": "Astronomers estimate mass of hypothetical ninth planet at two Earths",
+      "date": "2026-11-29",
+      "summary": "Астрономы пересмотрели массу гипотетической девятой планеты Солнечной системы, которая ранее считалась значительно более массивной. Новые оценки указывают на массу, примерно равную двум земным.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/astronomy/neulovimoi-planety-otsenili-v-dve-zemnyh"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-29",
+      "id": "87b9314c6b1e"
+    },
+    {
+      "title_ru": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
+      "title_en": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
+      "date": "2026-11-28",
+      "summary": "Новое теоретическое исследование предполагает существование параллельной химии для тёмной материи. Это потребует пересмотра организации фундаментальных компонентов Вселенной.",
+      "category": "ai",
+      "region": "Мир",
+      "sources": [
+        "www.wired.com"
+      ],
+      "links": [
+        "https://www.wired.com/story/dark-matter-might-have-its-own-periodic-table-of-invisible-particles/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-28",
+      "id": "df0ee2f72f03"
+    },
+    {
+      "title_ru": "Более 30 человек пострадали на протестах за отставку премьера Албании",
+      "title_en": "More than 30 people injured in protests demanding Albanian PM's resignation",
+      "date": "2026-11-28",
+      "summary": "В столице Албании прошли акции протеста с требованием отставки премьер-министра Эди Рамы. В столкновениях с полицией пострадали 35 человек.",
+      "category": "life",
+      "region": "Албания",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9145133"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-28",
+      "id": "20ba81bc30ed"
+    },
+    {
+      "title_ru": "США и Израиль начали войну против Ирана, Иран нанёс ответные удары по базе США в Бахрейне",
+      "title_en": "US-Israeli war of aggression against Iran, Iran retaliates against US base in Bahrain",
+      "date": "2026-11-27",
+      "summary": "США и Израиль начали войну против Ирана. В ответ Иран нанёс удары по военной базе США в Бахрейне, причинив ущерб на 400 млн долларов. Будущее базы остаётся неопределённым.",
+      "category": "conflicts",
+      "region": "Ближний Восток",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/11/27/781751/fate-of-us-naval-base-in-bahrain-shrouded-in-uncertainty-following-iran-strikes"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-27",
+      "id": "0006747f886d"
+    },
+    {
+      "title_ru": "Саудовская авиация нанесла удар по жилому району в столице Йемена",
+      "title_en": "Saudi airstrike hits residential neighborhood in Yemen's capital",
+      "date": "2026-11-28",
+      "summary": "Саудовская авиация нанесла удар по району Аль-Тахрир в столице Йемена Сане. По данным хуситских СМИ, в результате удара пострадали 13 человек.",
+      "category": "conflicts",
+      "region": "Йемен",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/11/28/781819/aftermath-of-saudi-strike-on-residential-neighborhood-in-yemens-capital"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-28",
+      "id": "acd2a20d122f"
+    },
+    {
+      "title_ru": "Над Ростовской областью за ночь сбили более 50 украинских беспилотников",
+      "title_en": "Over 50 Ukrainian drones shot down over Rostov region overnight",
+      "date": "2026-11-28",
+      "summary": "Силы ПВО отразили массированную воздушную атаку над Ростовской областью. По данным губернатора Юрия Слюсаря, было уничтожено более 50 украинских беспилотников.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9144925"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-28",
+      "id": "919b0fd0c22c"
+    },
+    {
+      "title_ru": "Путин призвал наращивать боевой потенциал военно-морского флота",
+      "title_en": "Putin calls for strengthening combat potential of navy",
+      "date": "2026-11-27",
+      "summary": "Президент Владимир Путин заявил о необходимости укрепления позиций России в Мировом океане. Он поручил всем структурам ВМФ наращивать боевой потенциал.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9144570"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-27",
+      "id": "a2343765e78f"
+    },
+    {
+      "title_ru": "Канадская индустрия ETF приближается к $1 трлн активов под управлением",
+      "title_en": "Canadian ETF industry nears $1T in net assets",
+      "date": "2026-11-29",
+      "summary": "Канадская индустрия биржевых инвестиционных фондов достигла 941 млрд долларов активов под управлением по состоянию на конец октября. Отрасль приближается к отметке в 1 трлн долларов.",
+      "category": "economy",
+      "region": "Канада",
+      "sources": [
+        "www.cbc.ca"
+      ],
+      "links": [
+        "https://www.cbc.ca/news/business/etfs-1trillion-canada-young-investors-9.7439258?cmp=rss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-29",
+      "id": "a8dd48e53b28"
+    },
+    {
+      "title_ru": "Авиакомпания Norse Atlantic объявила о банкротстве из-за роста цен на авиатопливо",
+      "title_en": "Airline Norse Atlantic files for bankruptcy due to aviation fuel costs",
+      "date": "2026-11-27",
+      "summary": "Низкобюджетная авиакомпания Norse Atlantic объявила о банкротстве. Компания не смогла выйти на прибыльность из-за резкого роста цен на авиатопливо, вызванного войной в Иране.",
+      "category": "economy",
+      "region": "Европа",
+      "sources": [
+        "rss.dw.com"
+      ],
+      "links": [
+        "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-xml-mrss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-27",
+      "id": "a07ff2c15e55"
+    },
+    {
+      "title_ru": "В ЮАР прошли государственные похороны Фиумзиле Мламбо-Нгкуки",
+      "title_en": "State funeral held for Phumzile Mlambo-Ngcuka in South Africa",
+      "date": "2026-11-29",
+      "summary": "В Ксеси прошли государственные похороны Фиумзиле Мламбо-Нгкуки. Бывший президент Табо Мбеки выступил на церемонии, отметив её наследие и коснувшись недавнего электорального спада АНК.",
+      "category": "politics",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-11-29-fitting-xesi-tribute-to-mlambo-ngcuka-fighter-for-the-poor/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-29",
+      "id": "430c041afcf3"
+    },
+    {
+      "title_ru": "Южная Корея отслеживает признаки возможного визита Ким Чен Ына в Китай",
+      "title_en": "South Korea monitoring signs of Kim Jong-un visit to China",
+      "date": "2026-11-29",
+      "summary": "Президент Южной Кореи Ли Джэ Мён заявил, что визит лидера КНДР Ким Чен Ына в Китай возможен, но пока не подтверждён. Он отметил, что предсказать саммит сложно из-за множества переменных.",
+      "category": "politics",
+      "region": "Дальний Восток",
+      "sources": [
+        "en.yna.co.kr"
+      ],
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261129002300315"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-29",
+      "id": "10975ee8d362"
+    },
+    {
+      "title_ru": "Власти Индонезии запустили программу субсидированных ипотечных кредитов для среднего класса",
+      "title_en": "Indonesia launches subsidized home mortgage scheme for middle-income earners",
+      "date": "2026-11-28",
+      "summary": "Государственное агентство жилищных сбережений Индонезии запустило программу субсидированных ипотечных кредитов для граждан со средним доходом. Цель программы — сократить разрыв в финансировании жилья.",
+      "category": "politics",
+      "region": "Индонезия",
+      "sources": [
+        "en.antaranews.com"
+      ],
+      "links": [
+        "https://en.antaranews.com/news/446039/middle-income-home-loan-scheme-to-close-financing-gap-bp-tapera"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-28",
+      "id": "700332cde060"
+    },
+    {
+      "title_ru": "В Великобритании вернулась мода на воль-о-венты как главный тренд рождественской еды",
+      "title_en": "Vol-au-vents return as Britain's biggest Christmas food trend",
+      "date": "2026-11-29",
+      "summary": "Воль-о-венты вернулись в список главных рождественских пищевых трендов Великобритании. Тирамису также конкурирует с традиционным трифлем, а лобстер перестал быть ингредиентом только для особых случаев.",
+      "category": "culture",
+      "region": "Великобритания",
+      "sources": [
+        "feeds.bbci.co.uk"
+      ],
+      "links": [
+        "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-29",
+      "id": "ce48373f6750"
+    },
+    {
+      "title_ru": "Фотограф потратил десять лет на съёмку крупнейших массовых праздников мира",
+      "title_en": "Photographer spends ten years capturing world's greatest mass celebrations",
+      "date": "2026-11-29",
+      "summary": "Фотограф посвятил десятилетие документированию крупнейших массовых праздников по всему миру. В его архив вошли события от фестиваля в Гластонбери до индийского Холи.",
+      "category": "photo",
+      "region": "Мир",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/11/29/photographer-spends-ten-years-capturing-the-worlds-greatest-mass-celebrations/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-29",
+      "id": "6223fd1b9e32"
+    },
+    {
+      "title_ru": "На восточном побережье США сотни тысяч людей остаются без электричества после шторма",
+      "title_en": "Hundreds of thousands on US East Coast remain without power after Thanksgiving storm",
+      "date": "2026-11-27",
+      "summary": "Более 500 000 человек на восточном побережье США остаются без электричества после шторма в День благодарения. Ослабленная штормовая система переместилась на северо-восток в сторону Монреаля.",
+      "category": "ecology",
+      "region": "США",
+      "sources": [
+        "feeds.washingtonpost.com"
+      ],
+      "links": [
+        "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-11-27",
+      "id": "d8155ecede8a"
     }
   ],
   "_stats": {
-    "total_tokens": 1271649,
-    "total_cost": 80.76989999999998
+    "total_tokens": 1288252,
+    "total_cost": 81.82379999999998
   }
 }
