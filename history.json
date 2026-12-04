@@ -17,244 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "NASA планирует запустить ядерный буксир к Марсу в 2028 году",
-      "title_en": "NASA nuclear tug to be sent to Mars in 2028 — but without nuclear reactor",
-      "date": "2026-11-26",
-      "summary": "США планируют в 2028 году запустить к Марсу ядерный буксир SR-1 Freedom с несколькими беспилотными летательными аппаратами. Из-за сжатых сроков аппарат будет запущен без использования атомного реактора на борту.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/cosmonautics/yadernyi-buksir-nasa"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "2105edcc04dc"
-    },
-    {
-      "title_ru": "Археологи выяснили, каким напитком поминали мертвых древние европейцы",
-      "title_en": "Archaeologists find out what drink ancient Europeans used to commemorate their dead",
-      "date": "2026-11-26",
-      "summary": "Следы на керамических сосудах, найденных в захоронениях эпохи неолита, указали, что 5300 лет назад первые земледельцы Европы использовали в качестве ритуального напитка не алкоголь. Исследование проведено на основе анализа органических остатков.",
-      "category": "tech",
-      "region": "Европа",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/archeology/napitok-pominki-evropa-neolit"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "364b2884255e"
-    },
-    {
-      "title_ru": "Израиль и США провели испытания 20 систем против дронов",
-      "title_en": "Israel, US test 20 systems against the drones that hit more soldiers than Iran's missiles",
-      "date": "2026-11-26",
-      "summary": "Министерство обороны Израиля заявило о серии экспериментов по противодействию беспилотным летательным аппаратам. Испытания 20 систем подтвердили позицию Израиля как центра технологических знаний в области защиты от БПЛА.",
-      "category": "tech",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/defense-and-tech/article-916186"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "d039149ef4b2"
-    },
-    {
-      "title_ru": "Полиция Южной Кореи требует ареста лучшего сдавшего экзамен на налогового бухгалтера за мошенничество с ИИ",
-      "title_en": "Police seek arrest warrant for top scorer of tax accountant exam accused of AI-assisted cheating",
-      "date": "2026-11-26",
-      "summary": "Полиция Южной Кореи подала запрос на санкцию на арест человека, занявшего первое место на государственном экзамене на налогового бухгалтера. Подозреваемого обвиняют в использовании искусственного интеллекта для мошенничества во время экзамена.",
-      "category": "ai",
-      "region": "Южная Корея",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261126011900315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "c6596ad9610e"
-    },
-    {
-      "title_ru": "В Южной Корее Конституционный суд признал неконституционным запрет политической деятельности иностранцев",
-      "title_en": "Court decides ban on political activities of foreigners unconstitutional",
-      "date": "2026-11-26",
-      "summary": "Конституционный суд Южной Кореи признал неконституционным положение закона об иммиграционном контроле, запрещающее иностранцам заниматься политической деятельностью. Решение принято 26 ноября 2026 года.",
-      "category": "politics",
-      "region": "Южная Корея",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261126007552315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "0d7b9fac030e"
-    },
-    {
-      "title_ru": "В Великобритании подписан контракт на £8 млрд для обеспечения боеготовности подводных лодок",
-      "title_en": "UK signs £8bn deal to ensure submarines are 'warfighting ready'",
-      "date": "2026-11-26",
-      "summary": "Правительство Великобритании подписало контракт на 8 миллиардов фунтов стерлингов с компанией Babcock International для обеспечения технического обслуживания и ремонта атомных подводных лодок. Сделка позволит работать круглосуточно для возвращения подлодок в море.",
-      "category": "politics",
-      "region": "Великобритания",
-      "sources": [
-        "feeds.bbci.co.uk"
-      ],
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "688cc321ad02"
-    },
-    {
-      "title_ru": "В Демократической Республике Конго захвачен южноафриканский пилот повстанцами M23",
-      "title_en": "Capture of SA pilot raises concern over role of foreigners in DRC conflict",
-      "date": "2026-11-26",
-      "summary": "Повстанческая группировка M23 захватила южноафриканского пилота в Демократической Республике Конго. Инцидент вызвал обеспокоенность по поводу участия иностранных наемников в конфликте в регионе.",
-      "category": "conflicts",
-      "region": "ДР Конго",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-11-26-capture-of-sa-pilot-raises-concern-over-role-of-foreigners-in-drc-conflict/"
-      ],
-      "is_development": true,
-      "first_reported": "2026-11-26",
-      "id": "99b82dce9b6d"
-    },
-    {
-      "title_ru": "В Нью-Йорке произошли столкновения между про-палестинскими и про-израильскими протестующими",
-      "title_en": "Arrests made as violent anti-Israel riot erupts, protesters clash with NYPD outside Brooklyn deli",
-      "date": "2026-11-26",
-      "summary": "В Бруклине, Нью-Йорк, произошли столкновения между про-палестинскими демонстрантами в куфиях и про-израильскими контрпротестующими. Полиция Нью-Йорка задержала нескольких участников беспорядков, вспыхнувших после протеста у места проведения мероприятия по недвижимости.",
-      "category": "conflicts",
-      "region": "США",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/diaspora/antisemitism/article-916180"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "df5ac12a334e"
-    },
-    {
-      "title_ru": "В Хевроне задержан житель за угрозы убийством израильским чиновникам",
-      "title_en": "Hebron resident arrested over death threats against Smotrich, Strock, other Israeli officials",
-      "date": "2026-11-26",
-      "summary": "Израильская полиция задержала жителя Хеврона по подозрению в угрозах убийством министру финансов Бецалелю Смотричу, министру по делам Иудеи и Самарии Ориту Струк и другим израильским чиновникам. Ожидается подача обвинительного заключения в ближайшие дни.",
-      "category": "conflicts",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/crime-in-israel/article-916211"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "86cf229ed158"
-    },
-    {
-      "title_ru": "Власти Индонезии задержали 812 предполагаемых наркобаронов в ходе антинаркотической операции",
-      "title_en": "Indonesian police detain 812 suspected kingpins in anti-drug sweep",
-      "date": "2026-11-26",
-      "summary": "Национальная полиция Индонезии задержала 9 075 человек, включая 812 предполагаемых крупных наркоторговцев, в ходе масштабной антинаркотической операции. Операция проведена по всей стране.",
-      "category": "conflicts",
-      "region": "Индонезия",
-      "sources": [
-        "en.antaranews.com"
-      ],
-      "links": [
-        "https://en.antaranews.com/news/445619/indonesian-police-detain-812-suspected-kingpins-in-anti-drug-sweep"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "1b11b4d1a892"
-    },
-    {
-      "title_ru": "Россия и Турция открыли нефтехимический завод стоимостью $330 млн",
-      "title_en": "Türkiye, Russia's Tatneft inaugurate $330M petrochemical plant",
-      "date": "2026-11-26",
-      "summary": "В провинции Коджаэли на северо-западе Турции открыт новый нефтехимический завод, построенный российской компанией 'Татнефть' при инвестициях в 330 миллионов долларов. На церемонии открытия присутствовали высокопоставленные турецкие и российские чиновники.",
-      "category": "economy",
-      "region": "Турция",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/business/economy/turkiye-russias-tatneft-inaugurate-330m-petrochemical-plant"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "fe16c2e18a8a"
-    },
-    {
-      "title_ru": "Кенийская энергетическая компания может заняться нефтедобычей",
-      "title_en": "Kenya’s Power Firm May Join Oil Drilling",
-      "date": "2026-11-26",
-      "summary": "Министр энергетики Кении Опио Вандаи заявил, что государственная энергетическая компания KenGen может помочь в добыче нефти в округе Туркана. Контракт, стоимость и даты реализации проекта не определены.",
-      "category": "economy",
-      "region": "Кения",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/kenya-kengen-may-join-turkana-oil-drilling/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "876c6da1a449"
-    },
-    {
-      "title_ru": "В Австралии полиция провела рейды по делу о мошенничестве на $6 млн в проекте Metro Tunnel",
-      "title_en": "Raids, arrests in $6 million Metro Tunnel lift swindle investigation",
-      "date": "2026-11-26",
-      "summary": "Полиция Австралии провела рейды на три объекта, задержала подозреваемых и изъяла телефоны в рамках расследования потенциального мошенничества на сумму 6 миллионов долларов в крупном железнодорожном проекте Metro Tunnel в Мельбурне.",
-      "category": "politics",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/national/victoria/raids-arrests-in-6-million-metro-tunnel-lift-swindle-investigation-20261126-p61hmy.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "5e2e23a7945a"
-    },
-    {
-      "title_ru": "Лидер Ирана призвал к преобразованию и возрождению организации 'Басидж'",
-      "title_en": "Leader: Basij Organization must undergo a transformation, rebirth",
-      "date": "2026-11-26",
-      "summary": "Лидер Исламской революции аятолла Сейид Моджтаба Хосейни Хаменеи заявил о необходимости преобразования и возрождения организации 'Басидж'. Заявление сделано 26 ноября 2026 года.",
-      "category": "statement",
-      "region": "Иран",
-      "sources": [
-        "en.irna.ir"
-      ],
-      "links": [
-        "https://en.irna.ir/news/86333294/Leader-Basij-Organization-must-undergo-a-transformation-rebirth"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "c8f271c68878"
-    },
-    {
       "title_ru": "В Ормузском проливе подорвался нефтяной танкер",
       "title_en": "Oil tanker explodes in Strait of Hormuz",
       "date": "2026-11-27",
@@ -293,25 +55,6 @@
       "is_development": false,
       "first_reported": "2026-11-27",
       "id": "bd77d6a05f5b"
-    },
-    {
-      "title_ru": "Лидер Ирана призывает Басидж использовать любую возможность для удара по врагам ислама и Ирана",
-      "title_en": "Leader says Basij will seize every opportunity to strike enemies of Islam, Iran",
-      "date": "2026-11-26",
-      "summary": "Аятолла Хаменеи призвал членов Басиджа сохранять свои революционные принципы, укреплять национальное единство и превращать растущую народную поддержку в силу для прогресса Ирана.",
-      "category": "politics",
-      "region": "Иран",
-      "perspective": "Лидер Ирана мобилизует народное ополчение Басидж, подчёркивая его роль в защите исламских и национальных интересов",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/26/781654/leader-says-basij-will-seize-every-opportunity-to-strike-enemies-of-islam-iran"
-      ],
-      "is_development": true,
-      "first_reported": "2026-11-26",
-      "id": "8bab47747d84"
     },
     {
       "title_ru": "Корпус стражей исламской революции заставил американский истребитель F-16 отступить от воздушного пространства Ирана",
@@ -371,82 +114,6 @@
       "id": "ebdc736657ef"
     },
     {
-      "title_ru": "Россия и Шри-Ланка подписали меморандум о противодействии коррупции",
-      "title_en": "Russia and Sri Lanka sign memorandum on combating corruption",
-      "date": "2026-11-26",
-      "summary": "Генпрокурор России Александр Гуцан провёл встречу с руководителями Комиссии по расследованию обвинений во взяточничестве и коррупции Шри-Ланки. По итогам встречи ведомства подписали меморандум о взаимопонимании.",
-      "category": "politics",
-      "region": "Россия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9131535"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "a196665cbdc1"
-    },
-    {
-      "title_ru": "Nvidia приостановила поставки чипов в Юго-Восточную Азию",
-      "title_en": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "date": "2026-11-26",
-      "summary": "Nvidia сообщила производственным партнёрам о приостановке поставок серверов в Малайзию, Сингапур, Таиланд и Индонезию. Это происходит на фоне ужесточения усилий США по предотвращению попадания ИИ-чипов в Китай.",
-      "category": "tech",
-      "region": "США",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "b9c0f3e1207b"
-    },
-    {
-      "title_ru": "Гвинея-Бисау отложила президентские выборы на 2 года",
-      "title_en": "Guinea-Bissau junta delays presidential vote for 2 years",
-      "date": "2026-11-26",
-      "summary": "Военная хунта Гвинеи-Бисау отложила президентские выборы на два года. Решение принято ровно через год после прихода военных к власти 26 ноября 2025 года. Хунта заявила, что условия для проведения выборов пока недостаточны.",
-      "category": "politics",
-      "region": "Гвинея-Бисау",
-      "perspective": "Военные власти откладывают возвращение к гражданскому правлению, что продлевает период неопределённости в стране",
-      "perspective_type": "from_source",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/guinea-bissau-junta-delays-presidential-vote-for-2-years/a-80068910?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "3299052bcb74"
-    },
-    {
-      "title_ru": "Железнодорожники Южной Кореи начали кампанию работы по правилам, отменены 3 поезда",
-      "title_en": "Unionized rail workers launch work-to-rule campaign; 3 train services canceled",
-      "date": "2026-11-26",
-      "summary": "Профсоюзные работники Korea Railroad Corp. (KORAIL) начали кампанию работы строго по правилам. В результате были отменены три железнодорожных рейса.",
-      "category": "life",
-      "region": "Южная Корея",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261126002451315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "dd44ce6e4d1a"
-    },
-    {
       "title_ru": "В Университете Вал запущен форум для инвестиций в благополучие, семьи и сообщества",
       "title_en": "Beyond the workplace: VUT launches forum to invest in wellbeing, families and communities",
       "date": "2026-11-27",
@@ -464,25 +131,6 @@
       "is_development": false,
       "first_reported": "2026-11-27",
       "id": "5ed3719b9466"
-    },
-    {
-      "title_ru": "Герар Депардьё предстанет перед судом во Франции по обвинению в изнасиловании и сексуальном насилии",
-      "title_en": "Gerard Depardieu to stand trial in France for rape and sexual assault",
-      "date": "2026-11-26",
-      "summary": "Апелляционный суд Парижа поддержал решение о предании 77-летнего французского актёра Герара Депардьё суду по обвинению в изнасиловании и сексуальном насилии над актрисой в 2018 году.",
-      "category": "culture",
-      "region": "Франция",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/gerard-depardieu-to-stand-trial-in-france-for-rape-and-sexual-assault/a-80069424?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "d37093ff023f"
     },
     {
       "title_ru": "«Росатом» завершил изготовление парогенераторов для исследовательской ядерной установки МБИР",
@@ -604,23 +252,6 @@
       "id": "d3151e4399cb"
     },
     {
-      "title_ru": "НПЗ «Славянск-Эко» загорелся после удара БПЛА в Краснодарском крае",
-      "title_en": "Slavyansk-Eco oil refinery catches fire after UAV strike in Krasnodar Krai",
-      "date": "2026-11-26",
-      "summary": "Нефтеперерабатывающий завод «Славянск-Эко» в Краснодарском крае был атакован украинскими беспилотниками. Объект загорелся.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9131521"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "c45d96bf9c0b"
-    },
-    {
       "title_ru": "ЛНР увеличивает количество мобильных огневых групп на фоне роста украинских ударов",
       "title_en": "LPR increases number of mobile fire groups amid growth in Ukrainian strikes",
       "date": "2026-11-27",
@@ -636,23 +267,6 @@
       "is_development": false,
       "first_reported": "2026-11-27",
       "id": "82bfcf9a20af"
-    },
-    {
-      "title_ru": "Крупнейшие налогоплательщики Словакии сталкиваются с растущим сжатием маржи",
-      "title_en": "Slovakia’s biggest taxpayers face a growing margin squeeze",
-      "date": "2026-11-26",
-      "summary": "Крупнейшие налогоплательщики Словакии сталкиваются с растущим сжатием маржи. Немецкие предприятия предупреждают о росте затрат на рабочую силу и сохраняют осторожность в отношении инвестиций.",
-      "category": "economy",
-      "region": "Словакия",
-      "sources": [
-        "spectator.sme.sk"
-      ],
-      "links": [
-        "https://spectator.sme.sk/business/c/slovakia-s-biggest-taxpayers-face-a-growing-margin-squeeze?utm_source=rss&utm_medium=feed&utm_campaign=spectator-rss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "7c7126e63bd0"
     },
     {
       "title_ru": "В Австралии партия «Одна нация» набирает голоса в сельских округах в ущерб Лейбористской партии и Националам",
@@ -738,23 +352,6 @@
       "is_development": false,
       "first_reported": "2026-11-27",
       "id": "b98818d255fe"
-    },
-    {
-      "title_ru": "13 человек погибли и 13 считаются заблокированными в индонезийской шахте после сильных дождей",
-      "title_en": "13 Dead and 13 Thought Trapped in Indonesian Mine After Heavy Rain",
-      "date": "2026-11-26",
-      "summary": "13 человек погибли и 13 считаются заблокированными в нелегальной золотой шахте в Индонезии после сильных дождей. Десятки рабочих оказались заблокированы внутри с понедельника после затопления узких штолен.",
-      "category": "ecology",
-      "region": "Индонезия",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/11/25/world/asia/indonesia-miners-trapped.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-26",
-      "id": "8622328326bf"
     },
     {
       "title_ru": "Астрономы оценили массу гипотетической девятой планеты в две земных",
@@ -1846,10 +1443,282 @@
       "is_development": false,
       "first_reported": "2026-12-02",
       "id": "265b03f582e4"
+    },
+    {
+      "title_ru": "Beetaloo приближается к началу добычи газа в Северной территории Австралии",
+      "title_en": "Beetaloo turns final corner in NT gas production push",
+      "date": "2026-12-04",
+      "summary": "Компания Beetaloo Energy завершает строительство газового завода Carpentaria в Северной территории Австралии. Первые продажи газа запланированы на начало следующего года, доступная ликвидность составляет 94,7 млн долларов.",
+      "category": "tech",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/business/companies/beetaloo-turns-final-corner-in-nt-gas-production-push-20261204-p61jx4.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "40f76ea3b210"
+    },
+    {
+      "title_ru": "ЕКА выпустило первый основной каталог данных телескопа Gaia",
+      "title_en": "«Спящие» черные дыры, 2,8 миллиарда объектов и тысячи потенциальных экзопланет — в первом основном релизе данных Gaia",
+      "date": "2026-12-04",
+      "summary": "Европейское космическое агентство опубликовало DR4 — первый основной каталог данных телескопа Gaia. В каталоге собрано свыше 400 терабайт наблюдений, накопленных за половину срока работы аппарата, включая данные о 2,8 миллиарда объектов.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/astronomy/new-main-gaia-release"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "e64e72f72944"
+    },
+    {
+      "title_ru": "Израильское Минфин подписало сделку на 2 млрд шекелей для расширения шоссе 6",
+      "title_en": "Finance Ministry signs NIS 2b. deal to extend Highway 6 north approximately 22 km.",
+      "date": "2026-12-04",
+      "summary": "Министерство финансов Израиля подписало соглашение на 2 миллиарда шекелей для расширения шоссе 6 на север примерно на 22 километра. Расширение будет включать три полосы движения в каждом направлении от развязки Сомах до Бейт-Хаэмек.",
+      "category": "tech",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/article-917081"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "49b6a6379bea"
+    },
+    {
+      "title_ru": "Стартапы в сфере AI-кодинга интегрируют рекламу для роста",
+      "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "date": "2026-12-03",
+      "summary": "Стартапы Emergent и Replit, поддерживаемые Google, интегрируют Google Ads в свои платформы для ИИ-кодинга. Цель — помочь пользователям привлекать клиентов, однако существуют риски спама.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "189df5675b5b"
+    },
+    {
+      "title_ru": "Снижение цен на бензин в ЮАР не принесло быстрого облегчения потребителям",
+      "title_en": "Will cheaper petrol put meat back in the pot?",
+      "date": "2026-12-03",
+      "summary": "Несмотря на значительное снижение цен на бензин и парафин в ЮАР, пассажиры и семьи вряд ли увидят быстрое снижение цен на продукты или тарифы на маршрутные такси.",
+      "category": "life",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-12-03-will-cheaper-petrol-put-meat-back-in-the-pot/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "a101c2df1fc5"
+    },
+    {
+      "title_ru": "Верховный суд Южной Кореи утвердил 5-летний срок для бывшей первой леди",
+      "title_en": "(LEAD) Top court finalizes 5-yr prison term for ex-first lady in jobs-for-gifts case",
+      "date": "2026-12-03",
+      "summary": "Верховный суд Южной Кореи подтвердил пятилетний тюремный срок для бывшей первой леди Ким Джон Сук по делу о предоставлении рабочих мест в обмен на подарки.",
+      "category": "politics",
+      "region": "Южная Корея",
+      "sources": [
+        "en.yna.co.kr"
+      ],
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261203004051315"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "f2645dfcd60c"
+    },
+    {
+      "title_ru": "Йемен сбил израильский беспилотник, что поставило под вопрос координацию с Саудовской Аравией",
+      "title_en": "Yemen's downing of Israeli drone puts Saudi-Israeli military coordination under scrutiny",
+      "date": "2026-12-03",
+      "summary": "Сбитие йеменскими силами израильского беспилотника над Йеменом подняло вопросы о военной координации между Саудовской Аравией и Израилем в войне в Йемене.",
+      "category": "conflicts",
+      "region": "Йемен",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/03/782245/yemeni-armys-downing-of-israeli-drone-exposes-saudi-israeli-cooperation-in-yemen-war"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "4a70301fb6c0"
+    },
+    {
+      "title_ru": "Центр Эр-Рияда впервые поражен обломками ракеты хуситов",
+      "title_en": "Arabie saoudite : le centre de Riyad touché pour la première fois par une frappe des Houthis",
+      "date": "2026-12-03",
+      "summary": "Центр столицы Саудовской Аравии Эр-Рияда впервые с 2015 года был поражен обломками ракеты, приписываемой хуситам. Ракета была перехвачена, но ее обломки упали в центре города.",
+      "category": "conflicts",
+      "region": "Саудовская Аравия",
+      "sources": [
+        "www.france24.com"
+      ],
+      "links": [
+        "https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "4b2b3ab9fbc6"
+    },
+    {
+      "title_ru": "В Запорожской области при атаке БПЛА пострадали пять сотрудников МЧС",
+      "title_en": "В Запорожской области при атаке БПЛА пострадали пять сотрудников МЧС",
+      "date": "2026-12-03",
+      "summary": "В результате атаки беспилотника по пожарной части МЧС России в Запорожской области были ранены шесть спасателей. Один из них скончался от полученных травм.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9148877"
+      ],
+      "is_development": true,
+      "first_reported": "2026-12-03",
+      "id": "366cd3662a40"
+    },
+    {
+      "title_ru": "В Ростовской области частично приостановлено движение электричек после атаки БПЛА",
+      "title_en": "В Ростовской области частично приостановлено движение электричек после атаки БПЛА",
+      "date": "2026-12-03",
+      "summary": "Над Ростовской областью за ночь сбили более 70 беспилотников. При падении одного из них повреждена контактная сеть на железнодорожном перегоне, что привело к частичному приостановлению движения электричек.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9148494"
+      ],
+      "is_development": true,
+      "first_reported": "2026-12-03",
+      "id": "aae48edc8703"
+    },
+    {
+      "title_ru": "Французские газовые хранилища заполнены менее чем на 65%",
+      "title_en": "Gas stocks in France’s storage facilities down below 65%",
+      "date": "2026-12-01",
+      "summary": "По состоянию на 1 декабря подземные газовые хранилища Франции, одни из крупнейших в ЕС, были заполнены на 64,52%. Это ниже уровня заполнения в предыдущие периоды.",
+      "category": "economy",
+      "region": "Франция",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/economy/2229047"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-01",
+      "id": "0783fdfc01bc"
+    },
+    {
+      "title_ru": "Япония откажется от повсеместного запрета соцсетей для детей по возрасту",
+      "title_en": "Japan to forgo blanket age-based social media ban for children",
+      "date": "2026-12-04",
+      "summary": "Япония не будет вводить повсеместный запрет на использование социальных сетей для детей, основанный только на возрасте. Власти рассматривают другие подходы к регулированию.",
+      "category": "politics",
+      "region": "Япония",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/technology/japan-to-forgo-blanket-age-based-social-media-ban-for-children"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "af096850f804"
+    },
+    {
+      "title_ru": "Суд в ЮАР отложил вынесение приговора бывшему министру обороны до января 2027 года",
+      "title_en": "Judgement in Mapisa-Nqakula case postponed to January 2027",
+      "date": "2026-12-03",
+      "summary": "Высокий суд Гаутенга в Претории отложил вынесение приговора по делу о коррупции и отмывании денег бывшего министра обороны Носививе Маписы-Нкакулы до января 2027 года. Причиной стала болезнь председательствующего судьи.",
+      "category": "politics",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-12-03-judgement-in-mapisa-nqakula-case-postponed-to-january-2027/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "7f908debac91"
+    },
+    {
+      "title_ru": "Иран настаивает на выплате Сирией долгов, возникших при администрации Асада",
+      "title_en": "Syria’s debts to Iran 'remain outstanding until paid': FM Araghchi",
+      "date": "2026-12-04",
+      "summary": "Министр иностранных дел Ирана отклонил отказ Дамаска признать свои долги перед Тегераном. Он заявил, что обязательства, возникшие при прежней администрации Асада, остаются в силе и должны быть выплачены.",
+      "category": "politics",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/03/782260/rs-irans-fm-syrias-debts-to-iran-remain-outstanding-until-paid"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "0e3dd05e6d3e"
+    },
+    {
+      "title_ru": "World Athletics сохраняет запрет на участие России, несмотря на изменения в спортивном ландшафте",
+      "title_en": "World Athletics stands firm on Russia ban despite shifting sports landscape",
+      "date": "2026-12-02",
+      "summary": "Президент World Athletics заявил, что организация сохраняет запрет на участие российских и белорусских спортсменов в соревнованиях. Он отказался комментировать решения других спортивных организаций, допускающих их возвращение.",
+      "category": "politics",
+      "region": "Мир",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/world/article-world-athletics-stands-firm-on-russia-ban-despite-shifting-sports/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-02",
+      "id": "70cd444cc79a"
+    },
+    {
+      "title_ru": "Fujifilm анонсировала камеру X-T6 с улучшенным автофокусом",
+      "title_en": "Fuji X-T6 Announced: Faster Focus and Better Handling",
+      "date": "2026-12-03",
+      "summary": "Компания Fujifilm представила камеру X-T6, преемницу модели X-T5. Основные улучшения касаются системы автофокуса и эргономики управления.",
+      "category": "photo",
+      "region": "Мир",
+      "sources": [
+        "photographylife.com"
+      ],
+      "links": [
+        "https://photographylife.com/news/fuji-x-t6-announced"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "11e272dd87dd"
     }
   ],
   "_stats": {
-    "total_tokens": 1344085,
-    "total_cost": 85.39769999999997
+    "total_tokens": 1362007,
+    "total_cost": 86.53949999999998
   }
 }
