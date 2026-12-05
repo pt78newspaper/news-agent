@@ -17,156 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "В Ормузском проливе подорвался нефтяной танкер",
-      "title_en": "Oil tanker explodes in Strait of Hormuz",
-      "date": "2026-11-27",
-      "summary": "Нефтяной танкер, перевозивший сжиженный природный газ, подорвался на мине в Ормузском проливе. На судне начался пожар.",
-      "category": "conflicts",
-      "region": "Ближний Восток",
-      "perspective": "Иранские источники сообщают о подрыве танкера на мине, что указывает на эскалацию напряжённости в стратегическом проливе",
-      "perspective_type": "from_source",
-      "sources": [
-        "ria.ru",
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://ria.ru/20261127/tanker-2134380796.html",
-        "https://www.kommersant.ru/doc/9130725"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "3e09d2122f22"
-    },
-    {
-      "title_ru": "Бангладешские швейные рабочие столкнулись с полицией несмотря на повышение минимальной зарплаты на 36%",
-      "title_en": "Bangladesh garment workers clash with police despite 36% minimum wage increase",
-      "date": "2026-11-27",
-      "summary": "Швейные рабочие в Бангладеш столкнулись с полицией в промышленном городе Газипур недалеко от Дакки. Столкновения произошли несмотря на недавнее повышение минимальной заработной платы на 36%.",
-      "category": "conflicts",
-      "region": "Бангладеш",
-      "perspective": "Рабочие продолжают протестовать, несмотря на уступки правительства по зарплате, что указывает на более глубокие социально-экономические проблемы в секторе",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/27/781699/clashes-between-garment-workers-and-police-in-bangladesh"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "bd77d6a05f5b"
-    },
-    {
-      "title_ru": "Корпус стражей исламской революции заставил американский истребитель F-16 отступить от воздушного пространства Ирана",
-      "title_en": "IRGC forces US F-16 warplane to retreat from Iran's airspace",
-      "date": "2026-11-27",
-      "summary": "Корпус стражей исламской революции сообщил, что американский истребитель F-16, приблизившийся к воздушному пространству Ирана в районе острова Хенгам в Персидском заливе, изменил курс после предупредительного выстрела со стороны иранских ПВО.",
-      "category": "conflicts",
-      "region": "Иран",
-      "perspective": "Иран демонстрирует готовность к военному противостоянию с США, пресекая нарушения своего воздушного пространства",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/27/781709/irgc-forces-us-f-16-warplanes-to-retreat-from-irans-airspace"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "84cebed0059d"
-    },
-    {
-      "title_ru": "Правительство России продлило запрет на экспорт авиакеросина до апреля 2027 года",
-      "title_en": "Government extends ban on jet fuel exports until April 2027",
-      "date": "2026-11-27",
-      "summary": "Запрет на экспорт из России топлива для реактивных двигателей будет действовать с 1 декабря 2026 года до 31 марта 2027 года включительно. Мера касается в том числе сырья, купленного на биржевых торгах.",
-      "category": "economy",
-      "region": "Россия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9131935"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "587d8f9fdb33"
-    },
-    {
-      "title_ru": "Минфин России до конца года разместит флоатеры из-за слабого спроса на классические ОФЗ",
-      "title_en": "Finance Ministry to place floaters by year-end due to weak demand for classic OFZs",
-      "date": "2026-11-27",
-      "summary": "Минфин России до конца года планирует разместить бумаги с переменным купоном (флоатеры). Решение связано со слабым спросом на классические облигации федерального займа.",
-      "category": "economy",
-      "region": "Россия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9144249"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "ebdc736657ef"
-    },
-    {
-      "title_ru": "В Университете Вал запущен форум для инвестиций в благополучие, семьи и сообщества",
-      "title_en": "Beyond the workplace: VUT launches forum to invest in wellbeing, families and communities",
-      "date": "2026-11-27",
-      "summary": "Технологический университет Вал запустил свой первый Мужской форум в Вандербейлпарке. Форум призывает мужчин уделять приоритетное внимание психическому здоровью, принимать личную ответственность и активно бороться с гендерным насилием.",
-      "category": "life",
-      "region": "ЮАР",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/partner-content/2026-11-27-beyond-the-workplace-vut-launches-forum-to-invest-in-wellbeing-families-and-communities/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "5ed3719b9466"
-    },
-    {
-      "title_ru": "«Росатом» завершил изготовление парогенераторов для исследовательской ядерной установки МБИР",
-      "title_en": "Rosatom completes manufacturing of steam generators for MBIR research nuclear facility",
-      "date": "2026-11-27",
-      "summary": "Госкорпорация «Росатом» завершила изготовление второго парогенератора для исследовательской ядерной установки «Многоцелевой быстрый исследовательский реактор» (МБИР). Парогенератор был изготовлен на заводе «ЗиО-Подольск».",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/column/parogenerator-dlya-mbir"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "666473aa35f5"
-    },
-    {
-      "title_ru": "Российские физики синтезировали ферромагнетик с рекордной для силицидов температурой Кюри",
-      "title_en": "Russian physicists synthesize ferromagnet with record Curie temperature for silicides",
-      "date": "2026-11-27",
-      "summary": "Команда российских физиков под руководством профессора МИЭМ ВШЭ Сергея Демишева синтезировала новый материал из группы силицидов. Материал остается ферромагнетиком при рекордной температуре 397 °C.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/column/ferromagnetik-s-rekord-temp"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "c2b6358f45fe"
-    },
-    {
       "title_ru": "Toyota начинает кампанию по возвращению на китайский рынок с электромобилем с увеличенным запасом хода",
       "title_en": "Toyota starts China comeback bid with extended-range EV",
       "date": "2026-11-28",
@@ -182,23 +32,6 @@
       "is_development": false,
       "first_reported": "2026-11-28",
       "id": "a4c178a1dd5f"
-    },
-    {
-      "title_ru": "В Санкт-Петербурге выявили третий за сутки случай заражения оспой обезьян",
-      "title_en": "Third monkeypox case detected in St. Petersburg in a day",
-      "date": "2026-11-27",
-      "summary": "В Санкт-Петербурге за последние сутки выявили третий случай заражения оспой обезьян. Заболевший вернулся из поездки в Таиланд.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9144623"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "16ab8a1a8a89"
     },
     {
       "title_ru": "Власти Малави сталкиваются с критическим испытанием в борьбе с торговлей людьми",
@@ -235,40 +68,6 @@
       "id": "1267fb747a28"
     },
     {
-      "title_ru": "Турция вызвала посла Грузии после столкновений полиции с турецкими болельщиками на матче против израильского клуба",
-      "title_en": "Turkey summons Georgia’s ambassador over clashes at match against Israeli club",
-      "date": "2026-11-27",
-      "summary": "Турция вызвала посла Грузии после того, как полиция столкнулась с турецкими болельщиками во время матча Лиги Европы между стамбульским «Бешикташем» и израильским «Хапоэль Беэр-Шева» в грузинском городе Батуми.",
-      "category": "conflicts",
-      "region": "Турция",
-      "sources": [
-        "www.turkishminute.com"
-      ],
-      "links": [
-        "https://www.turkishminute.com/2026/11/27/turkey-summons-georgias-ambassador-over-clashes-at-match-against-israeli-club/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "d3151e4399cb"
-    },
-    {
-      "title_ru": "ЛНР увеличивает количество мобильных огневых групп на фоне роста украинских ударов",
-      "title_en": "LPR increases number of mobile fire groups amid growth in Ukrainian strikes",
-      "date": "2026-11-27",
-      "summary": "Глава ЛНР Леонид Пасечник заявил об увеличении количества мобильных огневых групп. Он отметил недавнюю эскалацию украинских атак, нацеленных на гражданскую инфраструктуру.",
-      "category": "svo",
-      "region": "ЛНР",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/politics/2226023"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "82bfcf9a20af"
-    },
-    {
       "title_ru": "В Австралии партия «Одна нация» набирает голоса в сельских округах в ущерб Лейбористской партии и Националам",
       "title_en": "Labor, Nationals suffer backlash in the bush as One Nation vote soars",
       "date": "2026-11-28",
@@ -286,23 +85,6 @@
       "id": "bb1daa284efd"
     },
     {
-      "title_ru": "В Сербии арестован владелец телеканала Informer TV",
-      "title_en": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
-      "date": "2026-11-27",
-      "summary": "В Сербии арестован владелец медиахолдинга Dragan J. Vucicevic, владелец телеканала Informer TV. Арест поднимает вопросы о том, начинается ли в стране расправа над проправительственными медиа.",
-      "category": "politics",
-      "region": "Сербия",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "238de1f38205"
-    },
-    {
       "title_ru": "Командующий КСИР предупредил «интервенционистские державы» о сильном ответе на любую агрессию",
       "title_en": "Iranian naval forces ready to powerfully respond to any aggression: IRGC chief",
       "date": "2026-11-28",
@@ -318,40 +100,6 @@
       "is_development": false,
       "first_reported": "2026-11-28",
       "id": "08c4543bc62e"
-    },
-    {
-      "title_ru": "Палестинцы провели акцию протеста у штаб-квартиры БАПОР в Бейруте в День солидарности",
-      "title_en": "Palestinians rally outside UNRWA headquarters in Beirut on solidarity day",
-      "date": "2026-11-27",
-      "summary": "Палестинцы провели демонстрацию в Бейруте, призывая к большей поддержке беженцев в Международный день солидарности с палестинским народом.",
-      "category": "culture",
-      "region": "Ливан",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/27/781725/palestinians-demonstrate-outside-unrwa-office-in-beirut-on-solidarity-day"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "ef093d16bf45"
-    },
-    {
-      "title_ru": "Arkivism — это поисковый архив из более чем четырех миллионов бесплатных изображений общественного достояния",
-      "title_en": "Arkivism Is a Searchable Archive of More Than Four Million Free Public Domain Images",
-      "date": "2026-11-27",
-      "summary": "Новый веб-сайт Arkivism объединяет более четырех миллионов изображений и видео, находящихся в общественном достоянии, в одном месте для облегчения поиска исторических изображений.",
-      "category": "photo",
-      "region": "Мир",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/11/27/arkivism-is-a-searchable-archive-of-more-than-four-million-free-public-domain-images/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "b98818d255fe"
     },
     {
       "title_ru": "Астрономы оценили массу гипотетической девятой планеты в две земных",
@@ -405,23 +153,6 @@
       "id": "20ba81bc30ed"
     },
     {
-      "title_ru": "США и Израиль начали войну против Ирана, Иран нанёс ответные удары по базе США в Бахрейне",
-      "title_en": "US-Israeli war of aggression against Iran, Iran retaliates against US base in Bahrain",
-      "date": "2026-11-27",
-      "summary": "США и Израиль начали войну против Ирана. В ответ Иран нанёс удары по военной базе США в Бахрейне, причинив ущерб на 400 млн долларов. Будущее базы остаётся неопределённым.",
-      "category": "conflicts",
-      "region": "Ближний Восток",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/27/781751/fate-of-us-naval-base-in-bahrain-shrouded-in-uncertainty-following-iran-strikes"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "0006747f886d"
-    },
-    {
       "title_ru": "Саудовская авиация нанесла удар по жилому району в столице Йемена",
       "title_en": "Saudi airstrike hits residential neighborhood in Yemen's capital",
       "date": "2026-11-28",
@@ -456,23 +187,6 @@
       "id": "919b0fd0c22c"
     },
     {
-      "title_ru": "Путин призвал наращивать боевой потенциал военно-морского флота",
-      "title_en": "Putin calls for strengthening combat potential of navy",
-      "date": "2026-11-27",
-      "summary": "Президент Владимир Путин заявил о необходимости укрепления позиций России в Мировом океане. Он поручил всем структурам ВМФ наращивать боевой потенциал.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9144570"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "a2343765e78f"
-    },
-    {
       "title_ru": "Канадская индустрия ETF приближается к $1 трлн активов под управлением",
       "title_en": "Canadian ETF industry nears $1T in net assets",
       "date": "2026-11-29",
@@ -488,23 +202,6 @@
       "is_development": false,
       "first_reported": "2026-11-29",
       "id": "a8dd48e53b28"
-    },
-    {
-      "title_ru": "Авиакомпания Norse Atlantic объявила о банкротстве из-за роста цен на авиатопливо",
-      "title_en": "Airline Norse Atlantic files for bankruptcy due to aviation fuel costs",
-      "date": "2026-11-27",
-      "summary": "Низкобюджетная авиакомпания Norse Atlantic объявила о банкротстве. Компания не смогла выйти на прибыльность из-за резкого роста цен на авиатопливо, вызванного войной в Иране.",
-      "category": "economy",
-      "region": "Европа",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "a07ff2c15e55"
     },
     {
       "title_ru": "В ЮАР прошли государственные похороны Фиумзиле Мламбо-Нгкуки",
@@ -590,23 +287,6 @@
       "is_development": false,
       "first_reported": "2026-11-29",
       "id": "6223fd1b9e32"
-    },
-    {
-      "title_ru": "На восточном побережье США сотни тысяч людей остаются без электричества после шторма",
-      "title_en": "Hundreds of thousands on US East Coast remain without power after Thanksgiving storm",
-      "date": "2026-11-27",
-      "summary": "Более 500 000 человек на восточном побережье США остаются без электричества после шторма в День благодарения. Ослабленная штормовая система переместилась на северо-восток в сторону Монреаля.",
-      "category": "ecology",
-      "region": "США",
-      "sources": [
-        "feeds.washingtonpost.com"
-      ],
-      "links": [
-        "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-27",
-      "id": "d8155ecede8a"
     },
     {
       "title_ru": "Израильский стартап Oraqon Labs вышел из скрытого режима после полевых испытаний",
@@ -1715,10 +1395,373 @@
       "is_development": false,
       "first_reported": "2026-12-03",
       "id": "11e272dd87dd"
+    },
+    {
+      "title_ru": "Торонто рассмотрит мораторий на строительство дата-центров",
+      "title_en": "Toronto city council set to consider moratorium on data centres",
+      "date": "2026-12-04",
+      "summary": "Городской совет Торонто рассмотрит введение моратория на строительство новых дата-центров. Решение связано с быстрым ростом строительства энергоемких объектов и необходимостью регулирования их размещения.",
+      "category": "tech",
+      "region": "Канада",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/canada/toronto/article-toronto-city-council-data-centre-moratorium/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "4e4fe0311a85"
+    },
+    {
+      "title_ru": "Колумбийская компания купит три бразильские электросетевые фирмы",
+      "title_en": "Colombian Utility to Buy 3 Brazil Grid Firms",
+      "date": "2026-12-05",
+      "summary": "Grupo Energía Bogotá и La Caisse договорились о покупке трех бразильских компаний по передаче электроэнергии. Сделка была согласована 4 декабря 2026 года, цена и дата закрытия не раскрываются.",
+      "category": "tech",
+      "region": "Бразилия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/geb-la-caisse-buy-three-brazil-transmission-companies/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-05",
+      "id": "1c1019722438"
+    },
+    {
+      "title_ru": "Энергетические напитки повышают давление у детей и подростков",
+      "title_en": "Энергетики повысили давление у детей и подростков",
+      "date": "2026-12-05",
+      "summary": "Систематический обзор научных публикаций показал, что однократный прием энергетического напитка с кофеином может повысить систолическое артериальное давление у детей и подростков на несколько часов.",
+      "category": "tech",
+      "region": "Россия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/medicine/energetiki-davlenie-u-detei"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-05",
+      "id": "8ffaefe9f815"
+    },
+    {
+      "title_ru": "Cognition достигла оценки в $78 млрд через три месяца после $48 млрд",
+      "title_en": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "date": "2026-12-03",
+      "summary": "Компания Cognition достигла оценки в 78 миллиардов долларов всего через три месяца после оценки в 48 миллиардов долларов. Компания сообщает, что ее годовой доход сейчас составляет 1,4 миллиарда долларов.",
+      "category": "ai",
+      "region": "США",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "a00296e4bf7d"
+    },
+    {
+      "title_ru": "OpenAI отстает от внутреннего плана по выручке",
+      "title_en": "OpenAI trailing internal revenue goal",
+      "date": "2026-12-05",
+      "summary": "Компания OpenAI отстает от внутреннего плана по выручке. Годовая выручка компании, по сообщениям, составляет около 50 миллиардов долларов и была стабильной в течение квартала.",
+      "category": "ai",
+      "region": "США",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.taipeitimes.com",
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868893",
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-05",
+      "id": "a138aa404018"
+    },
+    {
+      "title_ru": "Медицинские страховки в ЮАР повысят взносы",
+      "title_en": "More than a debit order: Why your medical aid matters",
+      "date": "2026-12-03",
+      "summary": "Медицинские страховые схемы в ЮАР объявили о ежегодном повышении взносов. Потребителям рекомендуется оценивать баланс между доступностью и адекватным покрытием при выборе страховки.",
+      "category": "life",
+      "region": "ЮАР",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/partner-content/2026-12-03-more-than-a-debit-order-why-your-medical-aid-matters/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "30e9678a3be4"
+    },
+    {
+      "title_ru": "Стигма в медучреждениях мешает лечению ВИЧ в ЮАР",
+      "title_en": "The fear of stigma in health facilities is keeping some people living with HIV out of care",
+      "date": "2026-12-03",
+      "summary": "Несмотря на крупнейшую в мире программу лечения ВИЧ, стигма и дискриминация в системе здравоохранения продолжают отталкивать людей с ВИЧ от получения необходимой медицинской помощи в ЮАР.",
+      "category": "life",
+      "region": "ЮАР",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/thought-leader/2026-12-03-the-fear-of-stigma-in-health-facilities-is-keeping-some-people-living-with-hiv-out-of-care/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "f7e560c096ec"
+    },
+    {
+      "title_ru": "В Эсватини сохраняется дефицит препаратов для профилактики ВИЧ",
+      "title_en": "In Eswatini, the HIV prevention breakthrough exists, but most people still can't access it",
+      "date": "2026-12-03",
+      "summary": "В Эсватини сохраняется критическая нехватка инъекционных препаратов для доконтактной профилактики ВИЧ, таких как ленакапавир. Уязвимые группы населения не имеют доступа к этим средствам.",
+      "category": "life",
+      "region": "Эсватини",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/thought-leader/2026-12-03-in-eswatini-the-hiv-prevention-breakthrough-exists-but-most-people-still-can-t-access-it/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "cae91f1dc23f"
+    },
+    {
+      "title_ru": "Турецкий апелляционный суд отменил решение о роспуске ЛГБТК-группы",
+      "title_en": "Turkish appeals court overturns order to dissolve LGBTQ+ rights group",
+      "date": "2026-12-04",
+      "summary": "Апелляционный суд в западной Турции отменил решение о роспуске правозащитной ЛГБТК-группы. Суд постановил, что изображения геев или трансгендерных людей не могут считаться непристойными только на этом основании.",
+      "category": "conflicts",
+      "region": "Турция",
+      "perspective": "Суд постановил, что изображения геев или трансгендерных людей не могут считаться непристойными только на этом основании.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.turkishminute.com"
+      ],
+      "links": [
+        "https://www.turkishminute.com/2026/12/04/turkish-appeals-court-overturns-order-to-dissolve-lgbtq-rights-group/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "ee7349389b0b"
+    },
+    {
+      "title_ru": "Инциденты против мечетей в США удвоились с 2025 года",
+      "title_en": "Anti-mosque incidents in U.S. have doubled since 2025, rights group says",
+      "date": "2026-12-04",
+      "summary": "По данным правозащитной организации CAIR, количество инцидентов против мечетей в США удвоилось с 2025 года. Эскалация исламофобии началась в начале 2025 года после антимусульманских заявлений губернатора Техаса Грега Эбботта.",
+      "category": "conflicts",
+      "region": "США",
+      "perspective": "Правозащитная организация CAIR связывает рост инцидентов с антимусульманскими заявлениями губернатора Техаса.",
+      "perspective_type": "from_source",
+      "sources": [
+        "feeds.washingtonpost.com"
+      ],
+      "links": [
+        "https://www.washingtonpost.com/nation/2026/12/04/anti-mosque-incidents-us-have-doubled-since-2025-rights-group-says/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "4f8f5e4781d4"
+    },
+    {
+      "title_ru": "Эйзенкот может столкнуться с восстанием в партии из-за сделки о призыве харедим",
+      "title_en": "Eisenkot faces possible Yashar revolt over haredi conscription deal, Arab-backed minority gov't",
+      "date": "2026-12-04",
+      "summary": "Возможность создания Гади Эйзенкотом правительства меньшинства с внешней поддержкой арабских партий вызвала противодействие внутри его партии «Яшар». Сделка о призыве ультраортодоксальных евреев также вызывает разногласия.",
+      "category": "politics",
+      "region": "Израиль",
+      "perspective": "Создание правительства меньшинства с поддержкой арабских партий вызвало противодействие внутри правящей партии.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917144"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "c11b6f8f4ba1"
+    },
+    {
+      "title_ru": "Эйзенкот надеется сформировать правительство Израиля в течение недели",
+      "title_en": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "date": "2026-12-04",
+      "summary": "Гади Эйзенкот, бывший начальник генштаба, стремящийся сменить премьер-министра Биньямина Нетаньяху, заявил, что надеется сформировать новое правительство в течение следующей недели. Он пытается заручиться поддержкой ультраортодоксальной партии.",
+      "category": "politics",
+      "region": "Израиль",
+      "perspective": "Эйзенкот стремится сменить Нетаньяху и ведет переговоры с ультраортодоксальными партиями.",
+      "perspective_type": "from_source",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "355affb8270c"
+    },
+    {
+      "title_ru": "Эйзенкот близок к формированию правительства, но препятствия остаются",
+      "title_en": "Eisenkot says he's close to forming an Israeli government, but obstacles remain",
+      "date": "2026-12-03",
+      "summary": "Бывший генерал Гади Эйзенкот близок к формированию правительства Израиля, но сталкивается с препятствиями. У него есть крайний срок 6 декабря для формирования правительства, но он может запросить двухнедельное продление.",
+      "category": "politics",
+      "region": "Израиль",
+      "perspective": "Эйзенкот близок к формированию правительства, но сталкивается с препятствиями и может запросить продление срока.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/world/video-eisenkot-says-hes-close-to-forming-an-israeli-government-but-obstacles/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "d74bbdd8dc51"
+    },
+    {
+      "title_ru": "Переговоры Эйзенкота могут зависеть от двух ультраортодоксальных раввинов",
+      "title_en": "Eisenkot’s coalition talks could hinge on two ultra-Orthodox rabbis in their 90s",
+      "date": "2026-12-03",
+      "summary": "Переговоры лидера израильской оппозиции Гади Эйзенкота по формированию коалиции могут зависеть от решения двух ультраортодоксальных раввинов в возрасте 90 лет. У Эйзенкота есть до воскресенья, чтобы объявить о коалиции.",
+      "category": "politics",
+      "region": "Израиль",
+      "perspective": "Формирование коалиции зависит от решения двух пожилых ультраортодоксальных раввинов.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/world/article-eisenkot-coalition-israel-netanyahu/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "b17de1cc64b7"
+    },
+    {
+      "title_ru": "Европейцы могут создавать иллюзию стремления к переговорам, заявил Песков",
+      "title_en": "Европейцы могут создавать иллюзию стремления к переговорам, заявил Песков",
+      "date": "2026-12-05",
+      "summary": "Пресс-секретарь президента России Дмитрий Песков заявил, что европейцы могут создавать иллюзию стремления к переговорам. Заявление было сделано 5 декабря 2026 года.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Российский представитель заявляет, что европейские партнеры могут создавать видимость готовности к диалогу.",
+      "perspective_type": "from_source",
+      "sources": [
+        "ria.ru"
+      ],
+      "links": [
+        "https://ria.ru/20261205/peskov-2136348017.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-05",
+      "id": "49d835b4a9b7"
+    },
+    {
+      "title_ru": "Премии на российскую нефть ESPO в Китае с сентября снизились вдвое",
+      "title_en": "Премии на российскую нефть ESPO в Китае с сентября снизились вдвое",
+      "date": "2026-12-03",
+      "summary": "Премии на российскую нефть марки ESPO с поставкой в Китай в январе 2027 года к фьючерсу на Brent на бирже ICE снизились вдвое с сентября. Данные предоставлены агентством Platts (S&P Global).",
+      "category": "economy",
+      "region": "Россия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9149135"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-03",
+      "id": "e4565c3cc498"
+    },
+    {
+      "title_ru": "Тарифы «Транснефти» на транспортировку нефти вырастут на 5% в 2027 году",
+      "title_en": "Transneft’s oil transportation tariffs to increase by 5% in 2027",
+      "date": "2026-12-04",
+      "summary": "Тарифы компании «Транснефть» на транспортировку нефти будут увеличены на 5% в 2027 году. Приказ вступит в силу 1 января 2027 года.",
+      "category": "economy",
+      "region": "Россия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/economy/2229949"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-04",
+      "id": "8a3e8a112e03"
+    },
+    {
+      "title_ru": "Добыча нефти бразильской компании Brava упала на 24%",
+      "title_en": "Brazil Oil Producer Brava Output Falls 24%",
+      "date": "2026-12-05",
+      "summary": "Добыча нефти и газа бразильской компании Brava Energia в ноябре упала примерно на 24%. Снижение связано с остановкой морского месторождения Atlanta, акции компании упали на 4,16% в пятницу.",
+      "category": "economy",
+      "region": "Бразилия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/brava-energia-november-production-falls-atlanta-field-2026/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-05",
+      "id": "a29772509af7"
+    },
+    {
+      "title_ru": "Япония и США подтвердили бдительность в отношении курсов валют",
+      "title_en": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
+      "date": "2026-12-05",
+      "summary": "Министры финансов Японии и США подтвердили бдительность в отношении курсов валют на фоне ослабления иены. Встреча прошла 5 декабря 2026 года.",
+      "category": "economy",
+      "region": "Япония",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-05",
+      "id": "5c20e39ba63e"
     }
   ],
   "_stats": {
-    "total_tokens": 1362007,
-    "total_cost": 86.53949999999998
+    "total_tokens": 1380510,
+    "total_cost": 87.74303999999998
   }
 }
