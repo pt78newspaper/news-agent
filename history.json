@@ -17,235 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Израильский стартап Oraqon Labs вышел из скрытого режима после полевых испытаний",
-      "title_en": "Oraqon Labs emerges from stealth after battlefield testing",
-      "date": "2026-11-30",
-      "summary": "Израильская компания Oraqon Labs вышла из скрытого режима после полевых испытаний своей технологии оптического радара с ИИ. Технология уже развернута на северной границе Израиля. Компания планирует выход на рынок обороны США.",
-      "category": "tech",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/defense-and-tech/article-916556"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "f4f7deef767e"
-    },
-    {
-      "title_ru": "Сингапурский банк UOB внедрит многоязычное ИИ-решение для взаимодействия с клиентами",
-      "title_en": "UOB to deploy A*STAR's multilingual AI-powered solution to enhance customer engagement across ASEAN",
-      "date": "2026-11-30",
-      "summary": "Сингапурский банк UOB станет первым финансовым учреждением, внедряющим многоязычное ИИ-решение MERaLiON для анализа клиентских звонков. Решение разработано Агентством науки, технологий и исследований Сингапура (A*STAR).",
-      "category": "ai",
-      "region": "Сингапур",
-      "sources": [
-        "en.antaranews.com"
-      ],
-      "links": [
-        "https://en.antaranews.com/news/446407/uob-to-deploy-astars-multilingual-ai-powered-solution-to-enhance-customer-engagement-across-asean"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "1de5795be8cb"
-    },
-    {
-      "title_ru": "Израильские силы задержали американского правозащитника на Западном берегу",
-      "title_en": "Israeli forces arrest prominent American rights activist in West Bank",
-      "date": "2026-11-30",
-      "summary": "Израильские силы задержали американского правозащитника Дункана на Западном берегу. Израильские власти обвинили его в \"незаконной деятельности\". Задержание связано с его работой по защите палестинских гражданских лиц.",
-      "category": "conflicts",
-      "region": "Израиль/Палестина",
-      "perspective": "Израиль обвиняет активиста в незаконной деятельности, в то время как правозащитные организации могут рассматривать это как преследование за защиту гражданских лиц.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/28/781769/israeli-forces-nab-prominent-american-rights-activist-in-occupied-west-bank-deportation-hearing-set"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "94dd11b11218"
-    },
-    {
-      "title_ru": "Израиль требует смертной казни для палестинца, обвиняемого в убийстве поселенца",
-      "title_en": "Israel seeks death penalty for Palestinian accused of killing settler in West Bank",
-      "date": "2026-11-30",
-      "summary": "Израильская военная прокуратура уведомила семью убитого в сентябре поселенца Натанеля Шукруна о намерении предъявить обвинение палестинцу Кадри Самаре. Израиль требует применения смертной казни по данному делу.",
-      "category": "conflicts",
-      "region": "Израиль/Палестина",
-      "perspective": "Израиль рассматривает это как борьбу с терроризмом, в то время как палестинская сторона может считать это частью оккупационного правосудия.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/29/781930/israel-seeks-death-penalty-for-palestinian-accused-of-killing-settler-in-occupied-west-bank"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "0b12ab216b19"
-    },
-    {
-      "title_ru": "Японские компании сталкиваются с давлением китайских конкурентов по всему миру",
-      "title_en": "Japanese companies feel heat from Chinese rivals worldwide, data shows",
-      "date": "2026-11-30",
-      "summary": "Данные показывают, что японские компании испытывают растущее давление со стороны китайских конкурентов на мировых рынках. Это отражает изменение глобальной конкурентной среды в различных отраслях промышленности.",
-      "category": "economy",
-      "region": "Япония",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/business/companies/japanese-companies-feel-heat-from-chinese-rivals-worldwide-data-shows"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "43b7a98f645a"
-    },
-    {
-      "title_ru": "Nissan продаст завод в Мексике компании VinFast",
-      "title_en": "Nissan to sell Mexico plant to VinFast, holding off Chinese rivals",
-      "date": "2026-11-30",
-      "summary": "Японский автопроизводитель Nissan договорился о продаже своего завода в Мексике вьетнамской компании VinFast. Сделка направлена на сдерживание китайских конкурентов на американском рынке.",
-      "category": "economy",
-      "region": "Мексика",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/business/automobiles/nissan-to-sell-mexico-plant-to-vinfast-holding-off-chinese-rivals"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "317b92a131ce"
-    },
-    {
-      "title_ru": "Россия заявила о развитии партнерских отношений с КНДР",
-      "title_en": "Песков заявил о планах России развивать партнерские отношения с КНДР",
-      "date": "2026-11-30",
-      "summary": "Пресс-секретарь президента России Дмитрий Песков заявил, что Россия и КНДР дорожат дружественными двусторонними отношениями. Москва подтвердила намерение продолжать развивать отношения с Пхеньяном.",
-      "category": "politics",
-      "region": "Россия",
-      "perspective": "Россия позиционирует это как развитие традиционных дружественных отношений, в то время как западные страны могут рассматривать это как усиление антизападного альянса.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9145870"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "d3ef067ac85b"
-    },
-    {
-      "title_ru": "Россия сделает все для обеспечения Приднестровья светом и теплом",
-      "title_en": "Россия сделает все, чтобы обеспечить ПМР светом и теплом, заявил Карасин",
-      "date": "2026-11-30",
-      "summary": "Сенатор РФ Григорий Карасин заявил, что Россия предпримет все необходимые меры для обеспечения Приднестровья электроэнергией и теплом. Заявление сделано 30 ноября 2026 года.",
-      "category": "politics",
-      "region": "Россия/Приднестровье",
-      "perspective": "Россия представляет это как гуманитарную помощь и поддержку союзника, в то время как Молдова и Украина могут рассматривать это как вмешательство во внутренние дела.",
-      "perspective_type": "assumed",
-      "sources": [
-        "ria.ru"
-      ],
-      "links": [
-        "https://ria.ru/20261130/rossija-2134939957.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "51294ccfae56"
-    },
-    {
-      "title_ru": "Командующий КСИР пообещал отомстить за погибших иранских моряков",
-      "title_en": "IRGC Navy vows revenge for Iranian sailors martyred during US-Israeli aggression",
-      "date": "2026-11-30",
-      "summary": "Командующий ВМС Корпуса стражей исламской революции Ирана поклялся отомстить за гибель иранских моряков на кораблях \"Джошан\", \"Саханд\", \"Сабалан\" и \"Дена\". Заявление сделано в связи с предполагаемой агрессией США и Израиля.",
-      "category": "statement",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/28/781782/irgc-navy-vows-revenge-for-iranian-sailors-martyred-during-us-israeli-aggression"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "cd6d43eef110"
-    },
-    {
-      "title_ru": "В Германии обнаружен редкий бронзовый меч и захоронение с наконечником стрелы",
-      "title_en": "В Германии нашли редкий бронзовый меч и захоронение мужчины с наконечником стрелы в груди",
-      "date": "2026-11-30",
-      "summary": "Немецкие археологи обнаружили несколько древних погребений бронзового века при подготовке к строительству ветропарка. Среди находок — редкий бронзовый меч и захоронение мужчины с наконечником стрелы в груди.",
-      "category": "culture",
-      "region": "Германия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/archeology/v-germanii-redkii-bronzovyi"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "4edf23ac7ea6"
-    },
-    {
-      "title_ru": "Помощник президента РФ призвал привлекать молодежь к решению климатических проблем",
-      "title_en": "Эдельгериев призвал привлекать молодежь к решению климатических проблем",
-      "date": "2026-11-30",
-      "summary": "Помощник президента России Ильяс Эдельгериев заявил о важности привлечения молодежи к решению климатических проблем. Особое значение он придал региональным площадкам для выработки эффективных решений.",
-      "category": "ecology",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/obschestvo/28369149"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "b11090fc6d2b"
-    },
-    {
-      "title_ru": "ЦБ готовит нормы о «периоде охлаждения» при переводе криптовалюты за рубеж",
-      "title_en": "CBR prepares rules on 'cooling-off period' for cross-border cryptocurrency transfers",
-      "date": "2026-11-30",
-      "summary": "Центробанк России введет обязательный «период охлаждения» для трансграничных переводов криптовалюты. По словам первого зампреда регулятора Владимира Чистюхина, мера позволит клиентам обдумать операцию и отозвать ее.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9146328"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "6c72e07715a1"
-    },
-    {
-      "title_ru": "Белок тихоходок защитил клетки дыхательных путей от повреждений",
-      "title_en": "Tardigrade protein protected airway cells from damage",
-      "date": "2026-11-30",
-      "summary": "Российские биологи выяснили, что временная выработка защитного белка тихоходок в клетках дыхательных путей снижает повреждение ДНК от противоопухолевого препарата блеомицина. Эксперимент показал, что белок не нарушает деление клеток.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/medicine/belok-tihohodok-zashhitil-kletki"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "4bb720a2e844"
-    },
-    {
       "title_ru": "SpaceX планирует ежегодно запускать чипы на $19 млрд в космос",
       "title_en": "SpaceX is planning to launch $19 billion of chips into space every year",
       "date": "2026-12-01",
@@ -278,23 +49,6 @@
       "is_development": false,
       "first_reported": "2026-12-01",
       "id": "dfa7ffbdfdb2"
-    },
-    {
-      "title_ru": "Одиночество продлило жизнь шмелям",
-      "title_en": "Loneliness extended life of bumblebees",
-      "date": "2026-11-30",
-      "summary": "Российские ученые обнаружили, что у шмелей одиночество продлевает жизнь, в отличие от муравьев и пчел, у которых отделение от сородичей сокращает продолжительность жизни рабочих особей.",
-      "category": "ai",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/biology/odinochestvo-shmeli-dolgoletie"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "502669c3afae"
     },
     {
       "title_ru": "Что первично: приводит ли одиночество к опасному поведению в интернете или наоборот?",
@@ -380,23 +134,6 @@
       "is_development": false,
       "first_reported": "2026-12-02",
       "id": "c431f833d5bf"
-    },
-    {
-      "title_ru": "Польская янтарная промышленность борется за выживание после санкций ЕС",
-      "title_en": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-      "date": "2026-11-30",
-      "summary": "Санкции ЕС отрезали польских производителей янтаря от российских поставок сырья. Производители вынуждены искать новые источники и доказывать происхождение камня, который имеет мало геологических отличительных признаков.",
-      "category": "economy",
-      "region": "Польша",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-11-30",
-      "id": "f67299c465dd"
     },
     {
       "title_ru": "Индия расширяет парламент",
@@ -1997,10 +1734,231 @@
       "is_development": false,
       "first_reported": "2026-12-07",
       "id": "b19223ec66b2"
+    },
+    {
+      "title_ru": "Китайские физики создали устойчивые пузыри с помощью вибрации",
+      "title_en": "Chinese physicists create 'everlasting' bubbles with vibration",
+      "date": "2026-12-08",
+      "summary": "Китайские ученые в ходе эксперимента случайно обнаружили, что вибрация позволяет создавать пузыри, которые не лопаются в течение длительного времени. Исследование проводилось в рамках другого эксперимента.",
+      "category": "tech",
+      "region": "Китай",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/physics/vibratsiya-nelopayushhiesya-puzyri"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-08",
+      "id": "3419f0c4f68a"
+    },
+    {
+      "title_ru": "Торговая группа дата-центров обязывает участников подписать обязательства по энерго- и водопотреблению",
+      "title_en": "The Data Center Industry Promises It’s Going to Do Better",
+      "date": "2026-12-08",
+      "summary": "Основная торговая ассоциация индустрии дата-центров требует от участников подписать обязательства по использованию энергии и воды. Это происходит на фоне растущего общественного сопротивления отрасли.",
+      "category": "tech",
+      "region": "США",
+      "sources": [
+        "Wired"
+      ],
+      "links": [
+        "https://www.wired.com/story/data-center-industry-promises-water-energy/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-08",
+      "id": "bde250b356df"
+    },
+    {
+      "title_ru": "Nvidia получила китайское одобрение на покупку Mellanox, что позволило Китаю покупать тысячи GPU",
+      "title_en": "Nvidia-China 'secret deal' to buy Mellanox allowed Beijing to buy thousands of top chips - report",
+      "date": "2026-12-08",
+      "summary": "Nvidia потребовалось одобрение Китая для покупки Mellanox по антимонопольным правилам Пекина. Этот шаг позволил китайским компаниям покупать ускорители GPU Nvidia.",
+      "category": "ai",
+      "region": "Китай",
+      "sources": [
+        "The Jerusalem Post"
+      ],
+      "links": [
+        "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917500"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-08",
+      "id": "556c781fc759"
+    },
+    {
+      "title_ru": "Более 4,4 млн южноафриканцев страдают от хронической одышки, многие не знают причин",
+      "title_en": "One in three SA adults struggle to catch their breath. Many don't know why",
+      "date": "2026-12-07",
+      "summary": "Более 4,4 миллиона взрослых в ЮАР страдают от значительной хронической одышки, часто не успевая за сверстниками. Глобальное исследование показывает, что многие не знают основных причин состояния.",
+      "category": "life",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/health/2026-12-07-one-in-three-sa-adults-struggle-to-catch-their-breath-many-don-t-know-why/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-07",
+      "id": "f3d93c55ae81"
+    },
+    {
+      "title_ru": "Богатство миллиардеров Мексики выросло на 60% за год",
+      "title_en": "Wealth accumulation is skyrocketing among the richest of the rich, especially in Mexico",
+      "date": "2026-12-07",
+      "summary": "Совокупное богатство миллиардеров Мексики увеличилось на 60% в этом году — с 167,1 млрд долларов до 267,3 млрд. Темпы роста значительно превышают средние по Америке и миру.",
+      "category": "life",
+      "region": "Мексика",
+      "sources": [
+        "mexiconewsdaily.com"
+      ],
+      "links": [
+        "https://mexiconewsdaily.com/news/wealth-accumulation-skyrocketing-among-richest-rich-especially-mexico/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-07",
+      "id": "927a8ae8f479"
+    },
+    {
+      "title_ru": "Студенты заблокировали вход в школу в Марселе в знак протеста",
+      "title_en": "Students blockade Marseille school as youth protests continue",
+      "date": "2026-12-07",
+      "summary": "Около 100 студентов заблокировали вход в школу в Марселе, требуя действий от французского правительства. Акция является частью продолжающихся молодежных протестов.",
+      "category": "conflicts",
+      "region": "Франция",
+      "sources": [
+        "Press TV"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/07/782575/students-blockade-marseille-school-as-youth-protests-continue"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-07",
+      "id": "7a182f89e903"
+    },
+    {
+      "title_ru": "Суданская армия перебрасывает войска и тяжелое вооружение в штат Голубой Нил",
+      "title_en": "Sudan Army Rushes Troops Near Ethiopia",
+      "date": "2026-12-08",
+      "summary": "Суданская армия перемещает войска и тяжелое вооружение в штат Голубой Нил, поскольку боевики парамилитарных формирований продвигаются к его столице Эд-Дамазин.",
+      "category": "conflicts",
+      "region": "Судан",
+      "sources": [
+        "The Rio Times"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/sudan-army-troops-blue-nile-rsf-ed-damazin/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-08",
+      "id": "af30c26768b4"
+    },
+    {
+      "title_ru": "В Крыму шесть городов частично обесточены",
+      "title_en": "Six cities in Crimea partially without electricity",
+      "date": "2026-12-07",
+      "summary": "Шесть городов в Крыму остались частично без электроснабжения. Информация о причинах отключения не уточняется.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "РИА Новости"
+      ],
+      "links": [
+        "https://ria.ru/20261208/fedorovtseva-2137022710.html"
+      ],
+      "is_development": true,
+      "first_reported": "2026-12-07",
+      "id": "60840342853b"
+    },
+    {
+      "title_ru": "Банк России запретил использовать криптовалюту при расчете собственных средств",
+      "title_en": "Crypto cannot be used for own funds calculation",
+      "date": "2026-12-07",
+      "summary": "Банк России определил минимальные кредитные рейтинги для активов, которые могут использовать цифровые депозитарии и операторы электронных платформ при расчете собственных средств. Криптовалюта исключена из допустимых активов.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "Коммерсантъ"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9164799"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-07",
+      "id": "034decf8f3f9"
+    },
+    {
+      "title_ru": "Китай и Россия обсудили углубление сотрудничества в сфере безопасности",
+      "title_en": "21st Round Of Talks: Wang and Shoigu deepen security ties; officials criticise Japan’s rearmament",
+      "date": "2026-12-08",
+      "summary": "Министр иностранных дел Китая Ван И и секретарь Совета безопасности России Сергей Шойгу провели встречу в Пекине. Они обсудили продвижение дипломатического и силового сотрудничества, подчеркнув региональную стабильность.",
+      "category": "politics",
+      "region": "Китай",
+      "sources": [
+        "The Times of India"
+      ],
+      "links": [
+        "https://timesofindia.indiatimes.com/world/china/china-russia-security-chiefs-hold-talks-to-deepen-strategic-coordination/articleshow/136564007.cms"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-08",
+      "id": "791700b3565a"
+    },
+    {
+      "title_ru": "В ЮАР заместитель министра финансов критикует расовый подход к расширению экономических прав",
+      "title_en": "Masondo’s empowerment argument shows welcome scope for non-racial thinking",
+      "date": "2026-12-07",
+      "summary": "Заместитель министра финансов Дэвид Масондо подверг критике расовую политику BEE, открывая путь для классового подхода к восстановлению справедливости. Его позиция близка к альтернативам, предлагаемым Институтом расовых отношений.",
+      "category": "politics",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/thought-leader/2026-12-07-masondo-s-empowerment-argument-shows-welcome-scope-for-non-racial-thinking/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-07",
+      "id": "4ce941dfa739"
+    },
+    {
+      "title_ru": "В Петербурге назначен координатор отделения ЛДПР",
+      "title_en": "LDPR branch coordinator appointed in St. Petersburg",
+      "date": "2026-12-08",
+      "summary": "Должность координатора отделения ЛДПР в Санкт-Петербурге занял депутат заксобрания региона и ветеран боевых действий Иван Есипов.",
+      "category": "politics",
+      "region": "Россия",
+      "sources": [
+        "ТАСС"
+      ],
+      "links": [
+        "https://tass.ru/politika/28396077"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-08",
+      "id": "ba769c502694"
+    },
+    {
+      "title_ru": "Турция планирует сократить выбросы на 1,5 млн тонн с помощью запрета на пластик",
+      "title_en": "Türkiye targets 1.5M tons in emissions cuts with plastic ban",
+      "date": "2026-12-08",
+      "summary": "Турция намерена сократить потребление одноразового пластика примерно на 750 тысяч тонн в год и сократить выбросы, эквивалентные 1,5 млн тонн углекислого газа, с помощью новых ограничений на одноразовый пластик.",
+      "category": "ecology",
+      "region": "Турция",
+      "sources": [
+        "Daily Sabah"
+      ],
+      "links": [
+        "https://www.dailysabah.com/turkiye/turkiye-targets-15m-tons-in-emissions-cuts-with-plastic-ban/news"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-08",
+      "id": "80b8d60067f8"
     }
   ],
   "_stats": {
-    "total_tokens": 1416244,
-    "total_cost": 90.02777999999998
+    "total_tokens": 1431877,
+    "total_cost": 91.01349999999998
   }
 }
