@@ -17,57 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "В Австралии опубликованы результаты школьных тестов NAPLAN",
-      "title_en": "School NAPLAN results go public",
-      "date": "2026-12-02",
-      "summary": "В Австралии опубликованы результаты национальных школьных тестов NAPLAN. Результаты по письменным работам более миллиона учащихся остаются недоступными для публики.",
-      "category": "life",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/world/school-naplan-results-go-public-20261202-p61izw.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "b482ef06514c"
-    },
-    {
-      "title_ru": "Американский фонд совершил рейд на акции австралийской газовой компании Santos",
-      "title_en": "US fund raids shares of Australian gas giant Santos",
-      "date": "2026-12-02",
-      "summary": "Американский управляющий фондом начал внебиржевой корпоративный рейд на акции австралийской газовой компании Santos. Цель — приобрести 9,9% акций, что может стоить до 3,4 миллиарда долларов.",
-      "category": "economy",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/business/companies/us-fund-raids-shares-of-australian-gas-giant-santos-20261202-p61iy9.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "c431f833d5bf"
-    },
-    {
-      "title_ru": "Министерство энергетики США запускает программу финансирования радикальных энергоидей",
-      "title_en": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
-      "date": "2026-12-02",
-      "summary": "Агентство ARPA-E Министерства энергетики США запускает новую программу финансирования. Программа предусматривает выделение небольших сумм на разработку радикальных идей в области чистой энергетики.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "www.wired.com"
-      ],
-      "links": [
-        "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "b5d0469e3cf8"
-    },
-    {
       "title_ru": "Японская JERA планирует создать глобальную сеть СПГ-терминалов и электростанций",
       "title_en": "Japan's JERA envisions worldwide network of LNG terminals, power plants",
       "date": "2026-12-03",
@@ -85,40 +34,6 @@
       "id": "57726d39b6a1"
     },
     {
-      "title_ru": "В Африке обнаружено 15 новых видов хищных тихоходок",
-      "title_en": "В Африке обнаружили 15 ранее неизвестных видов хищных тихоходок",
-      "date": "2026-12-02",
-      "summary": "Ученые обнаружили в Африке 15 ранее неизвестных видов хищных тихоходок. Открытие расширяет представления о биоразнообразии этих микроскопических существ.",
-      "category": "tech",
-      "region": "Африка",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/biology/15-vidov-hishhnyh-tihohodok"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "020336c53765"
-    },
-    {
-      "title_ru": "AWS впервые предоставляет доступ к Anthropic Claude в локальных дата-центрах",
-      "title_en": "AWS is making Anthropic Claude available on-premises for the first time",
-      "date": "2026-12-02",
-      "summary": "Amazon Web Services интегрировала ИИ-модель Claude от Anthropic в свою инфраструктуру AI Factories. Это позволяет клиентам AWS впервые использовать модель Claude в своих локальных дата-центрах.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "2a7aa13d89b8"
-    },
-    {
       "title_ru": "В Газе возобновили сложные операции на мозге в больнице Аль-Шифа",
       "title_en": "Gaza’s Al-Shifa Hospital revives critical brain surgery services using salvaged equipment",
       "date": "2026-12-03",
@@ -134,23 +49,6 @@
       "is_development": false,
       "first_reported": "2026-12-03",
       "id": "a7554e49fe37"
-    },
-    {
-      "title_ru": "В России в 2027 году необходимо заменить права, продленные в 2024 году",
-      "title_en": "ГИБДД: в 2027 году нужно заменить права тем, кто продлил их в 2024 году",
-      "date": "2026-12-02",
-      "summary": "Госавтоинспекция России сообщила, что в 2027 году водители должны заменить водительские удостоверения, если они воспользовались автоматическим трехлетним продлением в 2024 году. Речь идет о правах, срок действия которых истекал в 2024 году.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9147733"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "cf856e94cacf"
     },
     {
       "title_ru": "В Бейруте тысячи протестовали против передачи дела о грузовике Хезболлы в Судебный совет",
@@ -195,23 +93,6 @@
       "id": "eb244d185c77"
     },
     {
-      "title_ru": "Россия угрожает отменой олимпийской заявки Мюнхена из-за запрета на участие в хоккейном ЧМ",
-      "title_en": "Russia threatens Munich Olympic bid over hockey ban",
-      "date": "2026-12-02",
-      "summary": "Министр спорта России заявил, что олимпийская заявка Мюнхена может быть аннулирована, если Россия будет исключена из чемпионата мира по хоккею 2027 года в Германии. Международный олимпийский комитет не поддержал это заявление.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/russia-threatens-munich-olympic-bid-over-hockey-ban/a-80119550?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "c0d068f8c7fb"
-    },
-    {
       "title_ru": "В Великобритании запретят больницам и школам платить выкуп хакерам",
       "title_en": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
       "date": "2026-12-03",
@@ -244,91 +125,6 @@
       "is_development": false,
       "first_reported": "2026-12-03",
       "id": "f68b6c4072bd"
-    },
-    {
-      "title_ru": "В России обвинили замглавы Росмолодежи и проректора «Синергии» в мошенничестве",
-      "title_en": "Замглаву Росмолодежи и проректора «Синергии» обвинили в мошенничестве",
-      "date": "2026-12-02",
-      "summary": "Заместителю руководителя Росмолодежи Денису Аширову и проректору университета «Синергия» Михаилу Ерофееву предъявлены обвинения в мошенничестве в особо крупном размере. Им инкриминируется часть 4 статьи 159 УК РФ.",
-      "category": "politics",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9148307"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "ad2d76ffd8db"
-    },
-    {
-      "title_ru": "В Испании женские права могут быть пересмотрены с приходом к власти правой коалиции",
-      "title_en": "En Espagne, les acquis féministes à l'épreuve de l'arrivée de l'alliance PP-Vox au pouvoir",
-      "date": "2026-12-02",
-      "summary": "С приходом к власти в Испании коалиции Народной партии и правой партии Vox может произойти пересмотр феминистских завоеваний. Страна долгое время считалась пионером в борьбе с насилием против женщин.",
-      "category": "politics",
-      "region": "Испания",
-      "sources": [
-        "www.france24.com"
-      ],
-      "links": [
-        "https://www.france24.com/fr/europe/20261202-espagne-acquis-f%C3%A9ministes-%C3%A9preuve-arriv%C3%A9e-alliance-pp-vox-pouvoir"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "09de7b753e96"
-    },
-    {
-      "title_ru": "Президент Ирана Пезешкиан выступает за мир, отвергая медийные позы — официальный представитель",
-      "title_en": "President Pezeshkian stands for peace, rejects media posturing: Official",
-      "date": "2026-12-02",
-      "summary": "Заместитель по коммуникациям в офисе президента Ирана заявил, что президент Масуд Пезешкиан выступает за мир и отвергает медийные позы. Он также отметил различия между позициями президентов Ирана и США.",
-      "category": "statement",
-      "region": "Иран",
-      "sources": [
-        "en.irna.ir"
-      ],
-      "links": [
-        "https://en.irna.ir/news/86338378/President-Pezeshkian-stands-for-peace-rejects-media-posturing"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "90a0aab07c5c"
-    },
-    {
-      "title_ru": "В Ватикане обнаружили новые детали техники Микеланджело при реставрации фрески",
-      "title_en": "Vatican restorers discover new details about how Michelangelo painted famous Sistine Chapel fresco",
-      "date": "2026-12-02",
-      "summary": "Реставраторы Ватикана обнаружили новые детали техники Микеланджело во время чистки фрески «Страшный суд» в Сикстинской капелле. Считается, что мастер использовал кисти с несколькими головками для создания скульптурных эффектов.",
-      "category": "culture",
-      "region": "Ватикан",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/world/article-michelangelo-the-last-judgement-sistine-chapel-self-portrait-painting/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "130d1dd003d7"
-    },
-    {
-      "title_ru": "В Новополоцке работает комплекс по переработке ТКО в техногрунт и топливо",
-      "title_en": "Превратить отходы в техногрунт и топливо. Как работает комплекс по обращению с ТКО в Новополоцке",
-      "date": "2026-12-02",
-      "summary": "В Новополоцке (Беларусь) работает комплекс по обращению с твердыми коммунальными отходами. Комплекс перерабатывает отходы в техногрунт и топливо, достигнув целевого показателя в 80% загрузки сортировочного оборудования.",
-      "category": "ecology",
-      "region": "Беларусь",
-      "sources": [
-        "www.belta.by"
-      ],
-      "links": [
-        "https://belta.by/regions/view/prevratit-othody-v-tehnogrunt-i-toplivo-kak-rabotaet-kompleks-po-obrascheniju-s-tko-v-novopolotske-813731-2026/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "265b03f582e4"
     },
     {
       "title_ru": "Beetaloo приближается к началу добычи газа в Северной территории Австралии",
@@ -550,23 +346,6 @@
       "is_development": false,
       "first_reported": "2026-12-04",
       "id": "0e3dd05e6d3e"
-    },
-    {
-      "title_ru": "World Athletics сохраняет запрет на участие России, несмотря на изменения в спортивном ландшафте",
-      "title_en": "World Athletics stands firm on Russia ban despite shifting sports landscape",
-      "date": "2026-12-02",
-      "summary": "Президент World Athletics заявил, что организация сохраняет запрет на участие российских и белорусских спортсменов в соревнованиях. Он отказался комментировать решения других спортивных организаций, допускающих их возвращение.",
-      "category": "politics",
-      "region": "Мир",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/world/article-world-athletics-stands-firm-on-russia-ban-despite-shifting-sports/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-02",
-      "id": "70cd444cc79a"
     },
     {
       "title_ru": "Fujifilm анонсировала камеру X-T6 с улучшенным автофокусом",
@@ -1974,10 +1753,248 @@
       "is_development": false,
       "first_reported": "2026-12-09",
       "id": "3c36a05dd46a"
+    },
+    {
+      "title_ru": "Mophie выпустила аккумуляторный чехол Juice Pack Extreme для iPhone 18 Pro",
+      "title_en": "Mophie Juice Pack Extreme launches, adds 3,800mAh battery, kickstand to iPhone 18 Pro",
+      "date": "2026-12-10",
+      "summary": "Компания Mophie представила защитный аккумуляторный чехол Juice Pack Extreme для iPhone 18 Pro и iPhone 18 Pro Max. Аккумулятор емкостью 3800 мАч, по заявлению производителя, увеличивает время ежедневного использования смартфона до полутора раз.",
+      "category": "tech",
+      "region": "Китай",
+      "sources": [
+        "gizmochina.com"
+      ],
+      "links": [
+        "https://www.gizmochina.com/2026/12/10/mophie-juice-pack-extreme-iphone-18-pro-battery-case/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "143df8216165"
+    },
+    {
+      "title_ru": "В России разработали ИИ-систему для подбора наказаний соучастникам преступлений",
+      "title_en": "Без «человеческого фактора» и усталости судей: в России разработали ИИ-систему подбора наказаний соучастникам преступлений",
+      "date": "2026-12-10",
+      "summary": "Ученые Тюменского государственного университета создали компьютерную программу, которая анализирует роли преступников в группе и подбирает наказание на основе тысяч реальных судебных прецедентов.",
+      "category": "ai",
+      "region": "Россия",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/column/ii-sistema-podbora-nakazanij"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "1bceb8e84319"
+    },
+    {
+      "title_ru": "Минобрнауки России призвало перестроить систему высшего образования из-за ИИ",
+      "title_en": "Минобрнауки призвало перестроить систему высшего образования в России из-за ИИ",
+      "date": "2026-12-09",
+      "summary": "Глава Минобрнауки Валерий Фальков заявил о необходимости полной перестройки системы высшего образования в России из-за развития искусственного интеллекта, который, по его мнению, меняет весь уклад жизни.",
+      "category": "ai",
+      "region": "Россия",
+      "sources": [
+        "kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9166898"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-09",
+      "id": "53409c72042c"
+    },
+    {
+      "title_ru": "Google обновила протокол покупок для прямой покупки из рекламы на YouTube",
+      "title_en": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "date": "2026-12-10",
+      "summary": "Google обновила протокол покупок, чтобы пользователи могли совершать покупки напрямую из рекламы на YouTube. В США на мобильных устройствах и телевизорах можно будет оформить заказ в несколько шагов.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "60007563a26a"
+    },
+    {
+      "title_ru": "В ЛНР установят дополнительно 150 генераторов для теплоснабжения",
+      "title_en": "В ЛНР установят еще 150 генераторов для обеспечения теплоснабжения",
+      "date": "2026-12-10",
+      "summary": "В Луганскую Народную Республику поставят еще 150 генераторов для обеспечения теплоснабжения. Ранее в регион уже было поставлено около 60 единиц техники.",
+      "category": "life",
+      "region": "Россия",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/obschestvo/28405913"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "295378e7e5a5"
+    },
+    {
+      "title_ru": "Правительство России выделило 8,4 млрд рублей на лекарства для льготников",
+      "title_en": "Мурашко: регионы получат на лекарства для льготников еще более 8 млрд рублей",
+      "date": "2026-12-09",
+      "summary": "Правительство России приняло решение выделить из резервного фонда почти 8,4 млрд рублей на лекарственное обеспечение льготных категорий граждан. Об этом сообщил министр здравоохранения Михаил Мурашко.",
+      "category": "life",
+      "region": "Россия",
+      "sources": [
+        "kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9167376"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-09",
+      "id": "13a9a5939e8a"
+    },
+    {
+      "title_ru": "Палата представителей США приняла закон Pray Safe Act",
+      "title_en": "US House passes Pray Safe Act amid rising antisemitism, threats to houses of worship",
+      "date": "2026-12-10",
+      "summary": "Палата представителей США приняла закон Pray Safe Act на фоне роста антисемитизма и угроз местам отправления культа. Еврейские организации поддержали принятие законопроекта, за который они боролись несколько лет.",
+      "category": "conflicts",
+      "region": "США",
+      "sources": [
+        "jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/diaspora/antisemitism/article-917807"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "5e324b2b4273"
+    },
+    {
+      "title_ru": "Турецкий суд заблокировал 69 аккаунтов из-за публикаций о смерти бывшего министра",
+      "title_en": "Turkish court orders 69 accounts blocked over posts about former minister’s death",
+      "date": "2026-12-10",
+      "summary": "Турецкий суд распорядился заблокировать доступ к 69 социальным аккаунтам в Турции из-за публикаций о смерти бывшего министра юстиции Бекира Боздага. Прокуратура начала расследование всех постов о его смерти.",
+      "category": "conflicts",
+      "region": "Турция",
+      "sources": [
+        "turkishminute.com"
+      ],
+      "links": [
+        "https://www.turkishminute.com/2026/12/10/turkish-court-orders-69-accounts-blocked-over-posts-about-former-ministers-death/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "536c63d5ac4d"
+    },
+    {
+      "title_ru": "Иран разрешил экспортерам выполнять валютные обязательства через импорт продовольствия",
+      "title_en": "Iranian exporters allowed to settle currency obligations by importing essential goods",
+      "date": "2026-12-10",
+      "summary": "Иран разрешил экспортерам выполнять обязательства по репатриации иностранной валюты путем импорта пшеницы, соевых бобов, риса и кукурузы. Это позволяет импортировать основные товары для выполнения валютных обязательств.",
+      "category": "economy",
+      "region": "Иран",
+      "sources": [
+        "presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/10/782816/iranian-exporters-allowed-to-settle-currency-obligations-by-importing-essential-goods"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "e12f67d7d17b"
+    },
+    {
+      "title_ru": "Президент Ирана назвал несырьевой экспорт стратегической необходимостью",
+      "title_en": "Pezeshkian: Non-oil exports a 'strategic necessity' for Iran's economic resilience",
+      "date": "2026-12-10",
+      "summary": "Президент Ирана Масуд Пезешкиян заявил, что несырьевой экспорт является стратегической необходимостью для устойчивости экономики страны. Он подчеркнул важность стабильности политики, расширения возможностей частного сектора и отказа от продажи сырья.",
+      "category": "economy",
+      "region": "Иран",
+      "sources": [
+        "presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/10/782814/pezeshkian-non-oil-exports-a-strategic-necessity-for-irans-economic-resilience"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "591cab3b0a43"
+    },
+    {
+      "title_ru": "Президент Франции поручил провести консультации по датам выборов 2027 года",
+      "title_en": "2027 French presidential election: Under pressure, Macron signals possible change to controversial voting dates",
+      "date": "2026-12-10",
+      "summary": "Президент Франции Эмманюэль Макрон поручил министру внутренних дел Лорану Нуньесу провести дополнительные консультации по избирательному календарю. Выбор 2 мая для второго тура выборов вызвал сильную критику в течение нескольких недель.",
+      "category": "politics",
+      "region": "Франция",
+      "sources": [
+        "lemonde.fr"
+      ],
+      "links": [
+        "https://www.lemonde.fr/en/politics/article/2026/12/10/2027-presidential-election-under-pressure-macron-signals-possible-change-to-controversial-voting-dates_6799960_5.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "e857738b2be1"
+    },
+    {
+      "title_ru": "Верховный суд Южной Кореи вынесет решение по делу бывшего министра на следующей неделе",
+      "title_en": "Supreme Court to rule on ex-interior minister's insurrection case next week",
+      "date": "2026-12-10",
+      "summary": "Верховный суд Южной Кореи вынесет решение на следующей неделе по делу бывшего министра внутренних дел о мятеже. Слушания назначены на 16 декабря.",
+      "category": "politics",
+      "region": "Южная Корея",
+      "sources": [
+        "yna.co.kr"
+      ],
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261210006700315"
+      ],
+      "is_development": true,
+      "first_reported": "2026-12-10",
+      "id": "4cf5a27a725b"
+    },
+    {
+      "title_ru": "В ЮАР отмечают 30-летие Конституции на фоне насилия против женщин",
+      "title_en": "Thirty years after the Constitution, violence against women exposes gap between rights and reality",
+      "date": "2026-12-10",
+      "summary": "В ЮАР отмечают 30-летие конституционной демократии и завершают кампанию \"16 дней активизма\". Сохраняющееся гендерное насилие подчеркивает глубокий разрыв между правовой защитой и реальностью жизни женщин.",
+      "category": "politics",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-12-10-thirty-years-after-the-constitution-violence-against-women-exposes-gap-between-rights-and-reality/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "086a70f270dd"
+    },
+    {
+      "title_ru": "Фотограф запечатлел 280-мегапиксельное изображение Млечного Пути",
+      "title_en": "Heavens Above: Photographer Captures Extraordinary 280-Megapixel Image of the Milky Way",
+      "date": "2026-12-10",
+      "summary": "Астрофотограф провел неделю, борясь с непредсказуемой погодой на канарском острове Ла-Пальма, чтобы получить условия для съемки 280-мегапиксельной панорамы Млечного Пути.",
+      "category": "photo",
+      "region": "Мир",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/10/heavens-above-photographer-captures-extraordinary-280-megapixel-image-of-the-milky-way/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "aaf74275ad74"
     }
   ],
   "_stats": {
-    "total_tokens": 1449014,
-    "total_cost": 92.09157999999998
+    "total_tokens": 1469238,
+    "total_cost": 93.37949999999998
   }
 }
