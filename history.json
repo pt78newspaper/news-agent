@@ -17,116 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Японская JERA планирует создать глобальную сеть СПГ-терминалов и электростанций",
-      "title_en": "Japan's JERA envisions worldwide network of LNG terminals, power plants",
-      "date": "2026-12-03",
-      "summary": "Японская энергетическая компания JERA разработала план создания глобальной сети терминалов по приему сжиженного природного газа и электростанций. Компания намерена расширить свое присутствие на мировом энергетическом рынке.",
-      "category": "tech",
-      "region": "Япония",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/business/energy/japan-s-jera-envisions-worldwide-network-of-lng-terminals-power-plants"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "57726d39b6a1"
-    },
-    {
-      "title_ru": "В Газе возобновили сложные операции на мозге в больнице Аль-Шифа",
-      "title_en": "Gaza’s Al-Shifa Hospital revives critical brain surgery services using salvaged equipment",
-      "date": "2026-12-03",
-      "summary": "Больница Аль-Шифа в секторе Газа возобновила проведение сложных операций на головном мозге. Для этого медицинский персонал использует оборудование, спасенное после разрушения инфраструктуры.",
-      "category": "life",
-      "region": "Палестина",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/30/782011/gaza-doctors-perform-brain-surgeries-with-salvaged-equipment"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "a7554e49fe37"
-    },
-    {
-      "title_ru": "В Бейруте тысячи протестовали против передачи дела о грузовике Хезболлы в Судебный совет",
-      "title_en": "Thousands rally in Beirut against Lebanese government move targeting Hezbollah",
-      "date": "2026-12-03",
-      "summary": "Тысячи человек вышли на улицы Бейрута в знак протеста против решения правительства Ливана. Правительство передало в Судебный совет дело о грузовике со взрывчаткой, принадлежащем движению Хезболла.",
-      "category": "conflicts",
-      "region": "Ливан",
-      "perspective": "Протестующие выступают против судебного преследования Хезболлы, правительство действует в рамках правового поля.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/01/782085/hezbollah-supporters-stage-mass-protest-in-beirut-against-government-move-targeting-resistance-group"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "d6574097a260"
-    },
-    {
-      "title_ru": "В Австрии, Италии и Франции прошли акции солидарности с палестинским народом",
-      "title_en": "Austrian protesters renew calls for justice for Palestine",
-      "date": "2026-12-03",
-      "summary": "Сотни человек провели акции в Австрии, Италии и Франции в Международный день солидарности с палестинским народом. В Париже протестующие требовали санкций против Израиля.",
-      "category": "conflicts",
-      "region": "Европа",
-      "perspective": "Участники акций выражают поддержку палестинцам и критикуют политику Израиля.",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.presstv.ir",
-        "www.presstv.ir",
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/11/30/781946/austrian-protesters-renew-calls-for-justice-for-palestine",
-        "https://presstv.co.uk/Detail/2026/11/30/781947/milan-hosts-rally-to-commemorate-international-day-of-solidarity-with-palestinians",
-        "https://presstv.co.uk/Detail/2026/11/30/781948/protesters-in-paris-mark-international-day-of-solidarity-with-palestine"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "eb244d185c77"
-    },
-    {
-      "title_ru": "В Великобритании запретят больницам и школам платить выкуп хакерам",
-      "title_en": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "date": "2026-12-03",
-      "summary": "В Великобритании планируется запретить государственным организациям и компаниям, отвечающим за критическую инфраструктуру, платить выкуп хакерам. За нарушение запрета может грозить штраф.",
-      "category": "economy",
-      "region": "Великобритания",
-      "sources": [
-        "feeds.bbci.co.uk"
-      ],
-      "links": [
-        "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "d68fe438f538"
-    },
-    {
-      "title_ru": "Бразилия собрала рекордный урожай сои",
-      "title_en": "Corn Fund Rises 1.09% as Soybeans Gain 0.26% | Grains, Dec 2",
-      "date": "2026-12-03",
-      "summary": "Бразилия собрала рекордный урожай сои, что определяет ситуацию с предложением на мировом рынке. Цены на кукурузу и соевые бобы выросли 2 декабря.",
-      "category": "economy",
-      "region": "Бразилия",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/grains-soy-corn-latam-wednesday-december-2-2026/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "f68b6c4072bd"
-    },
-    {
       "title_ru": "Beetaloo приближается к началу добычи газа в Северной территории Австралии",
       "title_en": "Beetaloo turns final corner in NT gas production push",
       "date": "2026-12-04",
@@ -178,125 +68,6 @@
       "id": "49b6a6379bea"
     },
     {
-      "title_ru": "Стартапы в сфере AI-кодинга интегрируют рекламу для роста",
-      "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "date": "2026-12-03",
-      "summary": "Стартапы Emergent и Replit, поддерживаемые Google, интегрируют Google Ads в свои платформы для ИИ-кодинга. Цель — помочь пользователям привлекать клиентов, однако существуют риски спама.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "189df5675b5b"
-    },
-    {
-      "title_ru": "Снижение цен на бензин в ЮАР не принесло быстрого облегчения потребителям",
-      "title_en": "Will cheaper petrol put meat back in the pot?",
-      "date": "2026-12-03",
-      "summary": "Несмотря на значительное снижение цен на бензин и парафин в ЮАР, пассажиры и семьи вряд ли увидят быстрое снижение цен на продукты или тарифы на маршрутные такси.",
-      "category": "life",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-12-03-will-cheaper-petrol-put-meat-back-in-the-pot/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "a101c2df1fc5"
-    },
-    {
-      "title_ru": "Верховный суд Южной Кореи утвердил 5-летний срок для бывшей первой леди",
-      "title_en": "(LEAD) Top court finalizes 5-yr prison term for ex-first lady in jobs-for-gifts case",
-      "date": "2026-12-03",
-      "summary": "Верховный суд Южной Кореи подтвердил пятилетний тюремный срок для бывшей первой леди Ким Джон Сук по делу о предоставлении рабочих мест в обмен на подарки.",
-      "category": "politics",
-      "region": "Южная Корея",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261203004051315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "f2645dfcd60c"
-    },
-    {
-      "title_ru": "Йемен сбил израильский беспилотник, что поставило под вопрос координацию с Саудовской Аравией",
-      "title_en": "Yemen's downing of Israeli drone puts Saudi-Israeli military coordination under scrutiny",
-      "date": "2026-12-03",
-      "summary": "Сбитие йеменскими силами израильского беспилотника над Йеменом подняло вопросы о военной координации между Саудовской Аравией и Израилем в войне в Йемене.",
-      "category": "conflicts",
-      "region": "Йемен",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/03/782245/yemeni-armys-downing-of-israeli-drone-exposes-saudi-israeli-cooperation-in-yemen-war"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "4a70301fb6c0"
-    },
-    {
-      "title_ru": "Центр Эр-Рияда впервые поражен обломками ракеты хуситов",
-      "title_en": "Arabie saoudite : le centre de Riyad touché pour la première fois par une frappe des Houthis",
-      "date": "2026-12-03",
-      "summary": "Центр столицы Саудовской Аравии Эр-Рияда впервые с 2015 года был поражен обломками ракеты, приписываемой хуситам. Ракета была перехвачена, но ее обломки упали в центре города.",
-      "category": "conflicts",
-      "region": "Саудовская Аравия",
-      "sources": [
-        "www.france24.com"
-      ],
-      "links": [
-        "https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "4b2b3ab9fbc6"
-    },
-    {
-      "title_ru": "В Запорожской области при атаке БПЛА пострадали пять сотрудников МЧС",
-      "title_en": "В Запорожской области при атаке БПЛА пострадали пять сотрудников МЧС",
-      "date": "2026-12-03",
-      "summary": "В результате атаки беспилотника по пожарной части МЧС России в Запорожской области были ранены шесть спасателей. Один из них скончался от полученных травм.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9148877"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-03",
-      "id": "366cd3662a40"
-    },
-    {
-      "title_ru": "В Ростовской области частично приостановлено движение электричек после атаки БПЛА",
-      "title_en": "В Ростовской области частично приостановлено движение электричек после атаки БПЛА",
-      "date": "2026-12-03",
-      "summary": "Над Ростовской областью за ночь сбили более 70 беспилотников. При падении одного из них повреждена контактная сеть на железнодорожном перегоне, что привело к частичному приостановлению движения электричек.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9148494"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-03",
-      "id": "aae48edc8703"
-    },
-    {
       "title_ru": "Япония откажется от повсеместного запрета соцсетей для детей по возрасту",
       "title_en": "Japan to forgo blanket age-based social media ban for children",
       "date": "2026-12-04",
@@ -314,23 +85,6 @@
       "id": "af096850f804"
     },
     {
-      "title_ru": "Суд в ЮАР отложил вынесение приговора бывшему министру обороны до января 2027 года",
-      "title_en": "Judgement in Mapisa-Nqakula case postponed to January 2027",
-      "date": "2026-12-03",
-      "summary": "Высокий суд Гаутенга в Претории отложил вынесение приговора по делу о коррупции и отмывании денег бывшего министра обороны Носививе Маписы-Нкакулы до января 2027 года. Причиной стала болезнь председательствующего судьи.",
-      "category": "politics",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-12-03-judgement-in-mapisa-nqakula-case-postponed-to-january-2027/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "7f908debac91"
-    },
-    {
       "title_ru": "Иран настаивает на выплате Сирией долгов, возникших при администрации Асада",
       "title_en": "Syria’s debts to Iran 'remain outstanding until paid': FM Araghchi",
       "date": "2026-12-04",
@@ -346,23 +100,6 @@
       "is_development": false,
       "first_reported": "2026-12-04",
       "id": "0e3dd05e6d3e"
-    },
-    {
-      "title_ru": "Fujifilm анонсировала камеру X-T6 с улучшенным автофокусом",
-      "title_en": "Fuji X-T6 Announced: Faster Focus and Better Handling",
-      "date": "2026-12-03",
-      "summary": "Компания Fujifilm представила камеру X-T6, преемницу модели X-T5. Основные улучшения касаются системы автофокуса и эргономики управления.",
-      "category": "photo",
-      "region": "Мир",
-      "sources": [
-        "photographylife.com"
-      ],
-      "links": [
-        "https://photographylife.com/news/fuji-x-t6-announced"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "11e272dd87dd"
     },
     {
       "title_ru": "Торонто рассмотрит мораторий на строительство дата-центров",
@@ -422,25 +159,6 @@
       "id": "8ffaefe9f815"
     },
     {
-      "title_ru": "Cognition достигла оценки в $78 млрд через три месяца после $48 млрд",
-      "title_en": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "date": "2026-12-03",
-      "summary": "Компания Cognition достигла оценки в 78 миллиардов долларов всего через три месяца после оценки в 48 миллиардов долларов. Компания сообщает, что ее годовой доход сейчас составляет 1,4 миллиарда долларов.",
-      "category": "ai",
-      "region": "США",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "a00296e4bf7d"
-    },
-    {
       "title_ru": "OpenAI отстает от внутреннего плана по выручке",
       "title_en": "OpenAI trailing internal revenue goal",
       "date": "2026-12-05",
@@ -460,63 +178,6 @@
       "is_development": false,
       "first_reported": "2026-12-05",
       "id": "a138aa404018"
-    },
-    {
-      "title_ru": "Медицинские страховки в ЮАР повысят взносы",
-      "title_en": "More than a debit order: Why your medical aid matters",
-      "date": "2026-12-03",
-      "summary": "Медицинские страховые схемы в ЮАР объявили о ежегодном повышении взносов. Потребителям рекомендуется оценивать баланс между доступностью и адекватным покрытием при выборе страховки.",
-      "category": "life",
-      "region": "ЮАР",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/partner-content/2026-12-03-more-than-a-debit-order-why-your-medical-aid-matters/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "30e9678a3be4"
-    },
-    {
-      "title_ru": "Стигма в медучреждениях мешает лечению ВИЧ в ЮАР",
-      "title_en": "The fear of stigma in health facilities is keeping some people living with HIV out of care",
-      "date": "2026-12-03",
-      "summary": "Несмотря на крупнейшую в мире программу лечения ВИЧ, стигма и дискриминация в системе здравоохранения продолжают отталкивать людей с ВИЧ от получения необходимой медицинской помощи в ЮАР.",
-      "category": "life",
-      "region": "ЮАР",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/thought-leader/2026-12-03-the-fear-of-stigma-in-health-facilities-is-keeping-some-people-living-with-hiv-out-of-care/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "f7e560c096ec"
-    },
-    {
-      "title_ru": "В Эсватини сохраняется дефицит препаратов для профилактики ВИЧ",
-      "title_en": "In Eswatini, the HIV prevention breakthrough exists, but most people still can't access it",
-      "date": "2026-12-03",
-      "summary": "В Эсватини сохраняется критическая нехватка инъекционных препаратов для доконтактной профилактики ВИЧ, таких как ленакапавир. Уязвимые группы населения не имеют доступа к этим средствам.",
-      "category": "life",
-      "region": "Эсватини",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/thought-leader/2026-12-03-in-eswatini-the-hiv-prevention-breakthrough-exists-but-most-people-still-can-t-access-it/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "cae91f1dc23f"
     },
     {
       "title_ru": "Турецкий апелляционный суд отменил решение о роспуске ЛГБТК-группы",
@@ -595,44 +256,6 @@
       "id": "355affb8270c"
     },
     {
-      "title_ru": "Эйзенкот близок к формированию правительства, но препятствия остаются",
-      "title_en": "Eisenkot says he's close to forming an Israeli government, but obstacles remain",
-      "date": "2026-12-03",
-      "summary": "Бывший генерал Гади Эйзенкот близок к формированию правительства Израиля, но сталкивается с препятствиями. У него есть крайний срок 6 декабря для формирования правительства, но он может запросить двухнедельное продление.",
-      "category": "politics",
-      "region": "Израиль",
-      "perspective": "Эйзенкот близок к формированию правительства, но сталкивается с препятствиями и может запросить продление срока.",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/world/video-eisenkot-says-hes-close-to-forming-an-israeli-government-but-obstacles/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "d74bbdd8dc51"
-    },
-    {
-      "title_ru": "Переговоры Эйзенкота могут зависеть от двух ультраортодоксальных раввинов",
-      "title_en": "Eisenkot’s coalition talks could hinge on two ultra-Orthodox rabbis in their 90s",
-      "date": "2026-12-03",
-      "summary": "Переговоры лидера израильской оппозиции Гади Эйзенкота по формированию коалиции могут зависеть от решения двух ультраортодоксальных раввинов в возрасте 90 лет. У Эйзенкота есть до воскресенья, чтобы объявить о коалиции.",
-      "category": "politics",
-      "region": "Израиль",
-      "perspective": "Формирование коалиции зависит от решения двух пожилых ультраортодоксальных раввинов.",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/world/article-eisenkot-coalition-israel-netanyahu/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "b17de1cc64b7"
-    },
-    {
       "title_ru": "Европейцы могут создавать иллюзию стремления к переговорам, заявил Песков",
       "title_en": "Европейцы могут создавать иллюзию стремления к переговорам, заявил Песков",
       "date": "2026-12-05",
@@ -650,25 +273,6 @@
       "is_development": false,
       "first_reported": "2026-12-05",
       "id": "49d835b4a9b7"
-    },
-    {
-      "title_ru": "Премии на российскую нефть ESPO в Китае с сентября снизились вдвое",
-      "title_en": "Премии на российскую нефть ESPO в Китае с сентября снизились вдвое",
-      "date": "2026-12-03",
-      "summary": "Премии на российскую нефть марки ESPO с поставкой в Китай в январе 2027 года к фьючерсу на Brent на бирже ICE снизились вдвое с сентября. Данные предоставлены агентством Platts (S&P Global).",
-      "category": "economy",
-      "region": "Россия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9149135"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-03",
-      "id": "e4565c3cc498"
     },
     {
       "title_ru": "Тарифы «Транснефти» на транспортировку нефти вырастут на 5% в 2027 году",
@@ -1991,10 +1595,352 @@
       "is_development": false,
       "first_reported": "2026-12-10",
       "id": "aaf74275ad74"
+    },
+    {
+      "title_ru": "Северная Корея выпустила несколько ракет малой дальности в сторону Японского моря",
+      "title_en": "(LEAD) N. Korea fires multiple short-range missiles toward East Sea: S. Korean military",
+      "date": "2026-12-10",
+      "summary": "Северная Корея произвела запуск нескольких ракет малой дальности в сторону Японского моря 10 декабря. Южнокорейские военные зафиксировали пуски.",
+      "category": "conflicts",
+      "region": "Корейский полуостров",
+      "perspective": "Северная Корея демонстрирует военную мощь; Южная Корея и союзники рассматривают это как провокацию.",
+      "perspective_type": "assumed",
+      "sources": [
+        "en.yna.co.kr"
+      ],
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261210009951315"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "2a9dab942313"
+    },
+    {
+      "title_ru": "В Колумбии произошел взрыв мотоцикла-бомбы у здания мэрии",
+      "title_en": "Motorbike Bomb Hits Colombian Town Hall",
+      "date": "2026-12-11",
+      "summary": "Взрыв мотоцикла-бомбы произошел у здания мэрии в городе Эль-Паухиль, Колумбия. В результате взрыва пострадали не менее 12 человек. Ни одна группа не взяла на себя ответственность.",
+      "category": "conflicts",
+      "region": "Колумбия",
+      "perspective": "Власти обвиняют диссидентов ФАРК; местное население пострадало от насилия.",
+      "perspective_type": "from_source",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/colombia-el-paujil-motorbike-bomb-caqueta-2026/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "a9b85d3618f8"
+    },
+    {
+      "title_ru": "В Эфиопии оползень накрыл лагерь золотодобытчиков",
+      "title_en": "Landslide Buries Ecuador Gold Mining Camp",
+      "date": "2026-12-11",
+      "summary": "Оползень обрушился на лагерь золотодобытчиков в Пакише, Эквадор. По официальным данным, погибли два человека, пятеро пострадали. Лидеры горняков сообщают о пяти погибших.",
+      "category": "conflicts",
+      "region": "Эквадор",
+      "perspective": "Власти сообщают о двух погибших; представители горняков утверждают, что жертв больше.",
+      "perspective_type": "from_source",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/ecuador-paquisha-mining-camp-landslide-2026/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "eae041831af2"
+    },
+    {
+      "title_ru": "Число погибших при ударе ВСУ по Таганрогу увеличилось до 16",
+      "title_en": "Число погибших при атаке ВСУ на Таганрог увеличилось до 16",
+      "date": "2026-12-11",
+      "summary": "Число погибших в результате удара Вооруженных сил Украины по производственному сектору Таганрога увеличилось до 16 человек. В городе объявлен траур.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Российские власти сообщают о жертвах среди гражданского населения; Украина не комментирует.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9182970"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "6bce358f6703"
+    },
+    {
+      "title_ru": "В Донецке при атаке БПЛА пострадал человек",
+      "title_en": "В Донецке при атаке БПЛА пострадал человек",
+      "date": "2026-12-11",
+      "summary": "В результате атаки беспилотного летательного аппарата в Куйбышевском районе Донецка пострадал один человек. Об этом сообщили российские источники.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Российские власти сообщают о пострадавшем; Украина не комментирует.",
+      "perspective_type": "assumed",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/proisshestviya/28410089"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "00134c57c5ee"
+    },
+    {
+      "title_ru": "В Брянске при ударе БПЛА по дому повреждено около 100 квартир",
+      "title_en": "При ударе БПЛА по многоэтажке в Брянске повреждения получили 100 квартир",
+      "date": "2026-12-11",
+      "summary": "В результате попадания украинского беспилотника в 16-этажный жилой дом в Брянске повреждения получили около 100 квартир. Количество пострадавших увеличилось до шести.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Российские власти сообщают о разрушениях и пострадавших; Украина не комментирует.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9182564"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "bec7e19be49e"
+    },
+    {
+      "title_ru": "Иран заявил об окончании гегемонии США на Ближнем Востоке",
+      "title_en": "FM Araghchi: US hegemony in region has ended ‘once and for all’",
+      "date": "2026-12-11",
+      "summary": "Министр иностранных дел Ирана Аббас Араги заявил, что гегемония США на Ближнем Востоке завершилась \"раз и навсегда\". Он отметил, что США не смогли защитить свои военные базы во время войны с Ираном.",
+      "category": "politics",
+      "region": "Иран",
+      "perspective": "Иран позиционирует себя как региональную державу; США не прокомментировали.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/09/782768/fm-araghchi-us-hegemony-in-region-has-ended-once-and-for-all"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "d17b0dae6941"
+    },
+    {
+      "title_ru": "Иран назвал нестабильность на границах \"красной линией\"",
+      "title_en": "Insecurity, instability along borders a red line for Iran: Araghchi",
+      "date": "2026-12-10",
+      "summary": "Министр иностранных дел Ирана Аббас Араги заявил, что нестабильность и небезопасность вдоль границ страны являются \"красной линией\". Он предупредил против любых попыток создать нестабильность вдоль границ Ирана.",
+      "category": "politics",
+      "region": "Иран",
+      "perspective": "Иран заявляет о своих стратегических интересах безопасности; соседние страны не прокомментировали.",
+      "perspective_type": "assumed",
+      "sources": [
+        "en.irna.ir"
+      ],
+      "links": [
+        "https://en.irna.ir/news/86346312/Insecurity-instability-along-borders-a-red-line-for-Iran-Araghchi"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "20c8ad9df42d"
+    },
+    {
+      "title_ru": "Израиль вернул посла в Нидерланды, отозванного из-за критики министров",
+      "title_en": "Lapid returns ambassador to Netherlands recalled over criticism of Smotrich, Ben-Gvir, to post",
+      "date": "2026-12-11",
+      "summary": "Израиль вернул посла в Нидерланды Цви Вапни на пост после его отзыва в ноябре. Посол был отозван после критики риторики министров Бецалеля Смотрича и Итамара Бен-Гвира.",
+      "category": "politics",
+      "region": "Израиль",
+      "perspective": "Правительство Эйзенкота демонстрирует умеренность во внешней политике; правые партии не прокомментировали.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917877"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "0b564644f3f9"
+    },
+    {
+      "title_ru": "Посол Израиля в США подал в отставку",
+      "title_en": "Israel's ambassador to US Yechiel Leiter to step down, informs PM Eisenkot",
+      "date": "2026-12-11",
+      "summary": "Посол Израиля в США Йехиэль Лейтер подал в отставку, уведомив премьер-министра Гади Эйзенкота. Лейтер был назначен на пост Биньямином Нетаньяху в 2024 году.",
+      "category": "politics",
+      "region": "Израиль",
+      "perspective": "Лейтер заявил, что чувствительный пост требует доверенного лица; смена власти в Израиле приводит к кадровым изменениям.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917873"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "5c97d0a7ebc6"
+    },
+    {
+      "title_ru": "В сети оказались паспортные данные Макрона, Гейтса и принца Гарри",
+      "title_en": "CNN: в сеть утекли паспортные данные Эмманюэля Макрона, Билла Гейтса и принца Гарри",
+      "date": "2026-12-11",
+      "summary": "Персональные данные миллионов людей, включая паспортные данные президента Франции Эмманюэля Макрона, Билла Гейтса и принца Гарри, оказались в сети после взлома системы пограничной службы Нигерии.",
+      "category": "life",
+      "region": "Мир",
+      "perspective": "Взлом представляет угрозу безопасности известных лиц; власти Нигерии не прокомментировали.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9182596"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "9fa4f3a231a3"
+    },
+    {
+      "title_ru": "В ЮАР полиция игнорирует законы о насилии против женщин",
+      "title_en": "The law means nothing if our police ignore it",
+      "date": "2026-12-10",
+      "summary": "Несмотря на объявление насилия по признаку пола национальным кризисом в ЮАР, пострадавшие и их семьи сталкиваются с безразличием и отсутствием подотчетности полиции. Законы остаются неэффективными.",
+      "category": "life",
+      "region": "ЮАР",
+      "perspective": "Общественные активисты критикуют бездействие полиции; власти не прокомментировали.",
+      "perspective_type": "assumed",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/thought-leader/2026-12-10-the-law-means-nothing-if-our-police-ignore-it/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "56187c92bc0d"
+    },
+    {
+      "title_ru": "В Гаити продолжается военная операция против банд",
+      "title_en": "Haïti : malgré l'intervention armée “la population est prise en otage” par les gangs",
+      "date": "2026-12-11",
+      "summary": "С 2 декабря в Гаити продолжается совместная военная операция гаитянских и сальвадорских сил против банд, контролирующих район Карефур в столичном регионе Порт-о-Пренса. Население остается заложником ситуации.",
+      "category": "life",
+      "region": "Гаити",
+      "perspective": "Власти проводят операцию по восстановлению контроля; местные жители страдают от насилия.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.france24.com"
+      ],
+      "links": [
+        "https://www.france24.com/fr/am%C3%A9riques/20261211-ha%C3%AFti-intervention-arm%C3%A9e-population-otage-gangs"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "c4f45f722d33"
+    },
+    {
+      "title_ru": "Астрономы объяснили происхождение самого далекого странного радиокруга",
+      "title_en": "Астрономы объяснили происхождение самого далекого странного радиокруга",
+      "date": "2026-12-10",
+      "summary": "Астрономы изучили самый далекий из известных странных радиокругов и определили его происхождение. Объект был открыт семь лет назад, его природа до сих пор оставалась загадкой.",
+      "category": "tech",
+      "region": "Мир",
+      "perspective": "Научное сообщество продвинулось в понимании космических явлений; открытие не имеет прямого практического применения.",
+      "perspective_type": "assumed",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/astronomy/dalekogo-strannogo-radiokruga"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "0bf2fca54e0d"
+    },
+    {
+      "title_ru": "На краю цепочки галактик с дефицитом темной материи нашли богатую ею соседку",
+      "title_en": "На краю цепочки галактик с дефицитом темной материи нашли богатую ею соседку",
+      "date": "2026-12-11",
+      "summary": "Астрономы обнаружили карликовую галактику LEDA 4014647 с высоким содержанием темной материи на краю цепочки галактик, где у нескольких соседей наблюдается ее дефицит. На темную материю приходится около 70% массы области.",
+      "category": "tech",
+      "region": "Мир",
+      "perspective": "Открытие противоречит предыдущим наблюдениям и требует пересмотра моделей распределения темной материи.",
+      "perspective_type": "assumed",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/astronomy/leda-4014647"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "1023270873cd"
+    },
+    {
+      "title_ru": "Индия приглашает японские инвестиции в цепочки поставок перед запуском завода Tata",
+      "title_en": "India's Assam invites Japanese supply chain investment ahead of Tata chip plant start",
+      "date": "2026-12-11",
+      "summary": "Штат Ассам в Индии приглашает японские инвестиции в цепочки поставок перед запуском завода по производству чипов компании Tata. Индия стремится развивать собственную полупроводниковую промышленность.",
+      "category": "economy",
+      "region": "Индия",
+      "perspective": "Индия стремится привлечь иностранные технологии; Япония рассматривает возможности инвестиций.",
+      "perspective_type": "assumed",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/editor-s-picks/interview/india-s-assam-invites-japanese-supply-chain-investment-ahead-of-tata-chip-plant-start"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "b29cc3a891c2"
+    },
+    {
+      "title_ru": "Технологический хаб Индии привлекает японские инвестиции в чипы на выставке Semicon",
+      "title_en": "India's tech hub courts Japanese chip investment at Semicon event",
+      "date": "2026-12-11",
+      "summary": "Технологический хаб Индии активно привлекает японские инвестиции в полупроводниковую отрасль на выставке Semicon. Индия позиционирует себя как перспективное направление для производства чипов.",
+      "category": "economy",
+      "region": "Индия",
+      "perspective": "Индия стремится стать глобальным игроком в полупроводниках; японские компании оценивают возможности.",
+      "perspective_type": "assumed",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "c599cbb098b3"
+    },
+    {
+      "title_ru": "Белоруссия отметила сокращение числа учений НАТО в соседних странах",
+      "title_en": "Belarus notes decrease in number of NATO exercises in neighboring countries",
+      "date": "2026-12-11",
+      "summary": "Министр обороны Белоруссии Виктор Хренин заявил, что крупные учения НАТО в странах Балтии и Польше завершились, а участвующие подразделения вернулись на постоянные базы. Отмечено сокращение числа учений.",
+      "category": "politics",
+      "region": "Белоруссия",
+      "perspective": "Белоруссия фиксирует снижение военной активности альянса у своих границ; НАТО не прокомментировало.",
+      "perspective_type": "assumed",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/world/2233787"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "7439cd2e841a"
     }
   ],
   "_stats": {
-    "total_tokens": 1469238,
-    "total_cost": 93.37949999999998
+    "total_tokens": 1489461,
+    "total_cost": 94.67611999999998
   }
 }
