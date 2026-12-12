@@ -17,110 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Beetaloo приближается к началу добычи газа в Северной территории Австралии",
-      "title_en": "Beetaloo turns final corner in NT gas production push",
-      "date": "2026-12-04",
-      "summary": "Компания Beetaloo Energy завершает строительство газового завода Carpentaria в Северной территории Австралии. Первые продажи газа запланированы на начало следующего года, доступная ликвидность составляет 94,7 млн долларов.",
-      "category": "tech",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/business/companies/beetaloo-turns-final-corner-in-nt-gas-production-push-20261204-p61jx4.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "40f76ea3b210"
-    },
-    {
-      "title_ru": "ЕКА выпустило первый основной каталог данных телескопа Gaia",
-      "title_en": "«Спящие» черные дыры, 2,8 миллиарда объектов и тысячи потенциальных экзопланет — в первом основном релизе данных Gaia",
-      "date": "2026-12-04",
-      "summary": "Европейское космическое агентство опубликовало DR4 — первый основной каталог данных телескопа Gaia. В каталоге собрано свыше 400 терабайт наблюдений, накопленных за половину срока работы аппарата, включая данные о 2,8 миллиарда объектов.",
-      "category": "tech",
-      "region": "Мир",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/astronomy/new-main-gaia-release"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "e64e72f72944"
-    },
-    {
-      "title_ru": "Израильское Минфин подписало сделку на 2 млрд шекелей для расширения шоссе 6",
-      "title_en": "Finance Ministry signs NIS 2b. deal to extend Highway 6 north approximately 22 km.",
-      "date": "2026-12-04",
-      "summary": "Министерство финансов Израиля подписало соглашение на 2 миллиарда шекелей для расширения шоссе 6 на север примерно на 22 километра. Расширение будет включать три полосы движения в каждом направлении от развязки Сомах до Бейт-Хаэмек.",
-      "category": "tech",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/article-917081"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "49b6a6379bea"
-    },
-    {
-      "title_ru": "Япония откажется от повсеместного запрета соцсетей для детей по возрасту",
-      "title_en": "Japan to forgo blanket age-based social media ban for children",
-      "date": "2026-12-04",
-      "summary": "Япония не будет вводить повсеместный запрет на использование социальных сетей для детей, основанный только на возрасте. Власти рассматривают другие подходы к регулированию.",
-      "category": "politics",
-      "region": "Япония",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/business/technology/japan-to-forgo-blanket-age-based-social-media-ban-for-children"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "af096850f804"
-    },
-    {
-      "title_ru": "Иран настаивает на выплате Сирией долгов, возникших при администрации Асада",
-      "title_en": "Syria’s debts to Iran 'remain outstanding until paid': FM Araghchi",
-      "date": "2026-12-04",
-      "summary": "Министр иностранных дел Ирана отклонил отказ Дамаска признать свои долги перед Тегераном. Он заявил, что обязательства, возникшие при прежней администрации Асада, остаются в силе и должны быть выплачены.",
-      "category": "politics",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/03/782260/rs-irans-fm-syrias-debts-to-iran-remain-outstanding-until-paid"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "0e3dd05e6d3e"
-    },
-    {
-      "title_ru": "Торонто рассмотрит мораторий на строительство дата-центров",
-      "title_en": "Toronto city council set to consider moratorium on data centres",
-      "date": "2026-12-04",
-      "summary": "Городской совет Торонто рассмотрит введение моратория на строительство новых дата-центров. Решение связано с быстрым ростом строительства энергоемких объектов и необходимостью регулирования их размещения.",
-      "category": "tech",
-      "region": "Канада",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/canada/toronto/article-toronto-city-council-data-centre-moratorium/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "4e4fe0311a85"
-    },
-    {
       "title_ru": "Колумбийская компания купит три бразильские электросетевые фирмы",
       "title_en": "Colombian Utility to Buy 3 Brazil Grid Firms",
       "date": "2026-12-05",
@@ -180,82 +76,6 @@
       "id": "a138aa404018"
     },
     {
-      "title_ru": "Турецкий апелляционный суд отменил решение о роспуске ЛГБТК-группы",
-      "title_en": "Turkish appeals court overturns order to dissolve LGBTQ+ rights group",
-      "date": "2026-12-04",
-      "summary": "Апелляционный суд в западной Турции отменил решение о роспуске правозащитной ЛГБТК-группы. Суд постановил, что изображения геев или трансгендерных людей не могут считаться непристойными только на этом основании.",
-      "category": "conflicts",
-      "region": "Турция",
-      "perspective": "Суд постановил, что изображения геев или трансгендерных людей не могут считаться непристойными только на этом основании.",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.turkishminute.com"
-      ],
-      "links": [
-        "https://www.turkishminute.com/2026/12/04/turkish-appeals-court-overturns-order-to-dissolve-lgbtq-rights-group/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "ee7349389b0b"
-    },
-    {
-      "title_ru": "Инциденты против мечетей в США удвоились с 2025 года",
-      "title_en": "Anti-mosque incidents in U.S. have doubled since 2025, rights group says",
-      "date": "2026-12-04",
-      "summary": "По данным правозащитной организации CAIR, количество инцидентов против мечетей в США удвоилось с 2025 года. Эскалация исламофобии началась в начале 2025 года после антимусульманских заявлений губернатора Техаса Грега Эбботта.",
-      "category": "conflicts",
-      "region": "США",
-      "perspective": "Правозащитная организация CAIR связывает рост инцидентов с антимусульманскими заявлениями губернатора Техаса.",
-      "perspective_type": "from_source",
-      "sources": [
-        "feeds.washingtonpost.com"
-      ],
-      "links": [
-        "https://www.washingtonpost.com/nation/2026/12/04/anti-mosque-incidents-us-have-doubled-since-2025-rights-group-says/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "4f8f5e4781d4"
-    },
-    {
-      "title_ru": "Эйзенкот может столкнуться с восстанием в партии из-за сделки о призыве харедим",
-      "title_en": "Eisenkot faces possible Yashar revolt over haredi conscription deal, Arab-backed minority gov't",
-      "date": "2026-12-04",
-      "summary": "Возможность создания Гади Эйзенкотом правительства меньшинства с внешней поддержкой арабских партий вызвала противодействие внутри его партии «Яшар». Сделка о призыве ультраортодоксальных евреев также вызывает разногласия.",
-      "category": "politics",
-      "region": "Израиль",
-      "perspective": "Создание правительства меньшинства с поддержкой арабских партий вызвало противодействие внутри правящей партии.",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917144"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "c11b6f8f4ba1"
-    },
-    {
-      "title_ru": "Эйзенкот надеется сформировать правительство Израиля в течение недели",
-      "title_en": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-      "date": "2026-12-04",
-      "summary": "Гади Эйзенкот, бывший начальник генштаба, стремящийся сменить премьер-министра Биньямина Нетаньяху, заявил, что надеется сформировать новое правительство в течение следующей недели. Он пытается заручиться поддержкой ультраортодоксальной партии.",
-      "category": "politics",
-      "region": "Израиль",
-      "perspective": "Эйзенкот стремится сменить Нетаньяху и ведет переговоры с ультраортодоксальными партиями.",
-      "perspective_type": "from_source",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "355affb8270c"
-    },
-    {
       "title_ru": "Европейцы могут создавать иллюзию стремления к переговорам, заявил Песков",
       "title_en": "Европейцы могут создавать иллюзию стремления к переговорам, заявил Песков",
       "date": "2026-12-05",
@@ -273,25 +93,6 @@
       "is_development": false,
       "first_reported": "2026-12-05",
       "id": "49d835b4a9b7"
-    },
-    {
-      "title_ru": "Тарифы «Транснефти» на транспортировку нефти вырастут на 5% в 2027 году",
-      "title_en": "Transneft’s oil transportation tariffs to increase by 5% in 2027",
-      "date": "2026-12-04",
-      "summary": "Тарифы компании «Транснефть» на транспортировку нефти будут увеличены на 5% в 2027 году. Приказ вступит в силу 1 января 2027 года.",
-      "category": "economy",
-      "region": "Россия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/economy/2229949"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "8a3e8a112e03"
     },
     {
       "title_ru": "Добыча нефти бразильской компании Brava упала на 24%",
@@ -349,23 +150,6 @@
       "id": "bc95bd96a4b4"
     },
     {
-      "title_ru": "В США опубликован обзор о главном препятствии для неконтролируемого ИИ",
-      "title_en": "The biggest obstacle to runaway AI is paying for compute",
-      "date": "2026-12-04",
-      "summary": "Аналитический материал указывает, что основным препятствием для неконтролируемого распространения ИИ-агентов может стать необходимость находить и оплачивать вычислительные мощности для их существования.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "50f1a883418a"
-    },
-    {
       "title_ru": "В Квебеке создана экстренная рабочая группа по борьбе с фемицидом",
       "title_en": "Quebec launches emergency task force to combat femicide",
       "date": "2026-12-05",
@@ -417,42 +201,6 @@
       "is_development": false,
       "first_reported": "2026-12-06",
       "id": "22daab798ed0"
-    },
-    {
-      "title_ru": "Стубб: без прямого диалога Европы с Путиным мира на Украине не будет",
-      "title_en": "Stubb: Without direct dialogue between Europe and Putin, there will be no peace in Ukraine",
-      "date": "2026-12-04",
-      "summary": "Президент Финляндии Александр Стубб заявил, что европейским странам необходимо напрямую общаться с Владимиром Путиным, чтобы добиться мира на Украине. Он выразил мнение, что до мира еще далеко.",
-      "category": "svo",
-      "region": "Финляндия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9163983"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "e497a617ec0a"
-    },
-    {
-      "title_ru": "В США в ноябре сократилось 6000 рабочих мест при прогнозе роста",
-      "title_en": "U.S. unexpectedly loses 6,000 jobs in November, as labor market stalls",
-      "date": "2026-12-04",
-      "summary": "Работодатели в США сократили 6000 рабочих мест в ноябре, что противоречит прогнозам экономистов о росте на 92 000 мест. Уровень безработицы неожиданно снизился с 4,1% до 4% из-за сокращения численности рабочей силы.",
-      "category": "economy",
-      "region": "США",
-      "sources": [
-        "feeds.washingtonpost.com",
-        "www.cnbc.com"
-      ],
-      "links": [
-        "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
-        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-04",
-      "id": "7a7540d7b6c8"
     },
     {
       "title_ru": "Германия одобрит экспорт оружия в Израиль на $1,08 млрд",
@@ -1937,10 +1685,316 @@
       "is_development": false,
       "first_reported": "2026-12-11",
       "id": "7439cd2e841a"
+    },
+    {
+      "title_ru": "Украина приступила к проектированию завода ядерного топлива",
+      "title_en": "Ukraine begins designing nuclear fuel plant",
+      "date": "2026-12-12",
+      "summary": "Украина начала проектирование завода по производству ядерного топлива для атомных электростанций. Решение принято в рамках развития национальной энергетической инфраструктуры.",
+      "category": "tech",
+      "region": "Украина",
+      "sources": [
+        "rssexport.rbc.ru"
+      ],
+      "links": [
+        "https://www.rbc.ru/politics/12/12/2026/6b1d901f2df163f9aa81ab29"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "7b518283dff0"
+    },
+    {
+      "title_ru": "Иран сбил американский беспилотник MQ-9 в южном Иране",
+      "title_en": "IRGC warns against violations of Iran airspace as it downs US MQ-9 drone",
+      "date": "2026-12-12",
+      "summary": "Корпус стражей исламской революции Ирана сбил американский беспилотник MQ-9 в южном Иране. Иранские вооруженные силы заявили о праве на пропорциональный ответ на провокационные действия США.",
+      "category": "conflicts",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/12/783000/irgc-warns-against-airspace-violations-as-it-downs-us-mq-9-drone-in-southern-iran"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "071c98e025ed"
+    },
+    {
+      "title_ru": "Иран расширил атаки на танкеры в Ормузском проливе",
+      "title_en": "Iran expands attacks to throttle Gulf oil exports",
+      "date": "2026-12-12",
+      "summary": "Иран расширил атаки на танкеры в Ормузском проливе, что заставило судовладельцев пересмотреть систему транзитных перевозок. Удары нанесены у побережья Фуджейры в Оманском заливе.",
+      "category": "conflicts",
+      "region": "Иран",
+      "sources": [
+        "www.ft.com"
+      ],
+      "links": [
+        "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "b7c7392d9299"
+    },
+    {
+      "title_ru": "В ЮАР убита жена убитого ранее советника UDM",
+      "title_en": "Wife of UDM councillor shot dead a month after husband's murder",
+      "date": "2026-12-12",
+      "summary": "Мандиса Наметте, жена убитого советника UDM Луксоло Наметте, была застрелена в Геберхе через месяц после убийства мужа. Полиция начала срочное расследование.",
+      "category": "conflicts",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-12-12-wife-of-udm-councillor-shot-dead-a-month-after-husband-s-murder/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "1bdb1f7ffcb0"
+    },
+    {
+      "title_ru": "Украина поддержала предложение о перемирии на Новый год и Рождество",
+      "title_en": "Ukraine supported proposal for truce on New Year and Christmas",
+      "date": "2026-12-12",
+      "summary": "Президент Украины Владимир Зеленский поддержал предложение объявить два временных прекращения огня в новогодние праздники. Ранее инициативу обсуждали президенты России и США.",
+      "category": "svo",
+      "region": "Украина",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9183014"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "d9398f68ec69"
+    },
+    {
+      "title_ru": "Российские силы ударили дронами по дата-центру Укртелеком",
+      "title_en": "Russian forces strike Ukrtelecom data center with Geran drones",
+      "date": "2026-12-12",
+      "summary": "Российские силы нанесли удар дронами \"Герань\" по дата-центру телекоммуникационной компании Укртелеком. Компания обслуживает украинскую армию.",
+      "category": "svo",
+      "region": "Украина",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/defense/2234049"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "550df534f275"
+    },
+    {
+      "title_ru": "Более 600 дронов направлялись к Московской области с пятницы",
+      "title_en": "Over 600 drones detected flying toward Moscow Region since Friday — official",
+      "date": "2026-12-12",
+      "summary": "С пятницы в направлении Московской области зафиксировано более 600 беспилотных летательных аппаратов. Мэр Москвы Сергей Собянин сообщил, что 191 дрон сбит ближе к столице.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/politics/2234039"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "3e0df90aa2c5"
+    },
+    {
+      "title_ru": "США проводят расследование по батареям, угрожающее новыми пошлинами для Китая",
+      "title_en": "US battery probe poses new tariff threat for China and Asian suppliers",
+      "date": "2026-12-12",
+      "summary": "США проводят расследование в отношении батарей, что создает угрозу новых тарифов для Китая и азиатских поставщиков. Решение может повлиять на цепочки поставок в энергетическом секторе.",
+      "category": "economy",
+      "region": "США",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "93727a64c3e7"
+    },
+    {
+      "title_ru": "ОПЕК+ распускает узкий формат семи стран-добровольцев",
+      "title_en": "OPEC+ disbands narrow format of seven voluntary countries",
+      "date": "2026-12-11",
+      "summary": "ОПЕК+ объявила о роспуске узкого формата семи стран-добровольцев в конце ноября 2026 года. Эксперты рассматривают это как смену инструментария, а не признак слабости альянса.",
+      "category": "economy",
+      "region": "Мир",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9168580"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "f825a0b50c25"
+    },
+    {
+      "title_ru": "Молодые африканцы поддерживают запрет соцсетей для детей до 16 лет",
+      "title_en": "Young Africans want social media ban for children as concerns grow over online safety",
+      "date": "2026-12-11",
+      "summary": "Большинство молодых африканцев поддерживают запрет социальных сетей для детей в возрасте до 16 лет. Опрос African Youth Survey 2026 показал растущую озабоченность дезинформацией и кибербуллингом.",
+      "category": "life",
+      "region": "Африка",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-12-11-young-africans-want-social-media-ban-for-children-as-concerns-grow-over-online-safety/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "f956ab3459c3"
+    },
+    {
+      "title_ru": "Бесплатная медицина в ЮАР недоступна из-за стигмы и дискриминации",
+      "title_en": "Free healthcare means little if you can't use it",
+      "date": "2026-12-10",
+      "summary": "Бесплатные клиники и доступные лекарства в ЮАР малоэффективны из-за стигмы, дискриминации и недоступности объектов. Молодые люди, женщины и лица с ограниченными возможностями не могут получить помощь.",
+      "category": "life",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/thought-leader/2026-12-10-free-healthcare-means-little-if-you-can-t-use-it/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "0daddbe882ee"
+    },
+    {
+      "title_ru": "Новый премьер-министр Израиля Гадди Айзенкот сталкивается с давлением",
+      "title_en": "Eisenkot, Israel's New Prime Minister, Faces Pressure to Change Course Quickly",
+      "date": "2026-12-11",
+      "summary": "Новый премьер-министр Израиля Гадди Айзенкот сталкивается с давлением с целью быстрого изменения политики в отношении палестинцев и восстановления имиджа страны. Его коалиция может оказаться хрупкой.",
+      "category": "politics",
+      "region": "Израиль",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "6d067a81e616"
+    },
+    {
+      "title_ru": "Нападавший на Салмана Рушди получил дополнительные 10 лет тюрьмы",
+      "title_en": "Salman Rushdie's attacker to serve additional 10 years in federal prison",
+      "date": "2026-12-10",
+      "summary": "Хади Матар, напавший на писателя Салмана Рушди в 2022 году, получил дополнительные 10 лет федерального тюремного заключения. Он уже отбывает 25-летний срок.",
+      "category": "politics",
+      "region": "США",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/world/article-salman-rushdie-attacker-prison-stabbing/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-10",
+      "id": "d1a39de49420"
+    },
+    {
+      "title_ru": "Сенаторы России предложили привлекать пожарных к территориальной обороне",
+      "title_en": "Senators proposed involving firefighters in territorial defense",
+      "date": "2026-12-11",
+      "summary": "В Государственную думу внесен законопроект, предусматривающий привлечение воинских подразделений Государственной противопожарной службы к отдельным задачам территориальной обороны.",
+      "category": "politics",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9182532"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "f7bffab510fb"
+    },
+    {
+      "title_ru": "ХАМАС заявил, что смена лиц не меняет колониальную природу Израиля",
+      "title_en": "Hamas: New faces will not alter Israel's 'colonial and terrorist nature'",
+      "date": "2026-12-12",
+      "summary": "ХАМАС заявил, что смена лиц у руководства Израиля не меняет его колониальную и террористическую природу. Заявление последовало после израильских атак в секторе Газа, в результате которых погибли 9 палестинцев.",
+      "category": "statement",
+      "region": "Палестина",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/12/782947/hamas-changing-faces-does-not-alter-israels-colonial-and-terrorist-nature"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "897bac0dc9ef"
+    },
+    {
+      "title_ru": "Европейский и японский зонды разделились на орбите Меркурия",
+      "title_en": "Two spacecraft separated from BepiColombo station at Mercury orbit",
+      "date": "2026-12-11",
+      "summary": "Европейский зонд MPO и японский Mio успешно отделились от станции BepiColombo на орбите Меркурия. Разделение произошло на высоте 8,8 тыс. км над поверхностью планеты.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9168555"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "a61e47c86e40"
+    },
+    {
+      "title_ru": "Биологи раскрыли механизм бессмертия медузы Turritopsis dohrnii",
+      "title_en": "Biologists discovered how 'immortal jellyfish' manages not to die",
+      "date": "2026-12-11",
+      "summary": "Ученые раскрыли биологический механизм, позволяющий медузе Turritopsis dohrnii поворачивать вспять процесс развития и превращаться из взрослой особи в ювенильную стадию. Это обеспечивает потенциальное биологическое бессмертие.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/biology/bessmertnaya-meduza-ne-umiraet"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-11",
+      "id": "7a19e4417ec8"
+    },
+    {
+      "title_ru": "Иранский министр иностранных дел начал тур по Африке",
+      "title_en": "FM Araghchi embarks on an African tour to Libya and Niger",
+      "date": "2026-12-12",
+      "summary": "Министр иностранных дел Ирана Сейед Аббас Араги отправился в двухстрановой тур по Африке, посетив Ливию и Нигер. Цель визита - укрепление политических отношений и расширение экономического сотрудничества.",
+      "category": "politics",
+      "region": "Иран",
+      "sources": [
+        "en.mehrnews.com"
+      ],
+      "links": [
+        "https://en.mehrnews.com/news/250069/FM-Araghchi-embarks-on-an-African-tour-to-Libya-and-Niger"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-12",
+      "id": "43312b793d92"
     }
   ],
   "_stats": {
-    "total_tokens": 1489461,
-    "total_cost": 94.67611999999998
+    "total_tokens": 1508211,
+    "total_cost": 95.86823999999999
   }
 }
