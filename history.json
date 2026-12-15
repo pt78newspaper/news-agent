@@ -17,292 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Япония создает собственную сеть атомных часов для экономической безопасности",
-      "title_en": "Japan plans homegrown atomic-clock network for economic security",
-      "date": "2026-12-07",
-      "summary": "Япония планирует развернуть собственную сеть атомных часов для обеспечения экономической безопасности. Решение направлено на снижение зависимости от иностранных технологий в критически важной инфраструктуре.",
-      "category": "tech",
-      "region": "Япония",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "a5c6b13a9fdf"
-    },
-    {
-      "title_ru": "Новый препарат от ожирения Eli Lilly показал большую эффективность, чем Zepbound",
-      "title_en": "Eli Lilly's New Obesity Drug Led to More Weight Loss Than Zepbound",
-      "date": "2026-12-07",
-      "summary": "Компания Eli Lilly сообщила, что ее новый препарат ретатрутид показал большую потерю веса, чем Zepbound. Компания планирует подать заявку на одобрение FDA в начале 2027 года.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "www.wired.com"
-      ],
-      "links": [
-        "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "0ee2747c0bb5"
-    },
-    {
-      "title_ru": "Российские ученые нашли способ сократить потери воды при добыче нефти",
-      "title_en": "Russian scientists find way to reduce water loss in oil production",
-      "date": "2026-12-07",
-      "summary": "Российские ученые разработали метод, позволяющий сократить потери воды при добыче нефти методом заводнения. Технология направлена на повышение эффективности нефтедобычи и снижение экологической нагрузки.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/column/poteri-vody-pri-dobyche-nefti"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "01890dcb6b4e"
-    },
-    {
-      "title_ru": "Психологи нашли объяснение перееданию",
-      "title_en": "Psychologists find explanation for overeating",
-      "date": "2026-12-07",
-      "summary": "Новое исследование показало, что пищевое поведение зависит не только от чувства голода, но и от эмоций, реакции на аппетитные блюда и способности замечать сигналы собственного тела. Это объясняет механизмы переедания.",
-      "category": "ai",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/psy/obyasnenie-pereedaniyu"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "dade32d01bd0"
-    },
-    {
-      "title_ru": "Девятилетний мальчик погиб, 13-летняя девочка в критическом состоянии после падения машины с обрыва",
-      "title_en": "Nine-year-old boy dead, 13-year-old girl critical after car plunges off cliff",
-      "date": "2026-12-07",
-      "summary": "В Австралии автомобиль упал с обрыва в Голубых горах, в результате чего погиб девятилетний мальчик, а 13-летняя девочка находится в критическом состоянии. Спасательные работы по освобождению 34-летней женщины, застрявшей в машине, продолжались до вечера.",
-      "category": "life",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/national/nsw/car-plunges-off-blue-mountains-cliff-trapping-occupants-20261207-p61kit.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "5475fdb67de5"
-    },
-    {
-      "title_ru": "В Украине снизились цены на бензин и дизельное топливо",
-      "title_en": "Gasoline and diesel fuel slightly cheaper: prices at gas stations December 7",
-      "date": "2026-12-07",
-      "summary": "7 декабря средняя цена на бензин А-95 снизилась на 3 копейки до 80,15 грн/л, на дизельное топливо - на 9 копеек до 93,68 грн/л. Национальный банк также объявил курс гривны на 8 декабря с удешевлением доллара на 8 копеек.",
-      "category": "life",
-      "region": "Украина",
-      "sources": [
-        "www.ukrinform.ua"
-      ],
-      "links": [
-        "https://www.ukrinform.ua/rubric-economy/4192620-benzin-i-dizpalne-trohi-podesevsali-cini-na-azs-7-grudna.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "307631600024"
-    },
-    {
-      "title_ru": "Теракт на руднике Reko Diq обострил отношения Индии и Пакистана",
-      "title_en": "Terrorist attack at Reko Diq mine escalates India-Pakistan tensions",
-      "date": "2026-12-07",
-      "summary": "Теракт на медно-золоторудном проекте Reko Diq в пакистанской провинции Белуджистан привел к гибели граждан Австралии и ЮАР. Нападение совершили боевики, что обострило отношения между Индией и Пакистаном.",
-      "category": "conflicts",
-      "region": "Пакистан",
-      "perspective": "Пакистан расследует теракт, Индия выражает обеспокоенность безопасностью своих граждан",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9165236"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "9888be6f61c4"
-    },
-    {
-      "title_ru": "Нападения в Нигерии: число погибших выросло до 62",
-      "title_en": "Nigeria's Plateau attacks: Death toll rises to 62 as several remain missing",
-      "date": "2026-12-07",
-      "summary": "В результате нападений в штате Плато в Нигерии число погибших выросло до 62 человек, несколько жителей остаются пропавшими без вести. Насилие привело к введению новых ограничений безопасности и приостановке политической деятельности в штате.",
-      "category": "conflicts",
-      "region": "Нигерия",
-      "perspective": "Власти Нигерии вводят меры безопасности после нападений",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/06/782465/death-toll-rises-to-62-in-nigerias-plateau-attacks"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "b6a2a9fc14b7"
-    },
-    {
-      "title_ru": "Шесть городов Крыма частично обесточены",
-      "title_en": "Six cities in Crimea partially without electricity",
-      "date": "2026-12-07",
-      "summary": "Около 200 населенных пунктов в Крыму, включая 6 городов и 10 районов, остаются без электричества из-за аварий на сетях и профилактических отключений. Об этом сообщило ГУП РК «Крымэнерго».",
-      "category": "svo",
-      "region": "Россия",
-      "perspective": "Крымские власти сообщают об отключениях электроэнергии",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9165138"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "3857afa9cc1c"
-    },
-    {
-      "title_ru": "Криптокомпании ускоряют переход на постквантовую криптографию",
-      "title_en": "Crypto companies accelerate plans to tackle AI security threat",
-      "date": "2026-12-07",
-      "summary": "Криптовалютные компании Coinbase, Binance и OKX ускорили переход на постквантовую криптографию после предупреждения АНБ. Мера направлена на защиту от угроз безопасности, связанных с развитием искусственного интеллекта.",
-      "category": "economy",
-      "region": "Мир",
-      "sources": [
-        "www.ft.com"
-      ],
-      "links": [
-        "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "86c9d4ad018d"
-    },
-    {
-      "title_ru": "Индонезия запускает цифровую систему для точного распределения социальной помощи",
-      "title_en": "Digital Perlinsos helps gov't target social aid recipients accurately",
-      "date": "2026-12-07",
-      "summary": "Правительство Индонезии продолжает консолидацию и обновление Единых национальных социально-экономических данных для точного определения получателей социальной помощи. Цифровая система Perlinsos помогает целевой поддержке населения.",
-      "category": "economy",
-      "region": "Индонезия",
-      "sources": [
-        "en.antaranews.com"
-      ],
-      "links": [
-        "https://en.antaranews.com/news/448015/digital-perlinsos-helps-govt-target-social-aid-recipients-accurately"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "16d169911400"
-    },
-    {
-      "title_ru": "Малайзия начала депортацию 1450 граждан Мьянмы",
-      "title_en": "Malaysia begins deporting 1,450 Myanmar nationals",
-      "date": "2026-12-07",
-      "summary": "Малайзия начала депортацию 1450 граждан Мьянмы с использованием трех военных кораблей ВМС Мьянмы. Несмотря на заверения о добровольности возвращения, правозащитники заявляют, что в предыдущей операции людям не предоставили выбора.",
-      "category": "politics",
-      "region": "Малайзия",
-      "perspective": "Малайзия проводит депортацию, правозащитники выражают обеспокоенность",
-      "perspective_type": "assumed",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "0d4a6aba99fd"
-    },
-    {
-      "title_ru": "Министр ЮАР предупредил о двойных стандартах в отношении Газы на конференции в Иордании",
-      "title_en": "Lamola puts Gaza at centre of Jordan address",
-      "date": "2026-12-07",
-      "summary": "Министр международных отношений ЮАР Рональд Ламола выступил на конференции «Человечность на войне» в Иордании, предупредив о двойных стандартах и подчеркнув страдания гражданского населения в Газе при игнорировании правил войны.",
-      "category": "politics",
-      "region": "ЮАР",
-      "perspective": "ЮАР критикует двойные стандарты в отношении конфликта в Газе",
-      "perspective_type": "from_source",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-12-07-lamola-puts-gaza-at-centre-of-jordan-address/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "8c3f921f2f09"
-    },
-    {
-      "title_ru": "Советник Трампа напомнил Зеленскому, что Украина не член G20",
-      "title_en": "Trump's advisor reminds Zelensky that Ukraine is not G20 member",
-      "date": "2026-12-07",
-      "summary": "Советник Дональда Трампа Алекс Брюзевиц подчеркнул, что Владимиру Зеленскому лучше сосредоточиться на прекращении войны, чем атаковать президента Трампа в социальных сетях. Он также напомнил, что Украина не является членом G20.",
-      "category": "politics",
-      "region": "США",
-      "perspective": "Советник Трампа критикует Зеленского за внимание к социальным сетям",
-      "perspective_type": "from_source",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/world/2230491"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "7e25f45ff1ef"
-    },
-    {
-      "title_ru": "Иранские специалисты противостоят «злонамеренным» действиям Трампа, заявил советник лидера",
-      "title_en": "Iran's talented minds countering Trump's 'malicious' acts: Leader's advisor",
-      "date": "2026-12-07",
-      "summary": "Советник лидера Исламской революции Мохаммад Мокхбер заявил, что талантливая молодежь Ирана усиливает национальную мощь страны, разрушая технологические монополии. Он утверждает, что это противостоит «злонамеренным» действиям президента США Дональда Трампа.",
-      "category": "statement",
-      "region": "Иран",
-      "perspective": "Иран заявляет о противостоянии действиям США",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/06/782497/irans-talented-minds-countering-trumps-malice-leaders-advisor"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "2f9a5f10e0cb"
-    },
-    {
-      "title_ru": "В Израиле обнаружена масляная лампа периода Первого Храма под площадью у Стены Плача",
-      "title_en": "Oil lamp from First Temple period discovered beneath Western Wall Plaza",
-      "date": "2026-12-07",
-      "summary": "Археологи обнаружили масляную лампу периода Первого Храма под площадью у Стены Плача в Иерусалиме. Лампа будет выставлена в рамках экскурсий на археологическом участке «Новые открытия» у Стены Плача впервые в ограниченный период в честь Хануки.",
-      "category": "culture",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/archaeology/article-917377"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "b19223ec66b2"
-    },
-    {
       "title_ru": "Китайские физики создали устойчивые пузыри с помощью вибрации",
       "title_en": "Chinese physicists create 'everlasting' bubbles with vibration",
       "date": "2026-12-08",
@@ -354,57 +68,6 @@
       "id": "556c781fc759"
     },
     {
-      "title_ru": "Более 4,4 млн южноафриканцев страдают от хронической одышки, многие не знают причин",
-      "title_en": "One in three SA adults struggle to catch their breath. Many don't know why",
-      "date": "2026-12-07",
-      "summary": "Более 4,4 миллиона взрослых в ЮАР страдают от значительной хронической одышки, часто не успевая за сверстниками. Глобальное исследование показывает, что многие не знают основных причин состояния.",
-      "category": "life",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/health/2026-12-07-one-in-three-sa-adults-struggle-to-catch-their-breath-many-don-t-know-why/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "f3d93c55ae81"
-    },
-    {
-      "title_ru": "Богатство миллиардеров Мексики выросло на 60% за год",
-      "title_en": "Wealth accumulation is skyrocketing among the richest of the rich, especially in Mexico",
-      "date": "2026-12-07",
-      "summary": "Совокупное богатство миллиардеров Мексики увеличилось на 60% в этом году — с 167,1 млрд долларов до 267,3 млрд. Темпы роста значительно превышают средние по Америке и миру.",
-      "category": "life",
-      "region": "Мексика",
-      "sources": [
-        "mexiconewsdaily.com"
-      ],
-      "links": [
-        "https://mexiconewsdaily.com/news/wealth-accumulation-skyrocketing-among-richest-rich-especially-mexico/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "927a8ae8f479"
-    },
-    {
-      "title_ru": "Студенты заблокировали вход в школу в Марселе в знак протеста",
-      "title_en": "Students blockade Marseille school as youth protests continue",
-      "date": "2026-12-07",
-      "summary": "Около 100 студентов заблокировали вход в школу в Марселе, требуя действий от французского правительства. Акция является частью продолжающихся молодежных протестов.",
-      "category": "conflicts",
-      "region": "Франция",
-      "sources": [
-        "Press TV"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/07/782575/students-blockade-marseille-school-as-youth-protests-continue"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "7a182f89e903"
-    },
-    {
       "title_ru": "Суданская армия перебрасывает войска и тяжелое вооружение в штат Голубой Нил",
       "title_en": "Sudan Army Rushes Troops Near Ethiopia",
       "date": "2026-12-08",
@@ -422,40 +85,6 @@
       "id": "af30c26768b4"
     },
     {
-      "title_ru": "В Крыму шесть городов частично обесточены",
-      "title_en": "Six cities in Crimea partially without electricity",
-      "date": "2026-12-07",
-      "summary": "Шесть городов в Крыму остались частично без электроснабжения. Информация о причинах отключения не уточняется.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "РИА Новости"
-      ],
-      "links": [
-        "https://ria.ru/20261208/fedorovtseva-2137022710.html"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-07",
-      "id": "60840342853b"
-    },
-    {
-      "title_ru": "Банк России запретил использовать криптовалюту при расчете собственных средств",
-      "title_en": "Crypto cannot be used for own funds calculation",
-      "date": "2026-12-07",
-      "summary": "Банк России определил минимальные кредитные рейтинги для активов, которые могут использовать цифровые депозитарии и операторы электронных платформ при расчете собственных средств. Криптовалюта исключена из допустимых активов.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "Коммерсантъ"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9164799"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "034decf8f3f9"
-    },
-    {
       "title_ru": "Китай и Россия обсудили углубление сотрудничества в сфере безопасности",
       "title_en": "21st Round Of Talks: Wang and Shoigu deepen security ties; officials criticise Japan’s rearmament",
       "date": "2026-12-08",
@@ -471,23 +100,6 @@
       "is_development": false,
       "first_reported": "2026-12-08",
       "id": "791700b3565a"
-    },
-    {
-      "title_ru": "В ЮАР заместитель министра финансов критикует расовый подход к расширению экономических прав",
-      "title_en": "Masondo’s empowerment argument shows welcome scope for non-racial thinking",
-      "date": "2026-12-07",
-      "summary": "Заместитель министра финансов Дэвид Масондо подверг критике расовую политику BEE, открывая путь для классового подхода к восстановлению справедливости. Его позиция близка к альтернативам, предлагаемым Институтом расовых отношений.",
-      "category": "politics",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/thought-leader/2026-12-07-masondo-s-empowerment-argument-shows-welcome-scope-for-non-racial-thinking/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-07",
-      "id": "4ce941dfa739"
     },
     {
       "title_ru": "В Петербурге назначен координатор отделения ЛДПР",
@@ -1970,7 +1582,8 @@
       ],
       "is_development": false,
       "first_reported": "2026-12-14",
-      "id": "818e8dd150d4"
+      "id": "818e8dd150d4",
+      "last_reported": "2026-12-14"
     },
     {
       "title_ru": "Взрыв на оборонном заводе в Сербии, объявлен режим бедствия",
@@ -2126,10 +1739,288 @@
       "is_development": false,
       "first_reported": "2026-12-14",
       "id": "365700bb8428"
+    },
+    {
+      "title_ru": "Японские сейсмологи обнаружили скрытое смещение горных пород на 20 см вдоль разлома",
+      "title_en": "Japanese seismologists estimate hidden 20-centimeter displacement along fault",
+      "date": "2026-12-15",
+      "summary": "Японские сейсмологи установили, что под полуостровом Ното горные породы за несколько лет сместились вдоль разлома в среднем на 20 сантиметров. Это медленное движение было выявлено с помощью анализа слабых толчков.",
+      "category": "tech",
+      "region": "Япония",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/geology/noto-slip"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "6fa1bc740ad8"
+    },
+    {
+      "title_ru": "Аргентинская YPF пробурила самую длинную горизонтальную скважину в сланцевом месторождении",
+      "title_en": "Argentina’s YPF Claims Longest Horizontal Shale Well",
+      "date": "2026-12-15",
+      "summary": "Государственная нефтяная компания Аргентины YPF сообщила о бурении горизонтальной скважины протяженностью 5264 метра в сланцевом месторождении Вака-Муэрта. Это на 150 метров превышает предыдущий рекорд, установленный в 2025 году.",
+      "category": "tech",
+      "region": "Аргентина",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/argentina-ypf-record-shale-well-vaca-muerta/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "569afb33bcc4"
+    },
+    {
+      "title_ru": "Исследователи MIT создали ИИ-систему для воссоздания запахов по описанию",
+      "title_en": "AI can now recreate the smell of your beach honeymoon or even a sister’s hug",
+      "date": "2026-12-16",
+      "summary": "Исследователи Массачусетского технологического института разработали экспериментальную ИИ-систему, которая преобразует текстовые описания в запахи с помощью носимого устройства. Система использует 12 базовых ароматов и уточняет смеси на основе отзывов участников.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "timesofindia.indiatimes.com"
+      ],
+      "links": [
+        "https://timesofindia.indiatimes.com/science/discovery/ai-can-now-recreate-the-smell-of-your-beach-honeymoon-or-even-a-sisters-hug-the-experimental-device-mixes-12-base-odours-and-volunteers-identified-its-versions-of-familiar-scents-about-70-of-the-time/articleshow/136752633.cms"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "bfaaba9f1d6d"
+    },
+    {
+      "title_ru": "Стартап Freebuff привлек $15 млн на развитие бесплатных ИИ-инструментов с рекламной моделью",
+      "title_en": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "date": "2026-12-15",
+      "summary": "Стартап Freebuff, поддержанный Y Combinator, привлек 15 миллионов долларов инвестиций. Компания предлагает бесплатные ИИ-инструменты с монетизацией через рекламу и сообщает о 1 миллионе пользователей и годовом доходе в 7,5 миллионов долларов.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "d107eef2e850"
+    },
+    {
+      "title_ru": "Израиль нанес удар по долине Бекаа в Ливане, нарушив режим прекращения огня",
+      "title_en": "Israel cites Hezbollah threat to strike Lebanon's Bekaa Valley",
+      "date": "2026-12-15",
+      "summary": "Израильская армия нанесла удары по восточной долине Бекаа в Ливане в понедельник и вторник, нарушив действующее прекращение огня. Целью ударов были названы подземные объекты, используемые Ираном.",
+      "category": "conflicts",
+      "region": "Ливан",
+      "perspective": "Израиль заявил, что атаковал объекты Хезболлы. Ливан и Хезболла осудили нарушение перемирия.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.dailysabah.com"
+      ],
+      "links": [
+        "https://www.dailysabah.com/world/mid-east/israel-cites-hezbollah-threat-to-strike-lebanons-bekaa-valley"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "8c14387263d2"
+    },
+    {
+      "title_ru": "Ирак отказался закрыть границы с Ираном по требованию США",
+      "title_en": "Baghdad rejects US request to close borders with Iran: Iraqi FM",
+      "date": "2026-12-14",
+      "summary": "Министр иностранных дел Ирака Фуад Хусейн заявил, что Ирак не обязан следовать политике США по введению санкций против Ирана. Багдад отклонил просьбу Вашингтона о закрытии границ с Ираном.",
+      "category": "conflicts",
+      "region": "Ирак",
+      "perspective": "Ирак подтвердил независимость своей внешней политики. США настаивают на изоляции Ирана.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/14/783114/iraq-fm-baghdad-refuses-us-request-to-close-its-borders-with-iran"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-14",
+      "id": "a9fedcd27089"
+    },
+    {
+      "title_ru": "За ночь над Россией сбили 27 беспилотников ВСУ",
+      "title_en": "За ночь над Россией сбили 27 беспилотников",
+      "date": "2026-12-15",
+      "summary": "Средства противовоздушной обороны России за ночь сбили 27 беспилотников вооруженных сил Украины над регионами страны. Об этом сообщила пресс-служба российского Минобороны.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9185146"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "fedcf469037f"
+    },
+    {
+      "title_ru": "Британия разработала план обороны на случай конфликта с Россией",
+      "title_en": "Британия разработала план обороны на случай конфликта с Россией",
+      "date": "2026-12-15",
+      "summary": "Британское военное командование разработало два плана действий на случай конфликта с Россией. Один план предназначен для защиты самой Великобритании, второй — для помощи союзникам по НАТО.",
+      "category": "svo",
+      "region": "Великобритания",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9185766"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "0426304095e4"
+    },
+    {
+      "title_ru": "Песков прокомментировал заявление Мерца об отсутствии нацистов на Украине",
+      "title_en": "Песков: Германия ни разу не осудила нацистские проявления Украины",
+      "date": "2026-12-15",
+      "summary": "Пресс-секретарь президента РФ Дмитрий Песков заявил, что проявления нацизма видны и в современной Германии, и на Украине. Он прокомментировал заявление канцлера ФРГ на саммите G20 об отсутствии нацистов на Украине.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9185646"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "d810c32ccc2b"
+    },
+    {
+      "title_ru": "«Арктикгаз» удвоил размещение облигаций до 60 млрд рублей",
+      "title_en": "«Арктикгаз» удвоил размещение облигаций до 60 млрд рублей",
+      "date": "2026-12-15",
+      "summary": "АО «Арктикгаз», совместное предприятие «НОВАТЭКа» и «Газпром нефти», зафиксировало объем размещения биржевых облигаций серии 001П-02 на уровне 60 млрд рублей. Ранее планировалось разместить 30 млрд рублей.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9185836"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "4b8f331e1e98"
+    },
+    {
+      "title_ru": "Мосбиржа начала торги зелеными облигациями РЖД объемом 25 млрд рублей",
+      "title_en": "Мосбиржа начала торги зелеными облигациями РЖД объемом 25 млрд рублей",
+      "date": "2026-12-14",
+      "summary": "Московская биржа 11 декабря начала торги дебютным выпуском зеленых облигаций ОАО «Российские железные дороги» на сумму 25 млрд рублей. Бумаги выпущены по российским стандартам устойчивого развития.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9184592"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-14",
+      "id": "89753af47a42"
+    },
+    {
+      "title_ru": "Huawei HarmonyOS установлен более чем на 100 млн устройств",
+      "title_en": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
+      "date": "2026-12-15",
+      "summary": "Операционная система HarmonyOS компании Huawei преодолела отметку в 100 миллионов установленных устройств. Компания преодолевает разрыв в доступности приложений для своей платформы.",
+      "category": "economy",
+      "region": "Китай",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/china-tech/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap2"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "4ecee9fd3d16"
+    },
+    {
+      "title_ru": "Венесуэла помиловала более 1000 человек, включая политических заключенных",
+      "title_en": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "date": "2026-12-15",
+      "summary": "Правительство Венесуэлы издало указ о помиловании более 1000 человек, включая политических заключенных, перед Рождеством. Правозащитники предупреждают, что репрессивная система государства остается неизменной.",
+      "category": "politics",
+      "region": "Венесуэла",
+      "perspective": "Власти позиционируют это как гуманитарный жест. Оппозиция и правозащитники считают это недостаточным.",
+      "perspective_type": "assumed",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "5063799c1ca0"
+    },
+    {
+      "title_ru": "Япония отложила замену эсминцев системы Aegis",
+      "title_en": "Japan to delay replacing Aegis destroyers",
+      "date": "2026-12-15",
+      "summary": "Япония приняла решение отложить замену эсминцев, оснащенных системой противоракетной обороны Aegis. Подробности решения не раскрываются.",
+      "category": "politics",
+      "region": "Япония",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/world/archives/2026/12/16/2003869567"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "eb051c58a163"
+    },
+    {
+      "title_ru": "Тайвань инвестирует дополнительно 3 млрд тайваньских долларов в безопасность пешеходов",
+      "title_en": "Taiwan to invest NT$3bn more in pedestrian safety",
+      "date": "2026-12-15",
+      "summary": "Тайвань объявил о дополнительных инвестициях в размере 3 миллиардов тайваньских долларов в программы обеспечения безопасности пешеходов. Конкретные меры не уточняются.",
+      "category": "politics",
+      "region": "Тайвань",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869560"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "2977eccd8c3b"
+    },
+    {
+      "title_ru": "Insta360 представила портативный E-Ink дисплей Toast для фото",
+      "title_en": "The Insta360 Toast is a 6-Color 3.7-Inch Portable E-Ink Photo Display",
+      "date": "2026-12-15",
+      "summary": "Компания Insta360 анонсировала портативный дисплей Toast с 3,7-дюймовым E-Ink экраном, способным отображать шесть цветов. Устройство поддерживает функцию обмена фотографиями и работает до 195 дней без подзарядки.",
+      "category": "photo",
+      "region": "Мир",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/15/the-insta360-toast-is-a-6-color-3-7-inch-portable-e-ink-photo-display/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "b8ca73157264"
     }
   ],
   "_stats": {
-    "total_tokens": 1543598,
-    "total_cost": 98.11598
+    "total_tokens": 1561812,
+    "total_cost": 99.28836
   }
 }
