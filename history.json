@@ -17,125 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Китайские физики создали устойчивые пузыри с помощью вибрации",
-      "title_en": "Chinese physicists create 'everlasting' bubbles with vibration",
-      "date": "2026-12-08",
-      "summary": "Китайские ученые в ходе эксперимента случайно обнаружили, что вибрация позволяет создавать пузыри, которые не лопаются в течение длительного времени. Исследование проводилось в рамках другого эксперимента.",
-      "category": "tech",
-      "region": "Китай",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/physics/vibratsiya-nelopayushhiesya-puzyri"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "3419f0c4f68a"
-    },
-    {
-      "title_ru": "Торговая группа дата-центров обязывает участников подписать обязательства по энерго- и водопотреблению",
-      "title_en": "The Data Center Industry Promises It’s Going to Do Better",
-      "date": "2026-12-08",
-      "summary": "Основная торговая ассоциация индустрии дата-центров требует от участников подписать обязательства по использованию энергии и воды. Это происходит на фоне растущего общественного сопротивления отрасли.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "Wired"
-      ],
-      "links": [
-        "https://www.wired.com/story/data-center-industry-promises-water-energy/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "bde250b356df"
-    },
-    {
-      "title_ru": "Nvidia получила китайское одобрение на покупку Mellanox, что позволило Китаю покупать тысячи GPU",
-      "title_en": "Nvidia-China 'secret deal' to buy Mellanox allowed Beijing to buy thousands of top chips - report",
-      "date": "2026-12-08",
-      "summary": "Nvidia потребовалось одобрение Китая для покупки Mellanox по антимонопольным правилам Пекина. Этот шаг позволил китайским компаниям покупать ускорители GPU Nvidia.",
-      "category": "ai",
-      "region": "Китай",
-      "sources": [
-        "The Jerusalem Post"
-      ],
-      "links": [
-        "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917500"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "556c781fc759"
-    },
-    {
-      "title_ru": "Суданская армия перебрасывает войска и тяжелое вооружение в штат Голубой Нил",
-      "title_en": "Sudan Army Rushes Troops Near Ethiopia",
-      "date": "2026-12-08",
-      "summary": "Суданская армия перемещает войска и тяжелое вооружение в штат Голубой Нил, поскольку боевики парамилитарных формирований продвигаются к его столице Эд-Дамазин.",
-      "category": "conflicts",
-      "region": "Судан",
-      "sources": [
-        "The Rio Times"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/sudan-army-troops-blue-nile-rsf-ed-damazin/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "af30c26768b4"
-    },
-    {
-      "title_ru": "Китай и Россия обсудили углубление сотрудничества в сфере безопасности",
-      "title_en": "21st Round Of Talks: Wang and Shoigu deepen security ties; officials criticise Japan’s rearmament",
-      "date": "2026-12-08",
-      "summary": "Министр иностранных дел Китая Ван И и секретарь Совета безопасности России Сергей Шойгу провели встречу в Пекине. Они обсудили продвижение дипломатического и силового сотрудничества, подчеркнув региональную стабильность.",
-      "category": "politics",
-      "region": "Китай",
-      "sources": [
-        "The Times of India"
-      ],
-      "links": [
-        "https://timesofindia.indiatimes.com/world/china/china-russia-security-chiefs-hold-talks-to-deepen-strategic-coordination/articleshow/136564007.cms"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "791700b3565a"
-    },
-    {
-      "title_ru": "В Петербурге назначен координатор отделения ЛДПР",
-      "title_en": "LDPR branch coordinator appointed in St. Petersburg",
-      "date": "2026-12-08",
-      "summary": "Должность координатора отделения ЛДПР в Санкт-Петербурге занял депутат заксобрания региона и ветеран боевых действий Иван Есипов.",
-      "category": "politics",
-      "region": "Россия",
-      "sources": [
-        "ТАСС"
-      ],
-      "links": [
-        "https://tass.ru/politika/28396077"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "ba769c502694"
-    },
-    {
-      "title_ru": "Турция планирует сократить выбросы на 1,5 млн тонн с помощью запрета на пластик",
-      "title_en": "Türkiye targets 1.5M tons in emissions cuts with plastic ban",
-      "date": "2026-12-08",
-      "summary": "Турция намерена сократить потребление одноразового пластика примерно на 750 тысяч тонн в год и сократить выбросы, эквивалентные 1,5 млн тонн углекислого газа, с помощью новых ограничений на одноразовый пластик.",
-      "category": "ecology",
-      "region": "Турция",
-      "sources": [
-        "Daily Sabah"
-      ],
-      "links": [
-        "https://www.dailysabah.com/turkiye/turkiye-targets-15m-tons-in-emissions-cuts-with-plastic-ban/news"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "80b8d60067f8"
-    },
-    {
       "title_ru": "Южная Корея: экономика выросла на 1,1% в третьем квартале",
       "title_en": "(URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK",
       "date": "2026-12-09",
@@ -223,23 +104,6 @@
       "id": "fa54d6b9c9b8"
     },
     {
-      "title_ru": "В ЮАР обнаружены 122 тела в ходе расследования похоронного скандала",
-      "title_en": "Cape Town funeral scandal deepens as families seek answers over loved ones' remains",
-      "date": "2026-12-08",
-      "summary": "В Кейптауне обнаружены 122 тела, что привело к расследованию мошенничества в похоронной сфере. Семьи усомнились в подлинности сертификатов о кремации и полученного праха.",
-      "category": "life",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-12-08-cape-town-funeral-scandal-deepens-as-families-seek-answers-over-loved-ones-remains/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "535103ba7579"
-    },
-    {
       "title_ru": "Более 100 сотрудников Jozi FM остались без зарплаты перед Рождеством",
       "title_en": "Jozi FM staff faces a bleak Christmas",
       "date": "2026-12-09",
@@ -272,23 +136,6 @@
       "is_development": false,
       "first_reported": "2026-12-09",
       "id": "30ebece4bacc"
-    },
-    {
-      "title_ru": "NY Times подала иск к ИИ-подразделению SpaceX Илона Маска",
-      "title_en": "N.Y. Times sues AI unit at Musk’s SpaceX over alleged copyright violations",
-      "date": "2026-12-08",
-      "summary": "Газета New York Times подала иск к подразделению искусственного интеллекта компании SpaceX Илона Маска. Иск касается предполагаемых нарушений авторских прав.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "feeds.washingtonpost.com"
-      ],
-      "links": [
-        "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-08",
-      "id": "c011fa913949"
     },
     {
       "title_ru": "Александрия Окасио-Кортес объявила о выдвижении в Сенат США",
@@ -2017,10 +1864,350 @@
       "is_development": false,
       "first_reported": "2026-12-15",
       "id": "b8ca73157264"
+    },
+    {
+      "title_ru": "Иран предложит 200 000 баррелей нефти в день на энергетической бирже",
+      "title_en": "Iran to offer 200,000 barrels of crude daily on energy exchange",
+      "date": "2026-12-16",
+      "summary": "Национальная иранская нефтяная компания (NIOC) объявила, что будет ежедневно предлагать 200 000 баррелей сырой нефти на энергетической бирже. Сертификаты товарных депозитов позволят частным покупателям экспортировать сырье или поставлять его на нефтеперерабатывающие заводы.",
+      "category": "economy",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/15/783286/iran-to-offer-200-000-barrels-of-crude-daily-on-energy-exchange"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "d8877a22caed"
+    },
+    {
+      "title_ru": "Китай увеличил экспортные сборы для Непала в 20 раз",
+      "title_en": "China's unofficial 20-fold hike in export charges slows Nepal trade",
+      "date": "2026-12-16",
+      "summary": "Китай неофициально увеличил экспортные сборы для Непала в 20 раз. Это замедлило торговлю между двумя странами.",
+      "category": "economy",
+      "region": "Китай",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "cadde123bc07"
+    },
+    {
+      "title_ru": "Индонезия строит систему водоснабжения мощностью 100 литров в секунду в Ачехе",
+      "title_en": "Govt builds 100-liter-per-second drinking water supply system in Aceh",
+      "date": "2026-12-16",
+      "summary": "Министерство общественных работ Индонезии строит систему питьевого водоснабжения мощностью 100 литров в секунду в провинции Ачех. Система обеспечит водой население региона.",
+      "category": "tech",
+      "region": "Индонезия",
+      "sources": [
+        "en.antaranews.com"
+      ],
+      "links": [
+        "https://en.antaranews.com/news/450296/govt-builds-100-liter-per-second-drinking-water-supply-system-in-aceh"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "8d21a2959af4"
+    },
+    {
+      "title_ru": "В России впервые применили генную терапию СМА детям старше двух лет",
+      "title_en": "В России впервые ввели генную терапию СМА детям старше двух лет",
+      "date": "2026-12-16",
+      "summary": "В Российской детской клинической больнице Минздрава России впервые в стране проведено лечение детей со спинальной мышечной атрофией новым генозаместительным препаратом «Итвисма». Препарат одобрен для пациентов старше двух лет.",
+      "category": "tech",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9186444"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "a1def6fd3b9d"
+    },
+    {
+      "title_ru": "Европейский зонд «Гера» зафиксировал тень спутника на астероиде Дидим",
+      "title_en": "Зонд «Гера» запечатлел тень Диморфа на астероиде Дидим",
+      "date": "2026-12-16",
+      "summary": "Европейский космический зонд «Гера» снял, как по освещенной стороне астероида Дидим движется тень его спутника Диморфа. Наблюдение зафиксировало солнечное затмение в системе двойного астероида.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/astronomy/hera-shadow"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "2a9c864a94b3"
+    },
+    {
+      "title_ru": "ИИ заставляет поставщиков материалов участвовать в более ранних стадиях разработки чипов",
+      "title_en": "AI pushing materials suppliers into earlier stages of chip development: SEMI",
+      "date": "2026-12-16",
+      "summary": "Ассоциация SEMI сообщила, что искусственный интеллект вынуждает поставщиков материалов участвовать в более ранних стадиях разработки полупроводниковых чипов. Это меняет традиционную цепочку поставок в индустрии.",
+      "category": "ai",
+      "region": "Тайвань",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869531"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "67f068ec9027"
+    },
+    {
+      "title_ru": "Армия Израиля модернизирует пограничную разведку после 7 октября",
+      "title_en": "IDF revamps border intelligence after October 7, expands drone and robotics capabilities",
+      "date": "2026-12-16",
+      "summary": "Армия обороны Израиля пересматривает систему пограничной разведки после событий 7 октября 2023 года. Одно из значимых изменений — развитие специальных возможностей сбора разведданных для войск, действующих на вражеской территории.",
+      "category": "ai",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/defense-news/article-918386"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "616cf3b79825"
+    },
+    {
+      "title_ru": "ИИ-агенты сталкиваются с проблемой рутинной работы",
+      "title_en": "AI agents are running into a busywork problem",
+      "date": "2026-12-15",
+      "summary": "Исследователи отмечают, что рои ИИ-агентов достигли впечатляющих результатов, но сложно оценить, какой объем реальной работы они выполняют. Проблема заключается в большом количестве рутинных задач.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "de6053e0f2d6"
+    },
+    {
+      "title_ru": "Число длительных сроков лишения свободы в России выросло на 15% за 15 лет",
+      "title_en": "«Если быть точным»: число сроков свыше 10 лет в России выросло на 15% за 15 лет",
+      "date": "2026-12-15",
+      "summary": "С 2010 по 2024 год число приговоров к лишению свободы сроком более 10 лет в России увеличилось на 15%. Данные основаны на статистике Судебного департамента Верховного суда.",
+      "category": "life",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9185796"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "ae5d15db9464"
+    },
+    {
+      "title_ru": "Мужчина арестован и обвинен в убийстве после гибели двух женщин в лодочной аварии",
+      "title_en": "Husband arrested again and charged over WA boat crash",
+      "date": "2026-12-16",
+      "summary": "Муж одной из двух женщин, погибших в лодочной аварии в Мандурахе, был снова арестован и обвинен в непредумышленном убийстве. Обвинения были предъявлены через два года после их первоначального снятия.",
+      "category": "life",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/husband-arrested-again-and-charged-over-wa-boat-crash-20261216-p61n3v.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "696313d0cefc"
+    },
+    {
+      "title_ru": "Предъявлены обвинения в непредумышленном убийстве за трагедию на угольной шахте в Новой Зеландии",
+      "title_en": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+      "date": "2026-12-16",
+      "summary": "Через 16 лет после одной из самых страшных аварий в истории Новой Зеландии, в результате которой погибли 29 шахтеров, предъявлены обвинения в непредумышленном убийстве. Ожидается экстрадиция задержанного за границей лица.",
+      "category": "life",
+      "region": "Новая Зеландия",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "50eb7296a1c8"
+    },
+    {
+      "title_ru": "Израиль создает комиссию по расследованию атаки 7 октября",
+      "title_en": "What to know about Israel’s commission of inquiry into Oct. 7 attack",
+      "date": "2026-12-14",
+      "summary": "Израиль создает комиссию по расследованию событий 7 октября 2023 года. Комиссия изучит провалы в системе безопасности, которые позволили палестинским боевикам провести внезапную атаку, в результате которой погибло около 1200 человек.",
+      "category": "conflicts",
+      "region": "Израиль",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/world/article-israel-inquiry-oct-7-attack-netanyahu/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-14",
+      "id": "631f400aed2c"
+    },
+    {
+      "title_ru": "Минобороны России сообщило об ударах по двум электроподстанциям на Украине",
+      "title_en": "Минобороны России сообщило об ударах по двум электроподстанциям на Украине",
+      "date": "2026-12-14",
+      "summary": "Министерство обороны России сообщило о поражении двух электроподстанций в Днепропетровске. По данным ведомства, предприятия обеспечивали работу украинского военно-промышленного комплекса.",
+      "category": "svo",
+      "region": "Украина",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9184861"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-14",
+      "id": "e2a8e5297102"
+    },
+    {
+      "title_ru": "Германия снизила запасы подземного газа ниже 45%",
+      "title_en": "Germany’s underground gas reserves down below 45%",
+      "date": "2026-12-16",
+      "summary": "Уровень запасов газа в подземных хранилищах Германии опустился ниже 45%. Во Франции запасы также достигли рекордно низкого для этого времени года уровня в 54,25%.",
+      "category": "economy",
+      "region": "Германия",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/economy/2236271"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "d65b833cc67b"
+    },
+    {
+      "title_ru": "Ежедневный импорт СПГ в Европу приблизился к рекордному уровню",
+      "title_en": "Europe’s daily LNG imports have neared all-time high",
+      "date": "2026-12-16",
+      "summary": "Ежедневный импорт сжиженного природного газа в Европу приблизился к рекордному уровню. По состоянию на 14 декабря европейские подземные хранилища газа были заполнены на 57,16%.",
+      "category": "economy",
+      "region": "Европа",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/economy/2236287"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "d0f0d2c7e601"
+    },
+    {
+      "title_ru": "Исполняющий обязанности министра полиции ЮАР заявил о проблемах с обучением полиции",
+      "title_en": "Cachalia says failing Seta holds back police reform",
+      "date": "2026-12-15",
+      "summary": "Исполняющий обязанности министра полиции ЮАР Фероз Качалия заявил комиссии Мадланга, что провалы в обучении, высокий процент отсева и зависимость от неэффективного Seta создают серьезные препятствия для реформы полиции SAPS.",
+      "category": "politics",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-12-15-cachalia-says-failing-seta-holds-back-police-reform/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "9cf4dc327650"
+    },
+    {
+      "title_ru": "Судьи в Южной Корее выразили сожаление по поводу импичмента председателя Верховного суда",
+      "title_en": "Judges at rehabilitation, patent, Jeju courts express regret over chief justice's impeachment",
+      "date": "2026-12-15",
+      "summary": "Судьи Сеульского реабилитационного суда, патентного суда и суда Чеджу выразили сожаление по поводу импичмента председателя Верховного суда Южной Кореи. Заявление сделано в ответ на политическое решение.",
+      "category": "politics",
+      "region": "Южная Корея",
+      "sources": [
+        "en.yna.co.kr"
+      ],
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261215010700315"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "8ce99c3d5665"
+    },
+    {
+      "title_ru": "Капитан сборной Австралии по крикету пропустит тестовый матч из-за травмы",
+      "title_en": "Cummins ruled out of Adelaide Test",
+      "date": "2026-12-16",
+      "summary": "Капитан сборной Австралии по крикету Пэт Камминс пропустит второй тестовый матч серии против Новой Зеландии из-за травмы. Решение принято медицинским персоналом команды.",
+      "category": "politics",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/cummins-ruled-out-of-adelaide-test-20261216-p61n3q.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "31a0c249621c"
+    },
+    {
+      "title_ru": "Диспетчеры аэропорта Ла-Гуардия уволены после столкновения самолета с пожарной машиной",
+      "title_en": "Two LaGuardia controllers were fired for leaving early on night Air Canada jet collided with truck, memo shows",
+      "date": "2026-12-16",
+      "summary": "Два диспетчера аэропорта Ла-Гуардия в Нью-Йорке уволены за то, что покинули диспетчерскую вышку на час раньше в ночь столкновения самолета Air Canada с пожарной машиной. Увольнения являются частью расследования мошенничества с табелями учета рабочего времени.",
+      "category": "culture",
+      "region": "США",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/world/article-two-laguardia-controllers-were-fired-for-leaving-early-on-night-air/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "c9e0df521160"
+    },
+    {
+      "title_ru": "ИИ-инструмент Aiarty позволяет улучшать видео до 4K, убирать шум и размытие",
+      "title_en": "Upscale to 4K, Denoise, Deblur, and Restore Old or Low-Light Videos With Aiarty",
+      "date": "2026-12-15",
+      "summary": "Инструмент на основе искусственного интеллекта Aiarty позволяет улучшать качество видео: увеличивать разрешение до 4K, убирать шум, устранять размытие и восстанавливать старые или снятые при слабом освещении записи. Система работает с различными типами видеоматериалов.",
+      "category": "photo",
+      "region": "Мир",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/15/upscale-to-4k-denoise-deblur-and-restore-old-or-low-light-videos-with-aiarty/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "5b2579ec3a9f"
     }
   ],
   "_stats": {
-    "total_tokens": 1561812,
-    "total_cost": 99.28836
+    "total_tokens": 1579650,
+    "total_cost": 100.44261999999999
   }
 }
