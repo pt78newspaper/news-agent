@@ -17,195 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Южная Корея: экономика выросла на 1,1% в третьем квартале",
-      "title_en": "(URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK",
-      "date": "2026-12-09",
-      "summary": "Экономика Южной Кореи в третьем квартале 2026 года показала рост на 1,1%. Данные опубликовал Банк Кореи.",
-      "category": "economy",
-      "region": "Южная Корея",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261209001000320"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "f0e3398f2f0f"
-    },
-    {
-      "title_ru": "Россия: годовая инфляция составила 7,52% на начало декабря",
-      "title_en": "Годовая инфляция в РФ с 1 по 7 декабря зафиксирована на уровне 7,52%",
-      "date": "2026-12-09",
-      "summary": "Годовая инфляция в России с 1 по 7 декабря 2026 года зафиксирована на уровне 7,52%. За неделю она составила 0,31%.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/ekonomika/28400791"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "559e4c4c7d14"
-    },
-    {
-      "title_ru": "Россия поручила расширить морской импорт топлива",
-      "title_en": "Новак поручил подготовить предложения по расширению морского импорта топлива",
-      "date": "2026-12-09",
-      "summary": "Вице-премьер Александр Новак поручил министерствам подготовить предложения по расширению возможности приема импортного топлива в морских портах России.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9166541"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "96c69a11d0dc"
-    },
-    {
-      "title_ru": "Австралия оштрафовала TikTok за нарушение запрета для подростков",
-      "title_en": "TikTok cops tiny fine for teen ban breach in Australian first",
-      "date": "2026-12-09",
-      "summary": "Австралийский комиссар по электронной безопасности впервые оштрафовал TikTok за нарушение новых правил, запрещающих доступ подросткам к платформе. Компания не предоставила требуемые документы.",
-      "category": "politics",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/technology/tiktok-cops-tiny-fine-for-teen-ban-breach-in-australian-first-20261209-p61l72.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "f47b65b2dae5"
-    },
-    {
-      "title_ru": "Ливан передал дело о взрывчатке Хезболлы в высший суд по безопасности",
-      "title_en": "Explosives, street clashes and a security court: Lebanon's high-stakes showdown with Hezbollah",
-      "date": "2026-12-09",
-      "summary": "Правительство Ливана передало дело о крупной партии взрывчатки, связанной с Хезболлой, в Высший суд по безопасности. Это решение вызвало протесты в Бейруте.",
-      "category": "conflicts",
-      "region": "Ливан",
-      "perspective": "Правительство Ливана рассматривает это как меру по обеспечению безопасности, в то время как Хезболла и её сторонники видят в этом политически мотивированное действие.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.cbc.ca"
-      ],
-      "links": [
-        "https://www.cbc.ca/news/world/explosives-street-clashes-and-a-security-court-lebanon-s-high-stakes-showdown-with-hezbollah-9.7453778?cmp=rss"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-09",
-      "id": "fa54d6b9c9b8"
-    },
-    {
-      "title_ru": "Более 100 сотрудников Jozi FM остались без зарплаты перед Рождеством",
-      "title_en": "Jozi FM staff faces a bleak Christmas",
-      "date": "2026-12-09",
-      "summary": "Более 100 работников радиостанции Jozi FM в ЮАР остались без зарплаты перед Рождеством из-за заблокированных банковских счетов и конфликта в совете директоров. Станции грозит отзыв лицензии.",
-      "category": "life",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-12-09-jozi-fm-staff-faces-a-bleak-christmas/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "8d6a597707d3"
-    },
-    {
-      "title_ru": "В Израиле расширяют жилищное строительство в Нахаль-Сорек",
-      "title_en": "Nahal Sorek population set to double with new housing expansion plan, resolving housing shortage",
-      "date": "2026-12-09",
-      "summary": "В Израиле утвержден план жилищного расширения в Нахаль-Сорек, который предусматривает строительство около 1900 новых жилых единиц по модели высокой плотности застройки.",
-      "category": "tech",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/article-917620"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "30ebece4bacc"
-    },
-    {
-      "title_ru": "Александрия Окасио-Кортес объявила о выдвижении в Сенат США",
-      "title_en": "Progressive AOC forgo presidential run to confirm US Senate bid",
-      "date": "2026-12-09",
-      "summary": "Конгрессвумен Александрия Окасио-Кортес объявила, что будет баллотироваться в Сенат США в 2028 году на место уходящего в отставку лидера демократов Чака Шумера.",
-      "category": "politics",
-      "region": "США",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/world/americas/progressive-aoc-forgo-presidential-run-to-confirm-us-senate-bid"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "c17d8a41bea3"
-    },
-    {
-      "title_ru": "Бывшие премьер-министры Израиля требуют признать еврейский терроризм",
-      "title_en": "Former Israeli PMs, security chiefs petition High Court to crack down on Jewish terrorism",
-      "date": "2026-12-09",
-      "summary": "Группа бывших премьер-министров и руководителей спецслужб Израиля подала петицию в Верховный суд с требованием признать движение 'холмовой молодежи' террористической организацией и принять меры по борьбе с еврейским терроризмом на Западном берегу.",
-      "category": "politics",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/article-917623"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "4bf53dfa93eb"
-    },
-    {
-      "title_ru": "Россия предъявила обвинения задержанному японскому журналисту",
-      "title_en": "Захарова: задержанному в РФ японскому журналисту предъявили обвинения",
-      "date": "2026-12-09",
-      "summary": "Официальный представитель МИД России Мария Захарова заявила, что задержанному в России японскому журналисту предъявлены обвинения. Разбирательство ведется в соответствии с законодательством.",
-      "category": "politics",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/politika/28400741"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "9c4c42df7e8a"
-    },
-    {
-      "title_ru": "Более 53% французов поддерживают поставки оружия Украине",
-      "title_en": "Більшість французів підтримують постачання зброї Україні",
-      "date": "2026-12-09",
-      "summary": "Согласно опросу, более 53% французов поддерживают поставки оружия Украине европейскими странами для защиты от российской агрессии.",
-      "category": "svo",
-      "region": "Франция",
-      "sources": [
-        "www.ukrinform.ua"
-      ],
-      "links": [
-        "https://www.ukrinform.ua/rubric-world/4193483-bilsist-francuziv-pidtrimuut-postacanna-zbroi-ukraini.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "3c36a05dd46a"
-    },
-    {
       "title_ru": "Mophie выпустила аккумуляторный чехол Juice Pack Extreme для iPhone 18 Pro",
       "title_en": "Mophie Juice Pack Extreme launches, adds 3,800mAh battery, kickstand to iPhone 18 Pro",
       "date": "2026-12-10",
@@ -240,23 +51,6 @@
       "id": "1bceb8e84319"
     },
     {
-      "title_ru": "Минобрнауки России призвало перестроить систему высшего образования из-за ИИ",
-      "title_en": "Минобрнауки призвало перестроить систему высшего образования в России из-за ИИ",
-      "date": "2026-12-09",
-      "summary": "Глава Минобрнауки Валерий Фальков заявил о необходимости полной перестройки системы высшего образования в России из-за развития искусственного интеллекта, который, по его мнению, меняет весь уклад жизни.",
-      "category": "ai",
-      "region": "Россия",
-      "sources": [
-        "kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9166898"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "53409c72042c"
-    },
-    {
       "title_ru": "Google обновила протокол покупок для прямой покупки из рекламы на YouTube",
       "title_en": "Google updates its shopping protocol to let users buy directly from YouTube ads",
       "date": "2026-12-10",
@@ -289,23 +83,6 @@
       "is_development": false,
       "first_reported": "2026-12-10",
       "id": "295378e7e5a5"
-    },
-    {
-      "title_ru": "Правительство России выделило 8,4 млрд рублей на лекарства для льготников",
-      "title_en": "Мурашко: регионы получат на лекарства для льготников еще более 8 млрд рублей",
-      "date": "2026-12-09",
-      "summary": "Правительство России приняло решение выделить из резервного фонда почти 8,4 млрд рублей на лекарственное обеспечение льготных категорий граждан. Об этом сообщил министр здравоохранения Михаил Мурашко.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9167376"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-09",
-      "id": "13a9a5939e8a"
     },
     {
       "title_ru": "Палата представителей США приняла закон Pray Safe Act",
@@ -2204,10 +1981,324 @@
       "is_development": false,
       "first_reported": "2026-12-15",
       "id": "5b2579ec3a9f"
+    },
+    {
+      "title_ru": "В атмосфере Титана впервые обнаружили метанимин",
+      "title_en": "Astronomers detect methylamine in Titan's atmosphere for first time",
+      "date": "2026-12-16",
+      "summary": "Астрономы впервые обнаружили в атмосфере Титана метанимин — газ, на присутствие которого косвенно указывали измерения зонда «Кассини». Эта находка помогает понять, могут ли на спутнике Сатурна образовываться пребиотические молекулы.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/astronomy/titan-ch2nh"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "27cc14d41549"
+    },
+    {
+      "title_ru": "Ученые восстановили 120 неизвестных строк вавилонского эпоса об Эрре",
+      "title_en": "Scientists restore 120 previously unknown lines of Babylonian Erra epic",
+      "date": "2026-12-17",
+      "summary": "Ассириологи восстановили около 120 прежде неизвестных строк вавилонского эпоса о боге войны Эрре, сопоставив клинописные таблички. Среди них оказалась часть речи Мардука, покровителя Вавилона.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/archeology/erra-epic"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "ac433e24d3fe"
+    },
+    {
+      "title_ru": "В Техасе горит нефтехимический завод LyondellBasell",
+      "title_en": "LyondellBasell petrochemical plant on fire in Texas",
+      "date": "2026-12-17",
+      "summary": "Пожар произошел на одной из установок завода нефтехимической компании LyondellBasell в Техасе. Об этом сообщает телеканал ABC13 со ссылкой на заявление компании.",
+      "category": "tech",
+      "region": "США",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9186957"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "9c52289f437a"
+    },
+    {
+      "title_ru": "UTJ’s Yakov Asher defends joining Eisenkot coalition, reveals rift with Shas",
+      "title_en": "UTJ’s Yakov Asher defends joining Eisenkot coalition, reveals rift with Shas",
+      "date": "2026-12-17",
+      "summary": "Лидер ультраортодоксальной партии UTJ Яков Ашер объяснил, почему предпочел нынешнее правительство Израиля под руководством Айзенкота правительству Нетаньяху. Он заявил, что Нетаньяху хотел, чтобы UTJ и Shas были с ним, но они стали бы «четвертым или пятым колесом».",
+      "category": "politics",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918483"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "8cd3a6037ffd"
+    },
+    {
+      "title_ru": "Депутат Госдумы от КПРФ Бифов сложил полномочия",
+      "title_en": "State Duma deputy from CPRF Bifov resigns",
+      "date": "2026-12-15",
+      "summary": "Государственная дума приняла постановление о досрочном прекращении полномочий депутата от фракции КПРФ Анатолия Бифова. Заявление об отказе от мандата господин Бифов направил в профильную комиссию.",
+      "category": "politics",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9185690"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "17a503f9b887"
+    },
+    {
+      "title_ru": "Peru Backs State Oil Firm With US$2B Pledge",
+      "title_en": "Peru Backs State Oil Firm With US$2B Pledge",
+      "date": "2026-12-17",
+      "summary": "Государственная нефтяная компания Перу Petroperú получает государственные гарантии на финансирование до 2 миллиардов долларов США. Условия кредитования, ставки и сроки погашения пока не обнародованы.",
+      "category": "economy",
+      "region": "Перу",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/peru-petroperu-us2-billion-state-backed-financing/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "170870a607e9"
+    },
+    {
+      "title_ru": "Turkey’s classified spending rises 63.5 percent, outpacing inflation",
+      "title_en": "Turkey’s classified spending rises 63.5 percent, outpacing inflation",
+      "date": "2026-12-16",
+      "summary": "Расходы Турции на секретную государственную деятельность выросли на 63,5% за первые 11 месяцев 2026 года, что более чем вдвое превышает годовой уровень инфляции. Данные основаны на анализе бюджетных показателей.",
+      "category": "economy",
+      "region": "Турция",
+      "sources": [
+        "www.turkishminute.com"
+      ],
+      "links": [
+        "https://www.turkishminute.com/2026/12/16/turkeys-classified-spending-rises-63-5-percent-outpacing-inflation/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "f21508fe0c40"
+    },
+    {
+      "title_ru": "David Jones exits South Australia after closing Rundle Mall store",
+      "title_en": "David Jones exits South Australia after closing Rundle Mall store",
+      "date": "2026-12-17",
+      "summary": "Сеть магазинов David Jones закрывает свой флагманский магазин в Аделаиде, завершая свое присутствие в Южной Австралии. Магазин на Рандл-Молл был последним в штате.",
+      "category": "economy",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/david-jones-exits-south-australia-after-closing-rundle-mall-store-20261217-p61ner.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "db2a0e4e5b46"
+    },
+    {
+      "title_ru": "Filton Four on trial: UK criminalizes pro-Palestine activism to shield its role in Gaza genocide",
+      "title_en": "Filton Four on trial: UK criminalizes pro-Palestine activism to shield its role in Gaza genocide",
+      "date": "2026-12-16",
+      "summary": "Дело «Филтонской четверки» поднимает вопросы о независимости британского правосудия, криминализации про-палестинской активности и соучастии Лондона в войне Израиля в Газе. Обвиняемые предстали перед судом.",
+      "category": "conflicts",
+      "region": "Великобритания",
+      "perspective": "Событие рассматривается как пример криминализации политической активности и давления на судебную систему.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/16/783309/filton-four-on-trial-uk-criminalizes-pro-palestine-activism-to-shield-its-role-in-gaza-genocide"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "45483cf41ade"
+    },
+    {
+      "title_ru": "UN group discusses Gaza’s humanitarian, psychological crisis",
+      "title_en": "UN group discusses Gaza’s humanitarian, psychological crisis",
+      "date": "2026-12-15",
+      "summary": "Группа друзей Палестины провела встречу для обсуждения ухудшающейся гуманитарной ситуации в Газе на фоне зимы и суровых погодных условий. Обсуждался психологический кризис среди населения.",
+      "category": "conflicts",
+      "region": "Палестина",
+      "perspective": "Событие подчеркивает гуманитарные последствия конфликта для гражданского населения Газы.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/15/783214/un-group-discusses-gazas-humanitarian-psychological-crisis"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-15",
+      "id": "6ef78e166a87"
+    },
+    {
+      "title_ru": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "title_en": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "date": "2026-12-17",
+      "summary": "Президент Украины Владимир Зеленский назвал «чушью» заявление Дональда Трампа о том, что Украина не хочет мирного соглашения. Зеленский заявил, что слова Трампа на саммите G20 в Майами показывают, что тот «встает на сторону России».",
+      "category": "svo",
+      "region": "Украина",
+      "perspective": "Заявление украинской стороны о позиции США и России в конфликте.",
+      "perspective_type": "from_source",
+      "sources": [
+        "feeds.bbci.co.uk"
+      ],
+      "links": [
+        "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "98ac9aff2c53"
+    },
+    {
+      "title_ru": "The West quiet about probing into Kiev’s genocide in Donbass — Russian delegate in Vienna",
+      "title_en": "The West quiet about probing into Kiev’s genocide in Donbass — Russian delegate in Vienna",
+      "date": "2026-12-16",
+      "summary": "Российская делегация в Вене заявила, что Запад молчит о расследовании геноцида в Донбассе со стороны Киева. Делегат Юлия Жданова напомнила, что Договор о торговле оружием запрещает передачу вооружений, если они могут быть использованы для совершения актов геноцида.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Позиция России по вопросу поставок оружия Украине и обвинения в адрес Запада.",
+      "perspective_type": "from_source",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/politics/2236469"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "fce549661a38"
+    },
+    {
+      "title_ru": "Canada Helped Build the G20. Doral Is Turning It Into a Guest List",
+      "title_en": "Canada Helped Build the G20. Doral Is Turning It Into a Guest List",
+      "date": "2026-12-16",
+      "summary": "Исключение Дональдом Трампом Южной Африки из саммита G20 в Дорале угрожает основополагающим правилам форума. Канада стоит перед важным дипломатическим выбором в связи с этим решением.",
+      "category": "politics",
+      "region": "США",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/thought-leader/2026-12-16-canada-helped-build-the-g20-doral-is-turning-it-into-a-guest-list/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "4acca4fd9364"
+    },
+    {
+      "title_ru": "El Jalapeño: Trump compliments Sheinbaum on everything except her energy doctorate and presidency",
+      "title_en": "El Jalapeño: Trump compliments Sheinbaum on everything except her energy doctorate and presidency",
+      "date": "2026-12-16",
+      "summary": "Дональд Трамп неоднократно делал комплименты президенту Мексики Клаудии Шейнбаум во время конференции G20, но не по существу её профессиональных достижений. Он хвалил её не за докторскую степень в энергетике или президентство.",
+      "category": "politics",
+      "region": "Мексика",
+      "sources": [
+        "mexiconewsdaily.com"
+      ],
+      "links": [
+        "https://mexiconewsdaily.com/el-jalapeno/el-jalapeno-trump-compliments-sheinbaum/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-16",
+      "id": "270529f6970c"
+    },
+    {
+      "title_ru": "Sam Wood pleads guilty to domestic violence charges",
+      "title_en": "Sam Wood pleads guilty to domestic violence charges",
+      "date": "2026-12-17",
+      "summary": "Бывший участник шоу «Холостяк» Сэм Вуд признал себя виновным по обвинениям в домашнем насилии после нападения на свою жену во время семейного отдыха в Нусе. Суд состоялся в Австралии.",
+      "category": "life",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/sam-wood-pleads-guilty-to-domestic-violence-charges-20261217-p61ndg.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "248108f610ba"
+    },
+    {
+      "title_ru": "В Подмосковье прогнозируют рост трафика на дорогах в конце декабря",
+      "title_en": "Moscow Region predicts traffic increase on roads in late December",
+      "date": "2026-12-17",
+      "summary": "В региональном Министерстве транспорта Московской области прогнозируют рост трафика на дорогах в конце декабря. Граждан призвали заранее планировать маршруты.",
+      "category": "life",
+      "region": "Россия",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/obschestvo/28426939"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "f70cb7f5fc2a"
+    },
+    {
+      "title_ru": "Indian-origin father killed wife & daughter before suicide in California",
+      "title_en": "Indian-origin father killed wife & daughter before suicide in California",
+      "date": "2026-12-17",
+      "summary": "Мужчина индийского происхождения убил свою жену и дочь, а затем совершил самоубийство в Калифорнии. По данным источников, семья находилась в долгах, а дом стоимостью 3,5 миллиона долларов столкнулся с угрозой потери права выкупа.",
+      "category": "life",
+      "region": "США",
+      "sources": [
+        "timesofindia.indiatimes.com"
+      ],
+      "links": [
+        "https://timesofindia.indiatimes.com/world/us/indian-origin-father-killed-wife-daughter-before-suicide-in-california-family-was-under-debt-3-5m-home-faced-foreclosure/articleshow/136816305.cms"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "7ca09dea1d46"
+    },
+    {
+      "title_ru": "How Higgsfield built a fast-growing business around AI video",
+      "title_en": "How Higgsfield built a fast-growing business around AI video",
+      "date": "2026-12-17",
+      "summary": "Сооснователь стартапа Higgsfield объяснил, что способствует быстрому росту бизнеса в области искусственного интеллекта для видео. Компания нацелена на опережение конкурентов в этой сфере.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-17",
+      "id": "ef62bec49d84"
     }
   ],
   "_stats": {
-    "total_tokens": 1579650,
-    "total_cost": 100.44261999999999
+    "total_tokens": 1597561,
+    "total_cost": 101.58952
   }
 }
