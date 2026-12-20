@@ -17,176 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Украина приступила к проектированию завода ядерного топлива",
-      "title_en": "Ukraine begins designing nuclear fuel plant",
-      "date": "2026-12-12",
-      "summary": "Украина начала проектирование завода по производству ядерного топлива для атомных электростанций. Решение принято в рамках развития национальной энергетической инфраструктуры.",
-      "category": "tech",
-      "region": "Украина",
-      "sources": [
-        "rssexport.rbc.ru"
-      ],
-      "links": [
-        "https://www.rbc.ru/politics/12/12/2026/6b1d901f2df163f9aa81ab29"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "7b518283dff0"
-    },
-    {
-      "title_ru": "Иран сбил американский беспилотник MQ-9 в южном Иране",
-      "title_en": "IRGC warns against violations of Iran airspace as it downs US MQ-9 drone",
-      "date": "2026-12-12",
-      "summary": "Корпус стражей исламской революции Ирана сбил американский беспилотник MQ-9 в южном Иране. Иранские вооруженные силы заявили о праве на пропорциональный ответ на провокационные действия США.",
-      "category": "conflicts",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/12/783000/irgc-warns-against-airspace-violations-as-it-downs-us-mq-9-drone-in-southern-iran"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "071c98e025ed"
-    },
-    {
-      "title_ru": "Иран расширил атаки на танкеры в Ормузском проливе",
-      "title_en": "Iran expands attacks to throttle Gulf oil exports",
-      "date": "2026-12-12",
-      "summary": "Иран расширил атаки на танкеры в Ормузском проливе, что заставило судовладельцев пересмотреть систему транзитных перевозок. Удары нанесены у побережья Фуджейры в Оманском заливе.",
-      "category": "conflicts",
-      "region": "Иран",
-      "sources": [
-        "www.ft.com"
-      ],
-      "links": [
-        "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "b7c7392d9299"
-    },
-    {
-      "title_ru": "В ЮАР убита жена убитого ранее советника UDM",
-      "title_en": "Wife of UDM councillor shot dead a month after husband's murder",
-      "date": "2026-12-12",
-      "summary": "Мандиса Наметте, жена убитого советника UDM Луксоло Наметте, была застрелена в Геберхе через месяц после убийства мужа. Полиция начала срочное расследование.",
-      "category": "conflicts",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-12-12-wife-of-udm-councillor-shot-dead-a-month-after-husband-s-murder/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "1bdb1f7ffcb0"
-    },
-    {
-      "title_ru": "Украина поддержала предложение о перемирии на Новый год и Рождество",
-      "title_en": "Ukraine supported proposal for truce on New Year and Christmas",
-      "date": "2026-12-12",
-      "summary": "Президент Украины Владимир Зеленский поддержал предложение объявить два временных прекращения огня в новогодние праздники. Ранее инициативу обсуждали президенты России и США.",
-      "category": "svo",
-      "region": "Украина",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9183014"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "d9398f68ec69"
-    },
-    {
-      "title_ru": "Российские силы ударили дронами по дата-центру Укртелеком",
-      "title_en": "Russian forces strike Ukrtelecom data center with Geran drones",
-      "date": "2026-12-12",
-      "summary": "Российские силы нанесли удар дронами \"Герань\" по дата-центру телекоммуникационной компании Укртелеком. Компания обслуживает украинскую армию.",
-      "category": "svo",
-      "region": "Украина",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/defense/2234049"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "550df534f275"
-    },
-    {
-      "title_ru": "Более 600 дронов направлялись к Московской области с пятницы",
-      "title_en": "Over 600 drones detected flying toward Moscow Region since Friday — official",
-      "date": "2026-12-12",
-      "summary": "С пятницы в направлении Московской области зафиксировано более 600 беспилотных летательных аппаратов. Мэр Москвы Сергей Собянин сообщил, что 191 дрон сбит ближе к столице.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/politics/2234039"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "3e0df90aa2c5"
-    },
-    {
-      "title_ru": "США проводят расследование по батареям, угрожающее новыми пошлинами для Китая",
-      "title_en": "US battery probe poses new tariff threat for China and Asian suppliers",
-      "date": "2026-12-12",
-      "summary": "США проводят расследование в отношении батарей, что создает угрозу новых тарифов для Китая и азиатских поставщиков. Решение может повлиять на цепочки поставок в энергетическом секторе.",
-      "category": "economy",
-      "region": "США",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "93727a64c3e7"
-    },
-    {
-      "title_ru": "ХАМАС заявил, что смена лиц не меняет колониальную природу Израиля",
-      "title_en": "Hamas: New faces will not alter Israel's 'colonial and terrorist nature'",
-      "date": "2026-12-12",
-      "summary": "ХАМАС заявил, что смена лиц у руководства Израиля не меняет его колониальную и террористическую природу. Заявление последовало после израильских атак в секторе Газа, в результате которых погибли 9 палестинцев.",
-      "category": "statement",
-      "region": "Палестина",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/12/782947/hamas-changing-faces-does-not-alter-israels-colonial-and-terrorist-nature"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "897bac0dc9ef"
-    },
-    {
-      "title_ru": "Иранский министр иностранных дел начал тур по Африке",
-      "title_en": "FM Araghchi embarks on an African tour to Libya and Niger",
-      "date": "2026-12-12",
-      "summary": "Министр иностранных дел Ирана Сейед Аббас Араги отправился в двухстрановой тур по Африке, посетив Ливию и Нигер. Цель визита - укрепление политических отношений и расширение экономического сотрудничества.",
-      "category": "politics",
-      "region": "Иран",
-      "sources": [
-        "en.mehrnews.com"
-      ],
-      "links": [
-        "https://en.mehrnews.com/news/250069/FM-Araghchi-embarks-on-an-African-tour-to-Libya-and-Niger"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "43312b793d92"
-    },
-    {
       "title_ru": "IDF планирует закупить миллион дронов за три года в рамках нового автономного управления",
       "title_en": "IDF plans to purchase million drones over next three years as part of new autonomous directorate",
       "date": "2026-12-13",
@@ -244,25 +74,6 @@
       "id": "dbf826b78cfd"
     },
     {
-      "title_ru": "Взрывы на фабрике в Сербии унесли жизни 13 человек, сотни пострадали",
-      "title_en": "Serbia factory blasts kill over a dozen, injure hundreds amid mass evacuations",
-      "date": "2026-12-12",
-      "summary": "Массивные взрывы произошли на фабрике взрывчатых веществ недалеко от Белграда, в результате погибли 13 человек, сотни получили ранения. Спасательные команды продолжают поисковые работы на разрушенной территории, власти расследуют причину взрывов.",
-      "category": "life",
-      "region": "Сербия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/12/783013/serbia-factory-blasts-kill-over-a-dozen-injure-hundreds-amid-mass-evacuations"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "30c823ab843e"
-    },
-    {
       "title_ru": "Сербия ужесточила безопасность после взрывов на оружейном заводе",
       "title_en": "Serbia steps up security as it seeks cause of arms factory explosions",
       "date": "2026-12-13",
@@ -301,25 +112,6 @@
       "id": "d47622a28390"
     },
     {
-      "title_ru": "Суд над директором 'Gaza Now' Аяшем начался в Австрии",
-      "title_en": "Trial of 'Gaza Now' director Ayash begins in Austria",
-      "date": "2026-12-12",
-      "summary": "В Австрии начался судебный процесс над директором медиа-проекта 'Gaza Now' Аяшем, которому грозит до десяти лет тюрьмы. Обвиняемый отрицает предъявленные ему обвинения, настаивая, что пожертвования предназначались для поддержки семей в Газе.",
-      "category": "conflicts",
-      "region": "Австрия",
-      "perspective": "Сторона обвинения рассматривает дело как финансирование терроризма, в то время как защита настаивает на гуманитарном характере пожертвований.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/12/782929/trial-of-gaza-now-director-ayash-begins-in-austria"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "548171d4cb2a"
-    },
-    {
       "title_ru": "Студенты в Южной Корее продолжают выступать против импичмента председателя Верховного суда",
       "title_en": "University students continue to voice opposition to chief justice's impeachment",
       "date": "2026-12-13",
@@ -339,25 +131,6 @@
       "id": "cca39abd77db"
     },
     {
-      "title_ru": "Европейские лидеры намерены обсудить поддержку Украины на саммите G20",
-      "title_en": "Politico: European leaders intend to discuss support for Ukraine at G20 summit",
-      "date": "2026-12-12",
-      "summary": "Представители европейских стран планируют использовать встречу G20 в Майами для обсуждения с администрацией президента США Дональда Трампа дальнейшей помощи Украине. Также в повестке — вопросы торговли и климата.",
-      "category": "svo",
-      "region": "Европа",
-      "perspective": "Европейские страны рассматривают встречу как возможность согласовать дальнейшую поддержку Украины, в то время как позиция администрации Трампа может отличаться.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9183524"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "2f9e35b7cb3c"
-    },
-    {
       "title_ru": "FT: лидеры Европы на саммите G20 постараются не привлекать внимания",
       "title_en": "FT: European leaders at G20 summit will try not to attract attention",
       "date": "2026-12-13",
@@ -375,44 +148,6 @@
       "is_development": true,
       "first_reported": "2026-12-13",
       "id": "1ae69973a7f6"
-    },
-    {
-      "title_ru": "В России насчитывается около 400 горнолыжных курортов",
-      "title_en": "Novak: Russia has about 400 ski resorts",
-      "date": "2026-12-12",
-      "summary": "Вице-премьер России Александр Новак сообщил, что в 65 регионах страны работают порядка 400 горнолыжных комплексов различного масштаба. Заявление сделано на церемонии открытия горнолыжного сезона 2026–2027 годов.",
-      "category": "economy",
-      "region": "Россия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9183496"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "5c7d275f55b0"
-    },
-    {
-      "title_ru": "Новый лидер Израиля выбрал нового посла в Вашингтон",
-      "title_en": "New Israeli leader picks a new ambassador to Washington",
-      "date": "2026-12-12",
-      "summary": "Премьер-министр Израиля Гади Айзенкот назначил Рона Просора, нынешнего посла Израиля в Германии, новым послом в США. Он заменит Йехиэля Лейтера, который ушёл в отставку после отстранения Биньямина Нетаньяху.",
-      "category": "politics",
-      "region": "Израиль",
-      "perspective": "Новое правительство Израиля рассматривает назначение как часть обновления дипломатического корпуса, в то время как оппозиция может оценивать его в контексте смены власти.",
-      "perspective_type": "assumed",
-      "sources": [
-        "feeds.washingtonpost.com"
-      ],
-      "links": [
-        "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-12",
-      "id": "205c18a5c83a"
     },
     {
       "title_ru": "Весь полицейский состав в Оклахоме подал в отставку после инцидента с 70-летней женщиной",
@@ -2023,10 +1758,299 @@
       "is_development": false,
       "first_reported": "2026-12-19",
       "id": "f675fc86c38d"
+    },
+    {
+      "title_ru": "Палеонтологи выяснили, как травоядные динозавры делили между собой пищу",
+      "title_en": "Paleontologists discover how herbivorous dinosaurs shared food",
+      "date": "2026-12-19",
+      "summary": "Ученые установили, что разные виды травоядных динозавров занимали разные экологические ниши: одни объедали верхушки деревьев, другие питались у земли. Это позволило им сосуществовать без конкуренции за пищевые ресурсы.",
+      "category": "tech",
+      "region": "Россия",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/paleontology/paleontologi-kak-travoyadny"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "f6deab449239"
+    },
+    {
+      "title_ru": "Необычный радиосигнал указал на существование неизвестной экзопланеты",
+      "title_en": "Unusual radio signal indicates existence of unknown exoplanet",
+      "date": "2026-12-19",
+      "summary": "Астрономы обнаружили радиосигнал, характерный для полярных сияний планет-гигантов, в звездной системе за пределами Солнечной системы. Это указывает на возможное существование ранее неизвестной экзопланеты.",
+      "category": "tech",
+      "region": "Россия",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/astronomy/neobychnyj-radiosignal-ukazal-na"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "c4b762257645"
+    },
+    {
+      "title_ru": "Художники показали, как упаковать четырехэтажный лунный дом под обтекатель ракеты",
+      "title_en": "Artists show how to pack a four-story lunar house under a rocket fairing",
+      "date": "2026-12-19",
+      "summary": "Американское архитектурное бюро SOM разработало проект лунного модуля, который в полете имеет меньшие габариты, чем после развертывания на поверхности. Иллюстрации демонстрируют компактную упаковку четырехэтажного жилого модуля.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/sci-fi/som-moon-village"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "8b68b7f1554e"
+    },
+    {
+      "title_ru": "ИИ-инструмент Aiarty позволяет улучшать видео до 4K, убирать шум и размытие",
+      "title_en": "Aiarty AI tool allows upscaling video to 4K, denoising and deblurring",
+      "date": "2026-12-15",
+      "summary": "Разработан ИИ-инструмент, способный повышать разрешение видео до 4K, удалять шум и размытие, а также восстанавливать старые или снятые при слабом освещении записи. Технология предназначена для обработки видео низкого качества.",
+      "category": "ai",
+      "region": "Мир",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/18/life-and-death-battle-between-jaguar-and-caiman-wins-wildlife-photo-contest/"
+      ],
+      "is_development": true,
+      "first_reported": "2026-12-15",
+      "id": "41e924f213a3"
+    },
+    {
+      "title_ru": "В Пензе при пожаре в многоэтажке погиб человек",
+      "title_en": "One person died in a fire in a high-rise building in Penza",
+      "date": "2026-12-20",
+      "summary": "В Пензе произошел пожар в многоквартирном доме, в результате которого погиб один человек. Обстоятельства происшествия устанавливаются.",
+      "category": "life",
+      "region": "Россия",
+      "sources": [
+        "ria.ru"
+      ],
+      "links": [
+        "https://ria.ru/20261220/penza-2139827889.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "e91caad882a0"
+    },
+    {
+      "title_ru": "Семь контрактников погибли при пожаре в госпитале в Волгограде",
+      "title_en": "Seven contract soldiers died in a fire at a hospital in Volgograd",
+      "date": "2026-12-19",
+      "summary": "В Волгограде в результате пожара в госпитале погибли семь военнослужащих по контракту. Они находились в изоляторе для больных туберкулезом. Минобороны России подтвердило факт гибели.",
+      "category": "life",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9203616"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "22fb9a467510"
+    },
+    {
+      "title_ru": "Дети среди 16 мигрантов погибли в кораблекрушении у Лампедузы",
+      "title_en": "Children among 16 migrants killed in deadly Lampedusa shipwreck",
+      "date": "2026-12-19",
+      "summary": "Резиновая лодка с мигрантами из Ливии разбилась о скалы у итальянского острова Лампедуза. Погибли не менее 16 человек, в том числе семь детей и восемь женщин.",
+      "category": "conflicts",
+      "region": "Италия",
+      "sources": [
+        "www.dailysabah.com"
+      ],
+      "links": [
+        "https://www.dailysabah.com/world/europe/children-among-16-migrants-killed-in-deadly-lampedusa-shipwreck"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "10342705346d"
+    },
+    {
+      "title_ru": "Бангладеш: 6 человек погибли в столкновениях со сторонниками свергнутого премьера Хасины",
+      "title_en": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+      "date": "2026-12-19",
+      "summary": "В Бангладеше в столкновениях сил безопасности со сторонниками свергнутого премьер-министра Шейх Хасины погибли шесть человек. Более 50 получили ранения, протестующие блокировали автомагистрали, требуя ее возвращения из Индии.",
+      "category": "conflicts",
+      "region": "Бангладеш",
+      "sources": [
+        "rss.dw.com"
+      ],
+      "links": [
+        "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-xml-mrss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "54675f0ec76d"
+    },
+    {
+      "title_ru": "Израиль не покинет Газу в ближайшее время, заявил Айзенкот",
+      "title_en": "Israel to not leave Gaza anytime soon: Eisenkot",
+      "date": "2026-12-20",
+      "summary": "Премьер-министр Израиля Гади Айзенкот заявил, что Израиль не планирует выводить войска из сектора Газа в ближайшее время. Заявление сделано на фоне продолжающихся военных действий.",
+      "category": "conflicts",
+      "region": "Израиль",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869777"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "615b19658842"
+    },
+    {
+      "title_ru": "Израильские удары по Газе убили 10 палестинцев, включая женщину и девочку-подростка",
+      "title_en": "Israeli strikes on Gaza kill 10 Palestinians, including woman and teenage girl",
+      "date": "2026-12-20",
+      "summary": "В результате израильских авиаударов по сектору Газа погибли 10 палестинцев, среди них женщина и девочка-подросток. Сообщается о продолжающихся военных действиях в регионе.",
+      "category": "conflicts",
+      "region": "Палестина",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/20/783614/israeli-strikes-on-gaza-kill-10-palestinians-including-woman-teenage-girl"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "3012310bc5f1"
+    },
+    {
+      "title_ru": "Ограничения в Газе остаются неизменными при новом кабинете Израиля, сообщают гуманитарные организации",
+      "title_en": "Gaza restrictions remain unchanged under Israel’s new cabinet: Aid groups",
+      "date": "2026-12-19",
+      "summary": "Гуманитарные организации сообщают об отсутствии смягчения ограничений на поставки помощи и передвижение в секторе Газа после формирования нового правительства Израиля во главе с премьер-министром Гади Айзенкотом.",
+      "category": "conflicts",
+      "region": "Палестина",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/19/783525/aid-groups-gaza-restrictions-remain-unchanged-under-israels-new-cabinet"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "c3571a4a1f6c"
+    },
+    {
+      "title_ru": "Администрация Трампа продвигает продажу оружия Израилю на 7 млрд долларов",
+      "title_en": "Trump administration to advance Israel nearly US$7-billion in weapons, officials say",
+      "date": "2026-12-19",
+      "summary": "Администрация президента США Дональда Трампа уведомила Конгресс о намерении осуществить поставки вооружений Израилю на сумму около 7 миллиардов долларов. Уведомление поступило за несколько дней до встречи Трампа с президентом Израиля.",
+      "category": "economy",
+      "region": "США",
+      "sources": [
+        "www.theglobeandmail.com"
+      ],
+      "links": [
+        "https://www.theglobeandmail.com/world/article-trump-administration-advance-israel-weapons-7-billion/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "5dbab36cf59f"
+    },
+    {
+      "title_ru": "ОАЭ продали долю в египетском производителе кабелей на 106 млн долларов",
+      "title_en": "UAE Firm Sells US$106M of Egypt Cable Maker",
+      "date": "2026-12-20",
+      "summary": "Инвестор из ОАЭ сократил свою долю в египетской компании Elsewedy Electric до 16,37%, продав 2,5% акций примерно за 106 миллионов долларов. Покупатель не назван.",
+      "category": "economy",
+      "region": "ОАЭ",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/electra-sells-elsewedy-electric-stake-egypt-2026/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "bc1188cddd06"
+    },
+    {
+      "title_ru": "Французское правительство утвердило бюджет на 2027 год при поддержке ультраправых",
+      "title_en": "French government survives no-confidence votes with far right's support to pass 2027 budget",
+      "date": "2026-12-19",
+      "summary": "Парламент Франции отклонил вотумы недоверия по проектам государственного бюджета и бюджета социального обеспечения на 2027 год. Это первый за три года случай, когда Национальное собрание поддержало бюджет при голосовании ультраправых.",
+      "category": "politics",
+      "region": "Франция",
+      "sources": [
+        "www.lemonde.fr"
+      ],
+      "links": [
+        "https://www.lemonde.fr/en/politics/article/2026/12/19/french-government-survives-no-confidence-votes-with-far-right-s-support-to-pass-2027-budget_6808111_5.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "70ba6269e118"
+    },
+    {
+      "title_ru": "Судья запретил администрации Трампа отправлять иммигрантов в Гуантанамо",
+      "title_en": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
+      "date": "2026-12-18",
+      "summary": "Окружной судья США Спаркл Сукнанан запретил администрации президента Трампа содержать иммигрантов на военно-морской базе Гуантанамо на Кубе. Судья признал эту политику незаконной, дорогостоящей и неэффективной.",
+      "category": "politics",
+      "region": "США",
+      "sources": [
+        "feeds.washingtonpost.com"
+      ],
+      "links": [
+        "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-18",
+      "id": "d2b48445db99"
+    },
+    {
+      "title_ru": "Секс не является 'супружеской обязанностью' по новому французскому закону",
+      "title_en": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
+      "date": "2026-12-18",
+      "summary": "Франция внесла изменения в гражданский кодекс, прямо указав, что супруги не обязаны вступать в сексуальные отношения. Ранее суды часто трактовали старую формулировку как наличие такой обязанности.",
+      "category": "culture",
+      "region": "Франция",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-18",
+      "id": "5435b4df83cb"
+    },
+    {
+      "title_ru": "Фотография схватки ягуара с кайманом победила в конкурсе National Wildlife Photo Contest",
+      "title_en": "Life-and-Death Battle Between Jaguar and Caiman Wins Wildlife Photo Contest",
+      "date": "2026-12-18",
+      "summary": "Фотография беременной ягуары, сражающейся с кайманом в Бразилии, победила в конкурсе National Wildlife Photo Contest 2026 года. Снимок запечатлел драматичную сцену борьбы в дикой природе.",
+      "category": "photo",
+      "region": "Бразилия",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/18/life-and-death-battle-between-jaguar-and-caiman-wins-wildlife-photo-contest/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-18",
+      "id": "b1ecd83f0052"
     }
   ],
   "_stats": {
-    "total_tokens": 1631184,
-    "total_cost": 103.72916
+    "total_tokens": 1649825,
+    "total_cost": 104.92515999999999
   }
 }
