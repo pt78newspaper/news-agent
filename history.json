@@ -17,177 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "IDF планирует закупить миллион дронов за три года в рамках нового автономного управления",
-      "title_en": "IDF plans to purchase million drones over next three years as part of new autonomous directorate",
-      "date": "2026-12-13",
-      "summary": "Армия обороны Израиля создала новое управление по робототехнике и беспилотникам под руководством генерал-майора Дана Голдфуса. Управление будет курировать закупку миллиона дронов в течение следующих трех лет, большая часть производства планируется в Израиле.",
-      "category": "tech",
-      "region": "Израиль",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/defense-and-tech/article-918045"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-13",
-      "id": "8a77ae14bd77"
-    },
-    {
-      "title_ru": "TSMC увеличила долю рынка до 74%",
-      "title_en": "TSMC market share rises to 74%",
-      "date": "2026-12-13",
-      "summary": "Тайваньская компания TSMC, крупнейший в мире контрактный производитель полупроводников, увеличила свою долю рынка до 74%. Данные опубликованы в декабре 2026 года.",
-      "category": "tech",
-      "region": "Тайвань",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-13",
-      "id": "bd097911e4d5"
-    },
-    {
-      "title_ru": "Исследователи обнаружили, что видеоигры вроде Tetris могут мешать ИИ-кибератакам",
-      "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "date": "2026-12-13",
-      "summary": "Исследователи идентифицировали необычный инструмент для борьбы с растущей угрозой кибератак, использующих искусственный интеллект. Было обнаружено, что видеоигры, такие как Tetris, могут препятствовать таким атакам.",
-      "category": "ai",
-      "region": "США",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-13",
-      "id": "dbf826b78cfd"
-    },
-    {
-      "title_ru": "Сербия ужесточила безопасность после взрывов на оружейном заводе",
-      "title_en": "Serbia steps up security as it seeks cause of arms factory explosions",
-      "date": "2026-12-13",
-      "summary": "Власти Сербии усилили защиту военных и оборонных объектов после взрывов на фабрике взрывчатых веществ под Белградом, в результате которых погибли 13 человек и пострадали около 2000. Расследование причин продолжается.",
-      "category": "life",
-      "region": "Сербия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "www.ft.com"
-      ],
-      "links": [
-        "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-13",
-      "id": "7c9c0a2cf66b"
-    },
-    {
-      "title_ru": "Взрывы на фабрике в Сербии соответствуют модели хаоса",
-      "title_en": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-      "date": "2026-12-13",
-      "summary": "Взрывы на фабрике взрывчатых веществ в Сербии соответствуют модели хаоса, однако у следователей пока нет ответов о причинах инцидента. Расследование продолжается.",
-      "category": "life",
-      "region": "Сербия",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-13",
-      "id": "d47622a28390"
-    },
-    {
-      "title_ru": "Студенты в Южной Корее продолжают выступать против импичмента председателя Верховного суда",
-      "title_en": "University students continue to voice opposition to chief justice's impeachment",
-      "date": "2026-12-13",
-      "summary": "Студенты ведущих университетов Южной Кореи продолжают выражать протест против процедуры импичмента председателя Верховного суда страны. Акции проходят в воскресенье, 13 декабря 2026 года.",
-      "category": "conflicts",
-      "region": "Южная Корея",
-      "perspective": "Студенты и оппозиционные силы видят в импичменте угрозу независимости судебной власти, в то время как сторонники импичмента могут считать его законной процедурой.",
-      "perspective_type": "assumed",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261213002700315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-13",
-      "id": "cca39abd77db"
-    },
-    {
-      "title_ru": "FT: лидеры Европы на саммите G20 постараются не привлекать внимания",
-      "title_en": "FT: European leaders at G20 summit will try not to attract attention",
-      "date": "2026-12-13",
-      "summary": "По информации высокопоставленного европейского чиновника, представители ЕС поедут на саммит G20 в Майами не для того, чтобы 'что-то решать', а чтобы 'послушать Трампа, поулыбаться, уехать'. Основная цель — избежать публичного внимания.",
-      "category": "svo",
-      "region": "Европа",
-      "perspective": "Европейские чиновники видят саммит как формальное мероприятие без ожиданий существенных результатов, в то время как другие участники могут иметь иные цели.",
-      "perspective_type": "assumed",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/mezhdunarodnaya-panorama/28413047"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-13",
-      "id": "1ae69973a7f6"
-    },
-    {
-      "title_ru": "Весь полицейский состав в Оклахоме подал в отставку после инцидента с 70-летней женщиной",
-      "title_en": "Entire police force resigns in Oklahoma after officer pepper-sprays and tasers 70-year-old woman",
-      "date": "2026-12-13",
-      "summary": "Все четыре офицера недавно сформированного полицейского управления в Хау, Оклахома, подали в отставку после общественного возмущения, вызванного видеозаписью с нательных камер. На записи офицер применяет перцовый баллончик и несколько раз использует электрошокер против 70-летней женщины во время остановки транспорта. ФБР проводит расследование.",
-      "category": "culture",
-      "region": "США",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "timesofindia.indiatimes.com"
-      ],
-      "links": [
-        "https://timesofindia.indiatimes.com/world/us/entire-police-force-resigns-in-oklahoma-after-bodycam-shows-officer-pepper-spraying-and-tasering-70-year-old-woman-during-traffic-stop-fbi-investigation-underway/articleshow/136702287.cms"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-13",
-      "id": "e241f5ae8221"
-    },
-    {
-      "title_ru": "Leica выпустила документальный фильм к столетию фотографии",
-      "title_en": "Leica Documentary Celebrates a Century of Photography and the People Behind the Camera",
-      "date": "2026-12-13",
-      "summary": "Компания Leica отмечает столетие фотографии документальным фильмом 'Leica – A Century of Vision'. Фильм исследует творчество фотографов, снимки и исторические моменты, сформированные камерами компании, и включает интервью с известными фотографами.",
-      "category": "photo",
-      "region": "Мир",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/12/13/leica-documentary-celebrates-a-century-of-photography-and-the-people-behind-the-camera/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-13",
-      "id": "2bdd93b6b109"
-    },
-    {
       "title_ru": "Взрыв на угольной шахте в Индии, десятки людей под завалами",
       "title_en": "Dozens feared trapped after deadly coal mine explosion in India",
       "date": "2026-12-14",
@@ -2047,10 +1876,295 @@
       "is_development": false,
       "first_reported": "2026-12-18",
       "id": "b1ecd83f0052"
+    },
+    {
+      "title_ru": "Южная Корея усиливает учет школьной травли при поступлении в вузы",
+      "title_en": "Gov't steps up efforts to ensure school bullying records affect college admissions",
+      "date": "2026-12-21",
+      "summary": "Министерство образования Южной Кореи объявило о мерах по усилению учета случаев школьной травли при поступлении в колледжи. Решение направлено на системное противодействие буллингу в образовательных учреждениях.",
+      "category": "politics",
+      "region": "Южная Корея",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "en.yna.co.kr"
+      ],
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261221006100315"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "d7a88558ef4d"
+    },
+    {
+      "title_ru": "Физики из России научились управлять свойствами дисульфида молибдена",
+      "title_en": "Физики из России научились управлять свойствами дисульфида молибдена, измененяя форму и расположение нанолистов",
+      "date": "2026-12-21",
+      "summary": "Ученые из МФТИ и других российских университетов показали, как изменение формы и расположения нанолистов дисульфида молибдена позволяет управлять его электронными и оптическими свойствами. Метод открывает новые возможности для создания наноэлектронных устройств.",
+      "category": "tech",
+      "region": "Россия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/column/disulfid-molibdena"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "96f7991d4aa9"
+    },
+    {
+      "title_ru": "Жара «состарила» человеческую походку",
+      "title_en": "Жара «состарила» человеческую походку",
+      "date": "2026-12-21",
+      "summary": "Исследование показало, что жара влияет на скорость ходьбы, делая её медленнее, что может быть ошибочно интерпретировано как ухудшение физического состояния. Этот эффект необходимо учитывать при медицинской оценке пациентов.",
+      "category": "life",
+      "region": "Мир",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/medicine/zhara-sostarila"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "8874c22ab8de"
+    },
+    {
+      "title_ru": "Во Франции во время протестов задержали более 660 человек",
+      "title_en": "Во Франции во время протестов задержали более 660 человек",
+      "date": "2026-12-19",
+      "summary": "В ходе акций протеста во Франции задержано 663 человека, из них 163 в Париже. Протесты связаны с ростом стоимости жизни.",
+      "category": "conflicts",
+      "region": "Франция",
+      "perspective": "Правительство Франции рассматривает протесты как нарушение общественного порядка, участники протестов выступают против экономической политики.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9203691"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "a42d1ebbab8b"
+    },
+    {
+      "title_ru": "Столкновения в нескольких городах Франции во время протестов против роста стоимости жизни",
+      "title_en": "Clashes erupt in several French cities during cost-of-living protests",
+      "date": "2026-12-21",
+      "summary": "Полиция применила слезоточивый газ для разгона демонстрантов в Париже, Лионе, Нанте, Марселе и Бордо. Столкновения произошли в ходе протестов, связанных с ростом стоимости жизни.",
+      "category": "conflicts",
+      "region": "Франция",
+      "perspective": "Правительство Франции подавляет протесты, участники протестов требуют решения экономических проблем.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/20/783630/clashes-erupt-in-several-french-cities-during-cost-of-living-protests"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "47c18122b413"
+    },
+    {
+      "title_ru": "Приверженность переговорам по Украине и \"мычание\" из Европы. Заявления Рябкова",
+      "title_en": "Приверженность переговорам по Украине и \"мычание\" из Европы. Заявления Рябкова",
+      "date": "2026-12-21",
+      "summary": "Заместитель министра иностранных дел России Сергей Рябков заявил, что развитие переговорного процесса зависит от готовности украинского руководства отказаться от иллюзий. Он также охарактеризовал позицию Европы как \"мычание\".",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Россия позиционирует себя как сторонника переговоров, возлагая ответственность за их срыв на Украину и критикуя позицию Европы.",
+      "perspective_type": "from_source",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/politika/28438641"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "0c3c290ddb22"
+    },
+    {
+      "title_ru": "В 2026 году банки увеличили число крупных сделок с технологическими компаниями",
+      "title_en": "В 2026 году банки увеличили число крупных сделок с технологическими компаниями",
+      "date": "2026-12-21",
+      "summary": "За 11 месяцев 2026 года в России совершено 13 публичных сделок объемом от 1 млрд рублей каждая с участием технологических компаний. Банки стали покупателями почти в каждой третьей публичной сделке.",
+      "category": "economy",
+      "region": "Россия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9204104"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "183d1faf6e99"
+    },
+    {
+      "title_ru": "Пакистан сигнализирует о покупке истребителей J-35 у Китая для получения стелс-возможностей",
+      "title_en": "Pakistan signals J-35 buy from China to gain stealth capability",
+      "date": "2026-12-21",
+      "summary": "Пакистан намерен приобрести у Китая истребители J-35 для получения стелс-возможностей. Сделка направлена на усиление военно-воздушных сил страны.",
+      "category": "economy",
+      "region": "Пакистан",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/aerospace-defense-industries/pakistan-signals-j-35-buy-from-china-to-gain-stealth-capability"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "94959cd31fbc"
+    },
+    {
+      "title_ru": "Кандидат в президенты Киргизии пригрозил устроить \"шоу\", как в 2020 году",
+      "title_en": "Кандидат в президенты Киргизии пригрозил устроить \"шоу\", как в 2020 году",
+      "date": "2026-12-21",
+      "summary": "Один из кандидатов в президенты Киргизии заявил о готовности организовать массовые акции протеста по аналогии с событиями осени 2020 года, если итоги выборов его не устроят.",
+      "category": "politics",
+      "region": "Киргизия",
+      "perspective": "Кандидат использует угрозу протестов как инструмент давления, что может быть расценено как дестабилизация политической ситуации.",
+      "perspective_type": "assumed",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/mezhdunarodnaya-panorama/28438427"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "c5746fe921bf"
+    },
+    {
+      "title_ru": "Бывший советник Золотого Берега оправдан по делу об убийстве отчима",
+      "title_en": "Former Gold Coast councillor found not guilty of stepfather’s murder",
+      "date": "2026-12-21",
+      "summary": "Бывший советник городского совета Золотого Берега Райан Дональд Бейлдон-Ламсден признан невиновным в убийстве своего жестокого отчима. Дело привлекло международное внимание, так как обвиняемый баллотировался на перевыборах одновременно с судебным процессом.",
+      "category": "politics",
+      "region": "Австралия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/former-gold-coast-councillor-found-not-guilty-of-stepfather-s-murder-20261221-p61o2x.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "367e277eb52c"
+    },
+    {
+      "title_ru": "Трамп заявил о фальсификации результатов выборов в Конгресс",
+      "title_en": "Трамп заявил о фальсификации результатов выборов в Конгресс",
+      "date": "2026-12-21",
+      "summary": "Президент США Дональд Трамп заявил, что промежуточные выборы в Конгресс были сфальсифицированы. Он также сослался на публикацию Национальной разведки в социальной сети X о секретном отчете о выборах.",
+      "category": "statement",
+      "region": "США",
+      "perspective": "Заявление Трампа оспаривает легитимность выборов и может быть использовано для политической мобилизации его сторонников.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9204214"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "46616705cd3e"
+    },
+    {
+      "title_ru": "Два саудовских дипломата бежали из Британии после обвинений в изнасиловании",
+      "title_en": "Two Saudi diplomats flee Britain following rape allegations in London: Report",
+      "date": "2026-12-21",
+      "summary": "Два саудовских дипломата покинули Великобританию после того, как полиция получила от двух женщин в Лондоне обвинения в изнасиловании. Дипломаты воспользовались иммунитетом.",
+      "category": "politics",
+      "region": "Великобритания",
+      "perspective": "Дипломаты использовали иммунитет для избежания правосудия, что ставит под вопрос эффективность дипломатических соглашений в таких случаях.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/21/783722/report-two-saudi-diplomats-flee-britain-following-rape-allegations-in-london"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "d64b79c512b2"
+    },
+    {
+      "title_ru": "Иран запретил Grand Theft Auto VI из-за насилия и криминальных тем",
+      "title_en": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "date": "2026-12-20",
+      "summary": "Иран запретил видеоигру Grand Theft Auto VI, сославшись на насилие и криминальные темы. В Иране около 30 миллионов геймеров, и предыдущие версии игры были популярны, несмотря на ограничения.",
+      "category": "culture",
+      "region": "Иран",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "36056139572a"
+    },
+    {
+      "title_ru": "Телескоп Chandra нашел космическую рождественскую елку и Рудольфа в космосе",
+      "title_en": "Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
+      "date": "2026-12-20",
+      "summary": "Рентгеновская обсерватория NASA Chandra обнаружила в космосе структуры, напоминающие рождественскую елку и оленя Рудольфа. Находка сделана в рамках астрономических наблюдений.",
+      "category": "photo",
+      "region": "Мир",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "f53baaef7aeb"
+    },
+    {
+      "title_ru": "Перелетные птицы приносят жизнь в природные места обитания Ирана",
+      "title_en": "Iran’s winter visitors: Migrant birds bring life to natural habitats",
+      "date": "2026-12-20",
+      "summary": "Перелетные птицы, преодолевающие тысячи километров из Сибири и Северной Европы, наполняют равнины, реки, водно-болотные угодья и озера Ирана. Их миграция оживляет природные экосистемы в зимний период.",
+      "category": "ecology",
+      "region": "Иран",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "en.irna.ir"
+      ],
+      "links": [
+        "https://en.irna.ir/photo/86355066/Iran-s-winter-visitors-Migrant-birds-bring-life-to-natural-habitats"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "47a80c5b067d"
     }
   ],
   "_stats": {
-    "total_tokens": 1649825,
-    "total_cost": 104.92515999999999
+    "total_tokens": 1668689,
+    "total_cost": 106.12279999999998
   }
 }
