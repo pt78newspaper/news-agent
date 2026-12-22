@@ -17,179 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Взрыв на угольной шахте в Индии, десятки людей под завалами",
-      "title_en": "Dozens feared trapped after deadly coal mine explosion in India",
-      "date": "2026-12-14",
-      "summary": "Взрыв на угольной шахте в Индии, вызванный скоплением метана при добыче угля. Десятки шахтеров оказались в ловушке под завалами.",
-      "category": "life",
-      "region": "Индия",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "818e8dd150d4",
-      "last_reported": "2026-12-14"
-    },
-    {
-      "title_ru": "Взрыв на оборонном заводе в Сербии, объявлен режим бедствия",
-      "title_en": "В Сербии объявили режим бедствия после взрыва на заводе под Белградом",
-      "date": "2026-12-14",
-      "summary": "Правительство Сербии объявило режим бедствия техногенного характера после взрыва на оборонном предприятии «Прва искра» в поселке Барич под Белградом.",
-      "category": "life",
-      "region": "Сербия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9185018"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-14",
-      "id": "08a7937c98e0"
-    },
-    {
-      "title_ru": "Израиль одобрил 2698 новых поселенческих единиц на Западном берегу",
-      "title_en": "Israel advances plans for 2,698 new settler units in West Bank",
-      "date": "2026-12-14",
-      "summary": "Израильские власти планируют утвердить 28 планов расширения поселений на 14 незаконных поселениях и форпостах на оккупированном Западном берегу. Всего предусмотрено 2698 новых поселенческих единиц.",
-      "category": "conflicts",
-      "region": "Израиль",
-      "perspective": "Израиль расширяет поселенческую деятельность на оккупированных территориях, палестинские группы осуждают это как нарушение международного права.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/14/783165/israel-plans-to-endorse-28-settlement-expansion-plans-in-west-bank"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "584d265bc11e"
-    },
-    {
-      "title_ru": "Великобритания обвинила Россию в кибератаке на энергетический сектор в июне",
-      "title_en": "Royaume-Uni : Londres accuse Moscou d'une cyberattaque en juin dernier",
-      "date": "2026-12-14",
-      "summary": "Великобритания обвинила Россию в проведении кибератаки против своего энергетического сектора в июне 2026 года. Лондон объявил о санкциях против подразделения ФСБ.",
-      "category": "svo",
-      "region": "Великобритания",
-      "sources": [
-        "www.france24.com"
-      ],
-      "links": [
-        "https://www.france24.com/fr/vid%C3%A9o/20261214-royaume-uni-londres-accuse-moscou-d-une-cyberattaque-en-juin-dernier"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "f9259beaa4a9"
-    },
-    {
-      "title_ru": "Россия вручила протест ЕС из-за планов использования доходов от замороженных активов",
-      "title_en": "МИД России заявил ЕС протест из-за использования доходов от активов России",
-      "date": "2026-12-14",
-      "summary": "Главу представительства Евросоюза в России Малену Мард вызвали в МИД РФ из-за планов Брюсселя продолжить финансирование Украины за счет доходов от замороженных активов Банка России.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9184770"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "dd1ac796e7bc"
-    },
-    {
-      "title_ru": "Россия обсуждает лимит в 50 ГБ на международный мобильный трафик",
-      "title_en": "Власти обсуждают введение лимита в 50 Гб зарубежного трафика на мобильных сетях",
-      "date": "2026-12-14",
-      "summary": "Минцифры России рассматривает возможность ограничить объем международного интернет-трафика на мобильных сетях всех стандартов уровнем 50 ГБ.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9183875"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "edd10a18c3be"
-    },
-    {
-      "title_ru": "Конфликт на Ближнем Востоке может изменить географию поставок нефти и газа",
-      "title_en": "Новак: конфликт на Ближнем Востоке может перестроить торговлю нефтью и газом",
-      "date": "2026-12-14",
-      "summary": "Вице-премьер России Александр Новак заявил, что конфликт на Ближнем Востоке и перекрытие Ормузского пролива могут изменить географию поставок нефти и газа. Страны-импортеры начнут поиск новых поставщиков.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9184564"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "67872339d355"
-    },
-    {
-      "title_ru": "Япония планирует увеличить военные расходы на 50% за пять лет",
-      "title_en": "Japan’s Leader Seeks to Talk Defense With Trump",
-      "date": "2026-12-14",
-      "summary": "Премьер-министр Японии Санаэ Такаити намерена обсудить с Дональдом Трампом планы увеличения военных расходов страны примерно на 50% в течение следующих пяти лет.",
-      "category": "politics",
-      "region": "Япония",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "a4b28dc33603"
-    },
-    {
-      "title_ru": "Турция и Египет обсудят региональную оборону и сотрудничество в сфере безопасности",
-      "title_en": "Ankara, Cairo to discuss regional defense, security cooperation",
-      "date": "2026-12-14",
-      "summary": "Министр обороны Турции Яшар Гюлер совершит официальный визит в Египет 14-15 декабря для двусторонних переговоров, которые, как ожидается, будут сосредоточены на вопросах региональной обороны и безопасности.",
-      "category": "politics",
-      "region": "Турция",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/politics/ankara-cairo-to-discuss-regional-defense-security-cooperation/news"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "b5149e404a11"
-    },
-    {
-      "title_ru": "ЕЦБ представил дизайн новых банкнот евро с изображением птиц и рек",
-      "title_en": "ECB presents new euro banknotes",
-      "date": "2026-12-14",
-      "summary": "Европейский центральный банк представил дизайн новых банкнот евро, которые будут изображать птиц и реки. Новые купюры будут более устойчивы к подделке и экологичны.",
-      "category": "ecology",
-      "region": "Европа",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "365700bb8428"
-    },
-    {
       "title_ru": "Японские сейсмологи обнаружили скрытое смещение горных пород на 20 см вдоль разлома",
       "title_en": "Japanese seismologists estimate hidden 20-centimeter displacement along fault",
       "date": "2026-12-15",
@@ -277,25 +104,6 @@
       "id": "8c14387263d2"
     },
     {
-      "title_ru": "Ирак отказался закрыть границы с Ираном по требованию США",
-      "title_en": "Baghdad rejects US request to close borders with Iran: Iraqi FM",
-      "date": "2026-12-14",
-      "summary": "Министр иностранных дел Ирака Фуад Хусейн заявил, что Ирак не обязан следовать политике США по введению санкций против Ирана. Багдад отклонил просьбу Вашингтона о закрытии границ с Ираном.",
-      "category": "conflicts",
-      "region": "Ирак",
-      "perspective": "Ирак подтвердил независимость своей внешней политики. США настаивают на изоляции Ирана.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/14/783114/iraq-fm-baghdad-refuses-us-request-to-close-its-borders-with-iran"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "a9fedcd27089"
-    },
-    {
       "title_ru": "За ночь над Россией сбили 27 беспилотников ВСУ",
       "title_en": "За ночь над Россией сбили 27 беспилотников",
       "date": "2026-12-15",
@@ -362,23 +170,6 @@
       "is_development": false,
       "first_reported": "2026-12-15",
       "id": "4b8f331e1e98"
-    },
-    {
-      "title_ru": "Мосбиржа начала торги зелеными облигациями РЖД объемом 25 млрд рублей",
-      "title_en": "Мосбиржа начала торги зелеными облигациями РЖД объемом 25 млрд рублей",
-      "date": "2026-12-14",
-      "summary": "Московская биржа 11 декабря начала торги дебютным выпуском зеленых облигаций ОАО «Российские железные дороги» на сумму 25 млрд рублей. Бумаги выпущены по российским стандартам устойчивого развития.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9184592"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "89753af47a42"
     },
     {
       "title_ru": "Huawei HarmonyOS установлен более чем на 100 млн устройств",
@@ -653,40 +444,6 @@
       "is_development": false,
       "first_reported": "2026-12-16",
       "id": "50eb7296a1c8"
-    },
-    {
-      "title_ru": "Израиль создает комиссию по расследованию атаки 7 октября",
-      "title_en": "What to know about Israel’s commission of inquiry into Oct. 7 attack",
-      "date": "2026-12-14",
-      "summary": "Израиль создает комиссию по расследованию событий 7 октября 2023 года. Комиссия изучит провалы в системе безопасности, которые позволили палестинским боевикам провести внезапную атаку, в результате которой погибло около 1200 человек.",
-      "category": "conflicts",
-      "region": "Израиль",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/world/article-israel-inquiry-oct-7-attack-netanyahu/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "631f400aed2c"
-    },
-    {
-      "title_ru": "Минобороны России сообщило об ударах по двум электроподстанциям на Украине",
-      "title_en": "Минобороны России сообщило об ударах по двум электроподстанциям на Украине",
-      "date": "2026-12-14",
-      "summary": "Министерство обороны России сообщило о поражении двух электроподстанций в Днепропетровске. По данным ведомства, предприятия обеспечивали работу украинского военно-промышленного комплекса.",
-      "category": "svo",
-      "region": "Украина",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9184861"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-14",
-      "id": "e2a8e5297102"
     },
     {
       "title_ru": "Германия снизила запасы подземного газа ниже 45%",
@@ -2161,10 +1918,248 @@
       "is_development": false,
       "first_reported": "2026-12-20",
       "id": "47a80c5b067d"
+    },
+    {
+      "title_ru": "SpaceX готовится к 16-му запуску Starship с попыткой вернуть обе ступени",
+      "title_en": "Live: 16th launch of Starship and new attempt to return both stages of the space rocket",
+      "date": "2026-12-20",
+      "summary": "Компания SpaceX готовится к испытательному запуску ракеты Starship, который может стать важной вехой в создании полностью многоразовой космической системы. На этот раз компания намерена не только вывести корабль на орбиту, но и вернуть обе ступени ракеты.",
+      "category": "tech",
+      "region": "США",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/live/16-j-zapusk-starship"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-20",
+      "id": "c40014233f1b"
+    },
+    {
+      "title_ru": "Microsoft CEO критикует AI-лаборатории за создание кибербезопасного кризиса",
+      "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "date": "2026-12-21",
+      "summary": "Генеральный директор Microsoft Сатья Наделла в эссе на личном блоге раскритиковал AI-лаборатории за создание ситуации с кибербезопасностью и последующее извлечение прибыли из кризисов собственного производства.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "f2e4092f1e68"
+    },
+    {
+      "title_ru": "Центробанк Тайваня предупредил о растущих рисках для экономики от ИИ",
+      "title_en": "Central bank warns of growing AI headwinds",
+      "date": "2026-12-22",
+      "summary": "Центральный банк Тайваня выпустил предупреждение о растущих экономических рисках, связанных с развитием искусственного интеллекта. В заявлении отмечены потенциальные вызовы для финансовой стабильности и рынка труда.",
+      "category": "ai",
+      "region": "Тайвань",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/22/2003869870"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "caf27dc5127c"
+    },
+    {
+      "title_ru": "Взрывы произошли в Чугуеве",
+      "title_en": "Explosions occurred in Chuguev",
+      "date": "2026-12-22",
+      "summary": "В городе Чугуев произошли взрывы. Подробности инцидента не приводятся, информация поступает от официальных источников.",
+      "category": "life",
+      "region": "Россия",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/proisshestviya/28442087"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "dcf4f8e8ed16"
+    },
+    {
+      "title_ru": "Генконсульство РФ в Хургаде не получало обращений из-за отравления туристов",
+      "title_en": "Russian Consulate General in Hurghada has not received appeals due to tourist poisoning",
+      "date": "2026-12-22",
+      "summary": "Российское дипломатическое представительство в Хургаде заявило, что не получало обращений по поводу массовых отравлений туристов. По информации туристических компаний и страховых ассистентов, массовых жалоб не зарегистрировано.",
+      "category": "life",
+      "region": "Египет",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/obschestvo/28442185"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "adbb1feebada"
+    },
+    {
+      "title_ru": "Удар беспилотника по автомобилю в Ираке убил четырёх человек, включая трёх иранцев",
+      "title_en": "US drone strike on vehicle in southern Iraq kills four, including three Iranians",
+      "date": "2026-12-21",
+      "summary": "Беспилотный удар по автомобилю в провинции Ди-Кар на юге Ирака привёл к гибели четырёх человек, трое из которых были гражданами Ирана. Иракское правительство осудило атаку как нарушение суверенитета страны.",
+      "category": "conflicts",
+      "region": "Ирак",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/21/783757/four-killed-in-suspected-drone-strike-on-vehicle-in-southern-iraq-reports"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "0c34f3f1cede"
+    },
+    {
+      "title_ru": "Конгрессмены США призвали продать Украине не менее 100 истребителей F-16",
+      "title_en": "US congressmen call for selling Ukraine at least 100 F-16 fighters",
+      "date": "2026-12-22",
+      "summary": "Группа из более чем 60 законодателей Конгресса США направила письмо госсекретарю Марко Рубио и министру обороны Питу Хегсету с предложением организовать продажу Украине дополнительных истребителей F-16 в количестве не менее 100 единиц.",
+      "category": "svo",
+      "region": "США",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9205316"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "ab8cfe81adb6"
+    },
+    {
+      "title_ru": "Жители Херсонской области получили более 400 млн рублей за утраченное жильё",
+      "title_en": "Residents of Kherson region received over 400 million rubles for lost housing",
+      "date": "2026-12-21",
+      "summary": "Более 500 жителей Херсонской области получили свыше 400 млн рублей в качестве компенсации за утраченное из-за атак вооружённых сил Украины жильё. Выплаты произведены администрацией региона.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9204808"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "1b1d93635977"
+    },
+    {
+      "title_ru": "Оренбургская область разместила облигации на 5 млрд рублей",
+      "title_en": "Orenburg region placed bonds for 5 billion rubles",
+      "date": "2026-12-22",
+      "summary": "Оренбургская область впервые за 10 лет разместила региональные ценные бумаги на сумму 5 млрд рублей. Выпуск облигаций направлен на финансирование региональных проектов.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/ekonomika/28442103"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "99adf14fbd59"
+    },
+    {
+      "title_ru": "В Забайкалье необходимо более 90 млрд рублей на расселение аварийного жилья",
+      "title_en": "Trans-Baikal region needs over 90 billion rubles for emergency housing resettlement",
+      "date": "2026-12-22",
+      "summary": "В Забайкальском крае требуется более 90 млрд рублей на расселение аварийного жилья, в котором проживает более 26 тысяч граждан. Финансирование необходимо для реализации программы переселения.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/nedvizhimost/28442145"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "4628a38d1372"
+    },
+    {
+      "title_ru": "Верховный суд Бразилии одобрил сделку по урегулированию долга Рондонии на 177 млн долларов",
+      "title_en": "Supreme Court Approves US$177M Rondônia Deal",
+      "date": "2026-12-22",
+      "summary": "Верховный суд Бразилии одобрил соглашение, позволяющее федеральному правительству урегулировать долг в размере 177 млн долларов перед штатом Рондония путём сокращения собственного федерального долга штата.",
+      "category": "politics",
+      "region": "Бразилия",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/brazil-supreme-court-approves-rondonia-federal-debt-settlement-2026/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "6817910a362f"
+    },
+    {
+      "title_ru": "США ввели визовые ограничения для четырёх активистов Palestine Action, уже находящихся в тюрьме в Великобритании",
+      "title_en": "US imposes visa restrictions on four Palestine Action activists already jailed in UK",
+      "date": "2026-12-21",
+      "summary": "Госдепартамент США ввёл визовые ограничения для четырёх членов британской организации Palestine Action, которые уже отбывают тюремные сроки в Великобритании. Организация обвиняется в использовании насилия как политического инструмента.",
+      "category": "politics",
+      "region": "США",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/21/783765/us-imposes-visa-restrictions-on-four-palestine-action-members-already-jailed-in-uk"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "a87dc4f57f16"
+    },
+    {
+      "title_ru": "Регулятор ЮАР отключил радиостанцию Jozi FM от эфира за нарушения",
+      "title_en": "Jozi FM is Off Air",
+      "date": "2026-12-21",
+      "summary": "Регулятор ICASA в ЮАР отключил популярную общественную радиостанцию Jozi FM от вещания на частоте 105.8 FM из-за повторных нарушений регуляторных требований. Слушатели вместо программ слышат шум.",
+      "category": "politics",
+      "region": "ЮАР",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/news/south-africa/2026-12-21-jozi-fm-is-off-air/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "ee5ea77df25d"
+    },
+    {
+      "title_ru": "Колумбия может закрыть памятник мира 'Фрагменты', созданный из 9000 переплавленных стволов",
+      "title_en": "Colombia May be Closing 'Fragmentos,' a Peace Monument Made of 9,000 Melted Guns",
+      "date": "2026-12-22",
+      "summary": "Колумбия рассматривает возможность закрытия памятника мира 'Фрагменты' работы Дорис Сальседо, созданного из 9000 переплавленных стволов оружия повстанческой армии. Инсталляция посвящена мирному соглашению.",
+      "category": "culture",
+      "region": "Колумбия",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "3090a53dfe02"
     }
   ],
   "_stats": {
-    "total_tokens": 1668689,
-    "total_cost": 106.12279999999998
+    "total_tokens": 1686884,
+    "total_cost": 107.27625999999998
   }
 }
