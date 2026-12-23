@@ -17,40 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Японские сейсмологи обнаружили скрытое смещение горных пород на 20 см вдоль разлома",
-      "title_en": "Japanese seismologists estimate hidden 20-centimeter displacement along fault",
-      "date": "2026-12-15",
-      "summary": "Японские сейсмологи установили, что под полуостровом Ното горные породы за несколько лет сместились вдоль разлома в среднем на 20 сантиметров. Это медленное движение было выявлено с помощью анализа слабых толчков.",
-      "category": "tech",
-      "region": "Япония",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/geology/noto-slip"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "6fa1bc740ad8"
-    },
-    {
-      "title_ru": "Аргентинская YPF пробурила самую длинную горизонтальную скважину в сланцевом месторождении",
-      "title_en": "Argentina’s YPF Claims Longest Horizontal Shale Well",
-      "date": "2026-12-15",
-      "summary": "Государственная нефтяная компания Аргентины YPF сообщила о бурении горизонтальной скважины протяженностью 5264 метра в сланцевом месторождении Вака-Муэрта. Это на 150 метров превышает предыдущий рекорд, установленный в 2025 году.",
-      "category": "tech",
-      "region": "Аргентина",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/argentina-ypf-record-shale-well-vaca-muerta/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "569afb33bcc4"
-    },
-    {
       "title_ru": "Исследователи MIT создали ИИ-систему для воссоздания запахов по описанию",
       "title_en": "AI can now recreate the smell of your beach honeymoon or even a sister’s hug",
       "date": "2026-12-16",
@@ -66,197 +32,6 @@
       "is_development": false,
       "first_reported": "2026-12-16",
       "id": "bfaaba9f1d6d"
-    },
-    {
-      "title_ru": "Стартап Freebuff привлек $15 млн на развитие бесплатных ИИ-инструментов с рекламной моделью",
-      "title_en": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "date": "2026-12-15",
-      "summary": "Стартап Freebuff, поддержанный Y Combinator, привлек 15 миллионов долларов инвестиций. Компания предлагает бесплатные ИИ-инструменты с монетизацией через рекламу и сообщает о 1 миллионе пользователей и годовом доходе в 7,5 миллионов долларов.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "d107eef2e850"
-    },
-    {
-      "title_ru": "Израиль нанес удар по долине Бекаа в Ливане, нарушив режим прекращения огня",
-      "title_en": "Israel cites Hezbollah threat to strike Lebanon's Bekaa Valley",
-      "date": "2026-12-15",
-      "summary": "Израильская армия нанесла удары по восточной долине Бекаа в Ливане в понедельник и вторник, нарушив действующее прекращение огня. Целью ударов были названы подземные объекты, используемые Ираном.",
-      "category": "conflicts",
-      "region": "Ливан",
-      "perspective": "Израиль заявил, что атаковал объекты Хезболлы. Ливан и Хезболла осудили нарушение перемирия.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/world/mid-east/israel-cites-hezbollah-threat-to-strike-lebanons-bekaa-valley"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "8c14387263d2"
-    },
-    {
-      "title_ru": "За ночь над Россией сбили 27 беспилотников ВСУ",
-      "title_en": "За ночь над Россией сбили 27 беспилотников",
-      "date": "2026-12-15",
-      "summary": "Средства противовоздушной обороны России за ночь сбили 27 беспилотников вооруженных сил Украины над регионами страны. Об этом сообщила пресс-служба российского Минобороны.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9185146"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "fedcf469037f"
-    },
-    {
-      "title_ru": "Британия разработала план обороны на случай конфликта с Россией",
-      "title_en": "Британия разработала план обороны на случай конфликта с Россией",
-      "date": "2026-12-15",
-      "summary": "Британское военное командование разработало два плана действий на случай конфликта с Россией. Один план предназначен для защиты самой Великобритании, второй — для помощи союзникам по НАТО.",
-      "category": "svo",
-      "region": "Великобритания",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9185766"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "0426304095e4"
-    },
-    {
-      "title_ru": "Песков прокомментировал заявление Мерца об отсутствии нацистов на Украине",
-      "title_en": "Песков: Германия ни разу не осудила нацистские проявления Украины",
-      "date": "2026-12-15",
-      "summary": "Пресс-секретарь президента РФ Дмитрий Песков заявил, что проявления нацизма видны и в современной Германии, и на Украине. Он прокомментировал заявление канцлера ФРГ на саммите G20 об отсутствии нацистов на Украине.",
-      "category": "svo",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9185646"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "d810c32ccc2b"
-    },
-    {
-      "title_ru": "«Арктикгаз» удвоил размещение облигаций до 60 млрд рублей",
-      "title_en": "«Арктикгаз» удвоил размещение облигаций до 60 млрд рублей",
-      "date": "2026-12-15",
-      "summary": "АО «Арктикгаз», совместное предприятие «НОВАТЭКа» и «Газпром нефти», зафиксировало объем размещения биржевых облигаций серии 001П-02 на уровне 60 млрд рублей. Ранее планировалось разместить 30 млрд рублей.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9185836"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "4b8f331e1e98"
-    },
-    {
-      "title_ru": "Huawei HarmonyOS установлен более чем на 100 млн устройств",
-      "title_en": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
-      "date": "2026-12-15",
-      "summary": "Операционная система HarmonyOS компании Huawei преодолела отметку в 100 миллионов установленных устройств. Компания преодолевает разрыв в доступности приложений для своей платформы.",
-      "category": "economy",
-      "region": "Китай",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/business/china-tech/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap2"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "4ecee9fd3d16"
-    },
-    {
-      "title_ru": "Венесуэла помиловала более 1000 человек, включая политических заключенных",
-      "title_en": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
-      "date": "2026-12-15",
-      "summary": "Правительство Венесуэлы издало указ о помиловании более 1000 человек, включая политических заключенных, перед Рождеством. Правозащитники предупреждают, что репрессивная система государства остается неизменной.",
-      "category": "politics",
-      "region": "Венесуэла",
-      "perspective": "Власти позиционируют это как гуманитарный жест. Оппозиция и правозащитники считают это недостаточным.",
-      "perspective_type": "assumed",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "5063799c1ca0"
-    },
-    {
-      "title_ru": "Япония отложила замену эсминцев системы Aegis",
-      "title_en": "Japan to delay replacing Aegis destroyers",
-      "date": "2026-12-15",
-      "summary": "Япония приняла решение отложить замену эсминцев, оснащенных системой противоракетной обороны Aegis. Подробности решения не раскрываются.",
-      "category": "politics",
-      "region": "Япония",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/world/archives/2026/12/16/2003869567"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "eb051c58a163"
-    },
-    {
-      "title_ru": "Тайвань инвестирует дополнительно 3 млрд тайваньских долларов в безопасность пешеходов",
-      "title_en": "Taiwan to invest NT$3bn more in pedestrian safety",
-      "date": "2026-12-15",
-      "summary": "Тайвань объявил о дополнительных инвестициях в размере 3 миллиардов тайваньских долларов в программы обеспечения безопасности пешеходов. Конкретные меры не уточняются.",
-      "category": "politics",
-      "region": "Тайвань",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869560"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "2977eccd8c3b"
-    },
-    {
-      "title_ru": "Insta360 представила портативный E-Ink дисплей Toast для фото",
-      "title_en": "The Insta360 Toast is a 6-Color 3.7-Inch Portable E-Ink Photo Display",
-      "date": "2026-12-15",
-      "summary": "Компания Insta360 анонсировала портативный дисплей Toast с 3,7-дюймовым E-Ink экраном, способным отображать шесть цветов. Устройство поддерживает функцию обмена фотографиями и работает до 195 дней без подзарядки.",
-      "category": "photo",
-      "region": "Мир",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/12/15/the-insta360-toast-is-a-6-color-3-7-inch-portable-e-ink-photo-display/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "b8ca73157264"
     },
     {
       "title_ru": "Иран предложит 200 000 баррелей нефти в день на энергетической бирже",
@@ -378,40 +153,6 @@
       "id": "616cf3b79825"
     },
     {
-      "title_ru": "ИИ-агенты сталкиваются с проблемой рутинной работы",
-      "title_en": "AI agents are running into a busywork problem",
-      "date": "2026-12-15",
-      "summary": "Исследователи отмечают, что рои ИИ-агентов достигли впечатляющих результатов, но сложно оценить, какой объем реальной работы они выполняют. Проблема заключается в большом количестве рутинных задач.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "de6053e0f2d6"
-    },
-    {
-      "title_ru": "Число длительных сроков лишения свободы в России выросло на 15% за 15 лет",
-      "title_en": "«Если быть точным»: число сроков свыше 10 лет в России выросло на 15% за 15 лет",
-      "date": "2026-12-15",
-      "summary": "С 2010 по 2024 год число приговоров к лишению свободы сроком более 10 лет в России увеличилось на 15%. Данные основаны на статистике Судебного департамента Верховного суда.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9185796"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "ae5d15db9464"
-    },
-    {
       "title_ru": "Мужчина арестован и обвинен в убийстве после гибели двух женщин в лодочной аварии",
       "title_en": "Husband arrested again and charged over WA boat crash",
       "date": "2026-12-16",
@@ -480,40 +221,6 @@
       "id": "d0f0d2c7e601"
     },
     {
-      "title_ru": "Исполняющий обязанности министра полиции ЮАР заявил о проблемах с обучением полиции",
-      "title_en": "Cachalia says failing Seta holds back police reform",
-      "date": "2026-12-15",
-      "summary": "Исполняющий обязанности министра полиции ЮАР Фероз Качалия заявил комиссии Мадланга, что провалы в обучении, высокий процент отсева и зависимость от неэффективного Seta создают серьезные препятствия для реформы полиции SAPS.",
-      "category": "politics",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/news/south-africa/2026-12-15-cachalia-says-failing-seta-holds-back-police-reform/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "9cf4dc327650"
-    },
-    {
-      "title_ru": "Судьи в Южной Корее выразили сожаление по поводу импичмента председателя Верховного суда",
-      "title_en": "Judges at rehabilitation, patent, Jeju courts express regret over chief justice's impeachment",
-      "date": "2026-12-15",
-      "summary": "Судьи Сеульского реабилитационного суда, патентного суда и суда Чеджу выразили сожаление по поводу импичмента председателя Верховного суда Южной Кореи. Заявление сделано в ответ на политическое решение.",
-      "category": "politics",
-      "region": "Южная Корея",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261215010700315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "8ce99c3d5665"
-    },
-    {
       "title_ru": "Капитан сборной Австралии по крикету пропустит тестовый матч из-за травмы",
       "title_en": "Cummins ruled out of Adelaide Test",
       "date": "2026-12-16",
@@ -546,23 +253,6 @@
       "is_development": false,
       "first_reported": "2026-12-16",
       "id": "c9e0df521160"
-    },
-    {
-      "title_ru": "ИИ-инструмент Aiarty позволяет улучшать видео до 4K, убирать шум и размытие",
-      "title_en": "Upscale to 4K, Denoise, Deblur, and Restore Old or Low-Light Videos With Aiarty",
-      "date": "2026-12-15",
-      "summary": "Инструмент на основе искусственного интеллекта Aiarty позволяет улучшать качество видео: увеличивать разрешение до 4K, убирать шум, устранять размытие и восстанавливать старые или снятые при слабом освещении записи. Система работает с различными типами видеоматериалов.",
-      "category": "photo",
-      "region": "Мир",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/12/15/upscale-to-4k-denoise-deblur-and-restore-old-or-low-light-videos-with-aiarty/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "5b2579ec3a9f"
     },
     {
       "title_ru": "В атмосфере Титана впервые обнаружили метанимин",
@@ -633,23 +323,6 @@
       "id": "8cd3a6037ffd"
     },
     {
-      "title_ru": "Депутат Госдумы от КПРФ Бифов сложил полномочия",
-      "title_en": "State Duma deputy from CPRF Bifov resigns",
-      "date": "2026-12-15",
-      "summary": "Государственная дума приняла постановление о досрочном прекращении полномочий депутата от фракции КПРФ Анатолия Бифова. Заявление об отказе от мандата господин Бифов направил в профильную комиссию.",
-      "category": "politics",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9185690"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "17a503f9b887"
-    },
-    {
       "title_ru": "Peru Backs State Oil Firm With US$2B Pledge",
       "title_en": "Peru Backs State Oil Firm With US$2B Pledge",
       "date": "2026-12-17",
@@ -718,25 +391,6 @@
       "is_development": false,
       "first_reported": "2026-12-16",
       "id": "45483cf41ade"
-    },
-    {
-      "title_ru": "UN group discusses Gaza’s humanitarian, psychological crisis",
-      "title_en": "UN group discusses Gaza’s humanitarian, psychological crisis",
-      "date": "2026-12-15",
-      "summary": "Группа друзей Палестины провела встречу для обсуждения ухудшающейся гуманитарной ситуации в Газе на фоне зимы и суровых погодных условий. Обсуждался психологический кризис среди населения.",
-      "category": "conflicts",
-      "region": "Палестина",
-      "perspective": "Событие подчеркивает гуманитарные последствия конфликта для гражданского населения Газы.",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/15/783214/un-group-discusses-gazas-humanitarian-psychological-crisis"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-15",
-      "id": "6ef78e166a87"
     },
     {
       "title_ru": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
@@ -1395,23 +1049,6 @@
       "is_development": false,
       "first_reported": "2026-12-19",
       "id": "8b68b7f1554e"
-    },
-    {
-      "title_ru": "ИИ-инструмент Aiarty позволяет улучшать видео до 4K, убирать шум и размытие",
-      "title_en": "Aiarty AI tool allows upscaling video to 4K, denoising and deblurring",
-      "date": "2026-12-15",
-      "summary": "Разработан ИИ-инструмент, способный повышать разрешение видео до 4K, удалять шум и размытие, а также восстанавливать старые или снятые при слабом освещении записи. Технология предназначена для обработки видео низкого качества.",
-      "category": "ai",
-      "region": "Мир",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/12/18/life-and-death-battle-between-jaguar-and-caiman-wins-wildlife-photo-contest/"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-15",
-      "id": "41e924f213a3"
     },
     {
       "title_ru": "В Пензе при пожаре в многоэтажке погиб человек",
@@ -2156,10 +1793,305 @@
       "is_development": false,
       "first_reported": "2026-12-22",
       "id": "3090a53dfe02"
+    },
+    {
+      "title_ru": "SpaceX впервые вернула обе ступени ракеты Starship",
+      "title_en": "SpaceX recovered Starship and its booster together for the first time",
+      "date": "2026-12-22",
+      "summary": "Компания SpaceX в ходе 16-го испытательного полета ракеты Starship впервые успешно вернула обе ступени — ускоритель Super Heavy и корабль Starship. Корабль Ship 43 был пойман механическими манипуляторами стартовой башни на базе Starbase в Техасе.",
+      "category": "tech",
+      "region": "США",
+      "sources": [
+        "techcrunch.com",
+        "www.kommersant.ru",
+        "tass.ru",
+        "www.france24.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+        "https://www.kommersant.ru/doc/9206477",
+        "https://tass.ru/kosmos/28446325",
+        "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "6df878c27440"
+    },
+    {
+      "title_ru": "Honda сворачивает проекты с GM по мере роста потребности в новых альянсах",
+      "title_en": "Honda's GM projects wind down as need for new alliances grows",
+      "date": "2026-12-23",
+      "summary": "Японский автопроизводитель Honda сворачивает совместные проекты с General Motors на фоне растущей потребности в формировании новых альянсов в автомобильной промышленности.",
+      "category": "tech",
+      "region": "Япония",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/automobiles/honda-s-gm-projects-wind-down-as-need-for-new-alliances-grows"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "0be4f3eb1c8d"
+    },
+    {
+      "title_ru": "ИИ-подвеска Friend's теперь выполняет поручения за 999 долларов в месяц",
+      "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "date": "2026-12-22",
+      "summary": "Стартап Friend's добавил функции веб-браузинга и онлайн-покупок в свой ИИ-компаньон в виде подвески. Компания перешла на премиальную подписочную модель стоимостью 999 долларов в месяц.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "96ef026e08b9"
+    },
+    {
+      "title_ru": "В Австралии подросток предстал перед судом по делу об аварии со смертельным исходом",
+      "title_en": "Teen charged over crash that killed pregnant woman faces court",
+      "date": "2026-12-23",
+      "summary": "19-летняя водительница предстала перед судом в Австралии по обвинению в аварии, в результате которой погибла беременная женщина и ее нерожденный ребенок.",
+      "category": "life",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/teen-charged-over-crash-that-killed-pregnant-woman-faces-court-20261223-p61okl.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "4945a152ed89"
+    },
+    {
+      "title_ru": "В Турции при обрушении здания погибли два человека",
+      "title_en": "2 killed as apartment building undergoing reinforcement collapses in central Turkey",
+      "date": "2026-12-22",
+      "summary": "Два человека погибли и 11 были спасены после частичного обрушения шестиэтажного жилого дома в центральной турецкой провинции Конья. Здание находилось в процессе усиления конструкции.",
+      "category": "life",
+      "region": "Турция",
+      "sources": [
+        "www.turkishminute.com"
+      ],
+      "links": [
+        "https://www.turkishminute.com/2026/12/22/2-killed-as-apartment-building-undergoing-reinforcement-collapses-in-central-turkey/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "776ec380ce6a"
+    },
+    {
+      "title_ru": "Иран заявил о готовности использовать все средства для защиты граждан от атак США",
+      "title_en": "Iran to use all means to defend nationals, interests against US assassinations: Foreign Ministry",
+      "date": "2026-12-22",
+      "summary": "Министерство иностранных дел Ирана заявило, что будет использовать все средства для защиты своих граждан и интересов от атак США. В ведомстве отметили, что продолжающиеся атаки США подчеркивают необходимость укрепления оборонительных возможностей стран региона.",
+      "category": "conflicts",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/22/783792/foreign-ministry-iran-will-utilize-all-means-to-defend-nationals-rights-against-us-aggression"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "cc91df1e1ab5"
+    },
+    {
+      "title_ru": "В Курской области за сутки сбили более 200 украинских беспилотников",
+      "title_en": "Over 200 Ukrainian drones downed in Kursk Region in past day",
+      "date": "2026-12-23",
+      "summary": "В Курской области за прошедшие сутки были сбиты более 200 украинских беспилотников. В результате обстрела в поселке Кольчевка Кореневского района была ранена 66-летняя женщина.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/politics/2239773"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "5300b823623d"
+    },
+    {
+      "title_ru": "В Харьковской области зафиксированы грабежи наемниками из Латинской Америки",
+      "title_en": "Looting by mercenaries from Latin America registered in Kharkov Region",
+      "date": "2026-12-23",
+      "summary": "Российский офицер безопасности сообщил о растущем числе жалоб местных жителей на многочисленные случаи грабежей иностранными наемниками в Харьковской области.",
+      "category": "svo",
+      "region": "Украина",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/politics/2239707"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "9bb865deb17f"
+    },
+    {
+      "title_ru": "Теннисная ассоциация Австралии достигла рекордной выручки",
+      "title_en": "Tennis Australia’s revenue is at an all-time high, but a new report flags a catch",
+      "date": "2026-12-23",
+      "summary": "Теннисная ассоциация Австралии сообщила о рекордной выручке в 2026 году, что связано с рекордной посещаемостью Australian Open. Новый отчет также указывает на определенные риски.",
+      "category": "economy",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/sport/tennis/tennis-australia-s-revenue-is-at-an-all-time-high-but-new-report-flags-a-catch-20261223-p61oi0.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "c138bdc22f8b"
+    },
+    {
+      "title_ru": "ЦБ России перенесет начало действия измененной ключевой ставки на среду",
+      "title_en": "ЦБ перенесет начало действия измененной ключевой ставки на среду",
+      "date": "2026-12-21",
+      "summary": "Банк России принял решение о том, что в 2027 году ключевая ставка в случае ее изменения будет применяться не с понедельника, а со среды. Это сделано для сближения графика периодов усреднения обязательных резервов.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9204933"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "b6e8ff297072"
+    },
+    {
+      "title_ru": "Германия: АдГ наняла бывшего преступника в министерство юстиции земли",
+      "title_en": "Germany: AfD hires ex-criminal in state Justice Ministry — reports",
+      "date": "2026-12-23",
+      "summary": "Партия \"Альтернатива для Германии\" (АдГ) назначила Феликса Касселя, который в 2019 году сбил протестующих на машине, начальником управления министерства юстиции земли Саксония-Анхальт.",
+      "category": "politics",
+      "region": "Германия",
+      "sources": [
+        "rss.dw.com"
+      ],
+      "links": [
+        "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-xml-mrss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "007854d1871b"
+    },
+    {
+      "title_ru": "Канцлер Мерц отказался от совместной рабочей группы по запрету АдГ",
+      "title_en": "Germany news: Merz rejects joint working group on AfD ban",
+      "date": "2026-12-22",
+      "summary": "Канцлер Германии Фридрих Мерц отклонил предложение о создании совместной рабочей группы на федеральном уровне для изучения возможного запрета правопопулистской партии \"Альтернатива для Германии\" (АдГ).",
+      "category": "politics",
+      "region": "Германия",
+      "sources": [
+        "rss.dw.com"
+      ],
+      "links": [
+        "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-xml-mrss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "b7a6167d50af"
+    },
+    {
+      "title_ru": "Президент турецкой футбольной федерации заявил о намерении остаться в должности до июня",
+      "title_en": "Hacıosmanoğlu digs in, vows to stay on as TFF president until June",
+      "date": "2026-12-22",
+      "summary": "Президент Турецкой футбольной федерации Ибрагим Хаджыосманоглу объявил, что останется в должности до запланированного общего собрания федерации 19 июня, отклонив призывы к отставке.",
+      "category": "politics",
+      "region": "Турция",
+      "sources": [
+        "www.dailysabah.com"
+      ],
+      "links": [
+        "https://www.dailysabah.com/sports/football/haciosmanoglu-digs-in-vows-to-stay-on-as-tff-president-until-june"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "ecd677861e97"
+    },
+    {
+      "title_ru": "Иранский министр иностранных дел заявил, что каждое обвинение Израиля против Ирана является признанием",
+      "title_en": "Every Israeli accusation against Iran is a confession: Araghchi",
+      "date": "2026-12-22",
+      "summary": "Министр иностранных дел Ирана Хоссейн Амирабдоллахиан заявил, что \"израильские первопроходцы\" стремятся отвлечь внимание от собственных усилий режима по разработке химического и ядерного оружия, постоянно выдвигая обвинения против Ирана. Он назвал каждое израильское обвинение признанием.",
+      "category": "statement",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/22/783837/every-israeli-accusation-against-iran-is-a-confession-fm-araghchi"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "f4448016784e"
+    },
+    {
+      "title_ru": "ЕС выделил почти 1,2 млрд евро на безопасность границ в Турции",
+      "title_en": "EU allocates nearly €1.2 bln for border security in Turkey: German gov’t",
+      "date": "2026-12-22",
+      "summary": "Европейский союз выделил 1,19 миллиарда евро на безопасность границ, оборудование и наращивание потенциала в Турции в рамках программ финансирования на период 2021–2027 годов, согласно ответу правительства Германии.",
+      "category": "culture",
+      "region": "Турция",
+      "sources": [
+        "www.turkishminute.com"
+      ],
+      "links": [
+        "https://www.turkishminute.com/2026/12/22/eu-allocates-nearly-e1-2-bln-for-border-security-in-turkey-german-govt/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "568a3acf4daa"
+    },
+    {
+      "title_ru": "Фотоловушки зафиксировали первого известного белого гигантскую панду, дожившего до взрослого возраста",
+      "title_en": "Camera Traps Capture First Known White Giant Panda to Survive Into Adulthood",
+      "date": "2026-12-21",
+      "summary": "Фотоловушки зафиксировали, что редкая белая гигантская панда дожила до взрослого возраста, что стало первым подобным случаем в истории наблюдений.",
+      "category": "photo",
+      "region": "Китай",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/21/camera-traps-capture-first-known-white-giant-panda-to-survive-into-adulthood/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-21",
+      "id": "319e9f16156d"
+    },
+    {
+      "title_ru": "ИИ может помочь спасти климат или поддерживать добычу нефти",
+      "title_en": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+      "date": "2026-12-22",
+      "summary": "Технологические лидеры ранее продвигали ИИ как мощный инструмент борьбы с глобальным потеплением. Однако нефтяные компании теперь используют его для более быстрой и дешевой добычи ископаемого топлива, что может привести к увеличению выбросов.",
+      "category": "ecology",
+      "region": "Мир",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "e56c4034915e"
     }
   ],
   "_stats": {
-    "total_tokens": 1686884,
-    "total_cost": 107.27625999999998
+    "total_tokens": 1705048,
+    "total_cost": 108.43671999999998
   }
 }
