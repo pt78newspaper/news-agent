@@ -17,261 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Исследователи MIT создали ИИ-систему для воссоздания запахов по описанию",
-      "title_en": "AI can now recreate the smell of your beach honeymoon or even a sister’s hug",
-      "date": "2026-12-16",
-      "summary": "Исследователи Массачусетского технологического института разработали экспериментальную ИИ-систему, которая преобразует текстовые описания в запахи с помощью носимого устройства. Система использует 12 базовых ароматов и уточняет смеси на основе отзывов участников.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "timesofindia.indiatimes.com"
-      ],
-      "links": [
-        "https://timesofindia.indiatimes.com/science/discovery/ai-can-now-recreate-the-smell-of-your-beach-honeymoon-or-even-a-sisters-hug-the-experimental-device-mixes-12-base-odours-and-volunteers-identified-its-versions-of-familiar-scents-about-70-of-the-time/articleshow/136752633.cms"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "bfaaba9f1d6d"
-    },
-    {
-      "title_ru": "Иран предложит 200 000 баррелей нефти в день на энергетической бирже",
-      "title_en": "Iran to offer 200,000 barrels of crude daily on energy exchange",
-      "date": "2026-12-16",
-      "summary": "Национальная иранская нефтяная компания (NIOC) объявила, что будет ежедневно предлагать 200 000 баррелей сырой нефти на энергетической бирже. Сертификаты товарных депозитов позволят частным покупателям экспортировать сырье или поставлять его на нефтеперерабатывающие заводы.",
-      "category": "economy",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/15/783286/iran-to-offer-200-000-barrels-of-crude-daily-on-energy-exchange"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "d8877a22caed"
-    },
-    {
-      "title_ru": "Китай увеличил экспортные сборы для Непала в 20 раз",
-      "title_en": "China's unofficial 20-fold hike in export charges slows Nepal trade",
-      "date": "2026-12-16",
-      "summary": "Китай неофициально увеличил экспортные сборы для Непала в 20 раз. Это замедлило торговлю между двумя странами.",
-      "category": "economy",
-      "region": "Китай",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "cadde123bc07"
-    },
-    {
-      "title_ru": "Индонезия строит систему водоснабжения мощностью 100 литров в секунду в Ачехе",
-      "title_en": "Govt builds 100-liter-per-second drinking water supply system in Aceh",
-      "date": "2026-12-16",
-      "summary": "Министерство общественных работ Индонезии строит систему питьевого водоснабжения мощностью 100 литров в секунду в провинции Ачех. Система обеспечит водой население региона.",
-      "category": "tech",
-      "region": "Индонезия",
-      "sources": [
-        "en.antaranews.com"
-      ],
-      "links": [
-        "https://en.antaranews.com/news/450296/govt-builds-100-liter-per-second-drinking-water-supply-system-in-aceh"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "8d21a2959af4"
-    },
-    {
-      "title_ru": "В России впервые применили генную терапию СМА детям старше двух лет",
-      "title_en": "В России впервые ввели генную терапию СМА детям старше двух лет",
-      "date": "2026-12-16",
-      "summary": "В Российской детской клинической больнице Минздрава России впервые в стране проведено лечение детей со спинальной мышечной атрофией новым генозаместительным препаратом «Итвисма». Препарат одобрен для пациентов старше двух лет.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9186444"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "a1def6fd3b9d"
-    },
-    {
-      "title_ru": "Европейский зонд «Гера» зафиксировал тень спутника на астероиде Дидим",
-      "title_en": "Зонд «Гера» запечатлел тень Диморфа на астероиде Дидим",
-      "date": "2026-12-16",
-      "summary": "Европейский космический зонд «Гера» снял, как по освещенной стороне астероида Дидим движется тень его спутника Диморфа. Наблюдение зафиксировало солнечное затмение в системе двойного астероида.",
-      "category": "tech",
-      "region": "Мир",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/astronomy/hera-shadow"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "2a9c864a94b3"
-    },
-    {
-      "title_ru": "ИИ заставляет поставщиков материалов участвовать в более ранних стадиях разработки чипов",
-      "title_en": "AI pushing materials suppliers into earlier stages of chip development: SEMI",
-      "date": "2026-12-16",
-      "summary": "Ассоциация SEMI сообщила, что искусственный интеллект вынуждает поставщиков материалов участвовать в более ранних стадиях разработки полупроводниковых чипов. Это меняет традиционную цепочку поставок в индустрии.",
-      "category": "ai",
-      "region": "Тайвань",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869531"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "67f068ec9027"
-    },
-    {
-      "title_ru": "Армия Израиля модернизирует пограничную разведку после 7 октября",
-      "title_en": "IDF revamps border intelligence after October 7, expands drone and robotics capabilities",
-      "date": "2026-12-16",
-      "summary": "Армия обороны Израиля пересматривает систему пограничной разведки после событий 7 октября 2023 года. Одно из значимых изменений — развитие специальных возможностей сбора разведданных для войск, действующих на вражеской территории.",
-      "category": "ai",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/defense-news/article-918386"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "616cf3b79825"
-    },
-    {
-      "title_ru": "Мужчина арестован и обвинен в убийстве после гибели двух женщин в лодочной аварии",
-      "title_en": "Husband arrested again and charged over WA boat crash",
-      "date": "2026-12-16",
-      "summary": "Муж одной из двух женщин, погибших в лодочной аварии в Мандурахе, был снова арестован и обвинен в непредумышленном убийстве. Обвинения были предъявлены через два года после их первоначального снятия.",
-      "category": "life",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/national/husband-arrested-again-and-charged-over-wa-boat-crash-20261216-p61n3v.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "696313d0cefc"
-    },
-    {
-      "title_ru": "Предъявлены обвинения в непредумышленном убийстве за трагедию на угольной шахте в Новой Зеландии",
-      "title_en": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
-      "date": "2026-12-16",
-      "summary": "Через 16 лет после одной из самых страшных аварий в истории Новой Зеландии, в результате которой погибли 29 шахтеров, предъявлены обвинения в непредумышленном убийстве. Ожидается экстрадиция задержанного за границей лица.",
-      "category": "life",
-      "region": "Новая Зеландия",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "50eb7296a1c8"
-    },
-    {
-      "title_ru": "Германия снизила запасы подземного газа ниже 45%",
-      "title_en": "Germany’s underground gas reserves down below 45%",
-      "date": "2026-12-16",
-      "summary": "Уровень запасов газа в подземных хранилищах Германии опустился ниже 45%. Во Франции запасы также достигли рекордно низкого для этого времени года уровня в 54,25%.",
-      "category": "economy",
-      "region": "Германия",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/economy/2236271"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "d65b833cc67b"
-    },
-    {
-      "title_ru": "Ежедневный импорт СПГ в Европу приблизился к рекордному уровню",
-      "title_en": "Europe’s daily LNG imports have neared all-time high",
-      "date": "2026-12-16",
-      "summary": "Ежедневный импорт сжиженного природного газа в Европу приблизился к рекордному уровню. По состоянию на 14 декабря европейские подземные хранилища газа были заполнены на 57,16%.",
-      "category": "economy",
-      "region": "Европа",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/economy/2236287"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "d0f0d2c7e601"
-    },
-    {
-      "title_ru": "Капитан сборной Австралии по крикету пропустит тестовый матч из-за травмы",
-      "title_en": "Cummins ruled out of Adelaide Test",
-      "date": "2026-12-16",
-      "summary": "Капитан сборной Австралии по крикету Пэт Камминс пропустит второй тестовый матч серии против Новой Зеландии из-за травмы. Решение принято медицинским персоналом команды.",
-      "category": "politics",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/national/cummins-ruled-out-of-adelaide-test-20261216-p61n3q.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "31a0c249621c"
-    },
-    {
-      "title_ru": "Диспетчеры аэропорта Ла-Гуардия уволены после столкновения самолета с пожарной машиной",
-      "title_en": "Two LaGuardia controllers were fired for leaving early on night Air Canada jet collided with truck, memo shows",
-      "date": "2026-12-16",
-      "summary": "Два диспетчера аэропорта Ла-Гуардия в Нью-Йорке уволены за то, что покинули диспетчерскую вышку на час раньше в ночь столкновения самолета Air Canada с пожарной машиной. Увольнения являются частью расследования мошенничества с табелями учета рабочего времени.",
-      "category": "culture",
-      "region": "США",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/world/article-two-laguardia-controllers-were-fired-for-leaving-early-on-night-air/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "c9e0df521160"
-    },
-    {
-      "title_ru": "В атмосфере Титана впервые обнаружили метанимин",
-      "title_en": "Astronomers detect methylamine in Titan's atmosphere for first time",
-      "date": "2026-12-16",
-      "summary": "Астрономы впервые обнаружили в атмосфере Титана метанимин — газ, на присутствие которого косвенно указывали измерения зонда «Кассини». Эта находка помогает понять, могут ли на спутнике Сатурна образовываться пребиотические молекулы.",
-      "category": "tech",
-      "region": "Мир",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/astronomy/titan-ch2nh"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "27cc14d41549"
-    },
-    {
       "title_ru": "Ученые восстановили 120 неизвестных строк вавилонского эпоса об Эрре",
       "title_en": "Scientists restore 120 previously unknown lines of Babylonian Erra epic",
       "date": "2026-12-17",
@@ -340,23 +85,6 @@
       "id": "170870a607e9"
     },
     {
-      "title_ru": "Turkey’s classified spending rises 63.5 percent, outpacing inflation",
-      "title_en": "Turkey’s classified spending rises 63.5 percent, outpacing inflation",
-      "date": "2026-12-16",
-      "summary": "Расходы Турции на секретную государственную деятельность выросли на 63,5% за первые 11 месяцев 2026 года, что более чем вдвое превышает годовой уровень инфляции. Данные основаны на анализе бюджетных показателей.",
-      "category": "economy",
-      "region": "Турция",
-      "sources": [
-        "www.turkishminute.com"
-      ],
-      "links": [
-        "https://www.turkishminute.com/2026/12/16/turkeys-classified-spending-rises-63-5-percent-outpacing-inflation/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "f21508fe0c40"
-    },
-    {
       "title_ru": "David Jones exits South Australia after closing Rundle Mall store",
       "title_en": "David Jones exits South Australia after closing Rundle Mall store",
       "date": "2026-12-17",
@@ -372,25 +100,6 @@
       "is_development": false,
       "first_reported": "2026-12-17",
       "id": "db2a0e4e5b46"
-    },
-    {
-      "title_ru": "Filton Four on trial: UK criminalizes pro-Palestine activism to shield its role in Gaza genocide",
-      "title_en": "Filton Four on trial: UK criminalizes pro-Palestine activism to shield its role in Gaza genocide",
-      "date": "2026-12-16",
-      "summary": "Дело «Филтонской четверки» поднимает вопросы о независимости британского правосудия, криминализации про-палестинской активности и соучастии Лондона в войне Израиля в Газе. Обвиняемые предстали перед судом.",
-      "category": "conflicts",
-      "region": "Великобритания",
-      "perspective": "Событие рассматривается как пример криминализации политической активности и давления на судебную систему.",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/16/783309/filton-four-on-trial-uk-criminalizes-pro-palestine-activism-to-shield-its-role-in-gaza-genocide"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "45483cf41ade"
     },
     {
       "title_ru": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
@@ -410,59 +119,6 @@
       "is_development": false,
       "first_reported": "2026-12-17",
       "id": "98ac9aff2c53"
-    },
-    {
-      "title_ru": "The West quiet about probing into Kiev’s genocide in Donbass — Russian delegate in Vienna",
-      "title_en": "The West quiet about probing into Kiev’s genocide in Donbass — Russian delegate in Vienna",
-      "date": "2026-12-16",
-      "summary": "Российская делегация в Вене заявила, что Запад молчит о расследовании геноцида в Донбассе со стороны Киева. Делегат Юлия Жданова напомнила, что Договор о торговле оружием запрещает передачу вооружений, если они могут быть использованы для совершения актов геноцида.",
-      "category": "svo",
-      "region": "Россия",
-      "perspective": "Позиция России по вопросу поставок оружия Украине и обвинения в адрес Запада.",
-      "perspective_type": "from_source",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/politics/2236469"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "fce549661a38"
-    },
-    {
-      "title_ru": "Canada Helped Build the G20. Doral Is Turning It Into a Guest List",
-      "title_en": "Canada Helped Build the G20. Doral Is Turning It Into a Guest List",
-      "date": "2026-12-16",
-      "summary": "Исключение Дональдом Трампом Южной Африки из саммита G20 в Дорале угрожает основополагающим правилам форума. Канада стоит перед важным дипломатическим выбором в связи с этим решением.",
-      "category": "politics",
-      "region": "США",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/thought-leader/2026-12-16-canada-helped-build-the-g20-doral-is-turning-it-into-a-guest-list/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "4acca4fd9364"
-    },
-    {
-      "title_ru": "El Jalapeño: Trump compliments Sheinbaum on everything except her energy doctorate and presidency",
-      "title_en": "El Jalapeño: Trump compliments Sheinbaum on everything except her energy doctorate and presidency",
-      "date": "2026-12-16",
-      "summary": "Дональд Трамп неоднократно делал комплименты президенту Мексики Клаудии Шейнбаум во время конференции G20, но не по существу её профессиональных достижений. Он хвалил её не за докторскую степень в энергетике или президентство.",
-      "category": "politics",
-      "region": "Мексика",
-      "sources": [
-        "mexiconewsdaily.com"
-      ],
-      "links": [
-        "https://mexiconewsdaily.com/el-jalapeno/el-jalapeno-trump-compliments-sheinbaum/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "270529f6970c"
     },
     {
       "title_ru": "Sam Wood pleads guilty to domestic violence charges",
@@ -684,23 +340,6 @@
       "is_development": false,
       "first_reported": "2026-12-17",
       "id": "ad5d331a7a8b"
-    },
-    {
-      "title_ru": "Верховный суд США рассмотрит апелляцию Трампа по делу о 83 млн долларов в пользу Э. Джин Кэрролл",
-      "title_en": "Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case",
-      "date": "2026-12-16",
-      "summary": "Верховный суд США рассмотрит апелляцию Дональда Трампа на решение о выплате 83 миллионов долларов Э. Джин Кэрролл. Жюри в 2024 году встало на сторону писательницы в ее иске о клевете.",
-      "category": "politics",
-      "region": "США",
-      "sources": [
-        "feeds.washingtonpost.com"
-      ],
-      "links": [
-        "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-16",
-      "id": "05ff90e55567"
     },
     {
       "title_ru": "Верховный суд Канады вынесет решение по делу о случайных полицейских остановках",
@@ -2088,10 +1727,318 @@
       "is_development": false,
       "first_reported": "2026-12-22",
       "id": "e56c4034915e"
+    },
+    {
+      "title_ru": "Исследователи выяснили механизм устойчивости туберкулеза к антибиотикам",
+      "title_en": "Researchers saw how mutation in mysterious enzyme of tuberculosis pathogen hinders antibiotic work",
+      "date": "2026-12-24",
+      "summary": "Международный коллектив ученых из МФТИ, Сколтеха и других центров выяснил, как частая мутация в малоизученном ферменте Mycobacterium tuberculosis влияет на его взаимодействие с рифампицином. Это объясняет механизм устойчивости возбудителя туберкулеза к антибиотикам.",
+      "category": "tech",
+      "region": "Россия",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/column/mutatsiya-v-zagadochnom-fermente"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "2e0d610620cb"
+    },
+    {
+      "title_ru": "В Англии найдены обугленные остатки неизвестных науке организмов",
+      "title_en": "Charred remains of unknown organisms found in England",
+      "date": "2026-12-23",
+      "summary": "Авторы исследования описали окаменевшие остатки существ, обуглившихся под воздействием вулканического пепла примерно 450 миллионов лет назад. Их ткани не похожи на ткани известных растений или животных.",
+      "category": "tech",
+      "region": "Великобритания",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/paleontology/v-anglii-obuglennye-ostatki"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "dd60e96002ce"
+    },
+    {
+      "title_ru": "Cloudflare сообщает о росте кибератак с использованием ИИ на 3000%",
+      "title_en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "date": "2026-12-23",
+      "summary": "Компания Cloudflare зафиксировала рост обращений по кибератакам на 3000% в декабре 2026 года. Инструменты на основе искусственного интеллекта позволяют злоумышленникам ускорять кампании и использовать ранее незамеченные уязвимости.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "9656bff0e0e1"
+    },
+    {
+      "title_ru": "Кения объявила о завершении первой эпидемии Эболы на своей территории",
+      "title_en": "Kenya declares end of first Ebola outbreak on its soil",
+      "date": "2026-12-23",
+      "summary": "Власти Кении объявили о завершении первой эпидемии лихорадки Эбола в стране после 42 дней без новых случаев. Вспышка унесла жизни двух человек в этом восточноафриканском государстве.",
+      "category": "life",
+      "region": "Кения",
+      "sources": [
+        "www.france24.com",
+        "www.dailysabah.com"
+      ],
+      "links": [
+        "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+        "https://www.dailysabah.com/world/africa/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "07fb3c9ab99c"
+    },
+    {
+      "title_ru": "Смертность от оползня в Перу, связанного с Эль-Ниньо, достигла 61 человека",
+      "title_en": "Death toll from Peru's El Nino-linked mudslide climbs to 61",
+      "date": "2026-12-24",
+      "summary": "Число погибших в результате оползня, вызванного дождями из-за феномена Эль-Ниньо в юго-восточном Перу, достигло 61 человека. Оползень обрушился на дорогу, накрыв несколько транспортных средств.",
+      "category": "life",
+      "region": "Перу",
+      "sources": [
+        "www.dailysabah.com"
+      ],
+      "links": [
+        "https://www.dailysabah.com/world/americas/death-toll-from-perus-el-nino-linked-mudslide-climbs-to-61"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "90690029b2c0"
+    },
+    {
+      "title_ru": "В ЮАР найдены девять тел после перестрелки нелегальных шахтеров",
+      "title_en": "9 bodies found after illegal miners' shootout in South Africa",
+      "date": "2026-12-23",
+      "summary": "Полиция ЮАР обнаружила не менее девяти тел с огнестрельными ранениями в поле к западу от Йоханнесбурга. Расследование предполагает перестрелку между группами нелегальных шахтеров.",
+      "category": "conflicts",
+      "region": "ЮАР",
+      "sources": [
+        "www.dailysabah.com"
+      ],
+      "links": [
+        "https://www.dailysabah.com/world/africa/9-bodies-found-after-illegal-miners-shootout-in-south-africa"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "d17e67d85741"
+    },
+    {
+      "title_ru": "ЦАХАЛ ликвидировал боевика ХАМАС, причастного к похищению трех солдат 7 октября",
+      "title_en": "IDF kills Hamas terrorist linked to kidnapping three soldiers during Oct. 7 massacre",
+      "date": "2026-12-24",
+      "summary": "Армия обороны Израиля ликвидировала боевика ХАМАС по имени Абу Махди, который участвовал в похищении трех израильских солдат из офисов Администрации по координации и связи в Газе во время событий 7 октября.",
+      "category": "conflicts",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/defense-news/article-919207"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "1af63a240109"
+    },
+    {
+      "title_ru": "ЦАХАЛ усилил безопасность вокруг Вифлеема на фоне восстановления рождественского туризма",
+      "title_en": "IDF bolsters security around Bethlehem as Christmas tourism shows signs of recovery",
+      "date": "2026-12-24",
+      "summary": "Армия обороны Израиля усилила меры безопасности вокруг Вифлеема в преддверии Рождества. Инциденты вызвали опасения, что атаки на святые места могут быстро перерасти в более широкие кризисы.",
+      "category": "conflicts",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/defense-news/article-919226"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "8f1631d334ec"
+    },
+    {
+      "title_ru": "Президенты Молдавии и Румынии обсудили возможность объединения двух стран",
+      "title_en": "Presidents of Moldova and Romania discussed unification of two countries",
+      "date": "2026-12-24",
+      "summary": "Президент Молдавии Майя Санду сообщила, что обсуждала со своим румынским коллегой Никушором Даном возможность объединения двух государств. Об этом она рассказала в эфире телеканала TVR Moldova.",
+      "category": "politics",
+      "region": "Молдавия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9207540"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "064105396e9f"
+    },
+    {
+      "title_ru": "«Газпром» повысил прогноз EBITDA по итогам 2026 года до 4 трлн рублей",
+      "title_en": "Gazprom raised EBITDA forecast for 2026 to 4 trillion rubles",
+      "date": "2026-12-22",
+      "summary": "Компания «Газпром» ожидает, что по итогам 2026 года показатель EBITDA достигнет рекордных 4 трлн рублей. В 2027 году показатель составит не менее 3,5 трлн рублей.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9206262"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-22",
+      "id": "d6becfbeaf4d"
+    },
+    {
+      "title_ru": "Toyota планирует увеличить производство автомобилей до 10 млн в год к 2027 году",
+      "title_en": "Toyota to increase car production to 10 million per year",
+      "date": "2026-12-23",
+      "summary": "Toyota Motor представила планы увеличения глобального выпуска автомобилей до 10 млн штук в 2027 году. Компания также анонсировала полную реновацию своего завода «Мономати» в центральной Японии.",
+      "category": "economy",
+      "region": "Япония",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9206992"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "022a70505323"
+    },
+    {
+      "title_ru": "Медный рудник Los Bronces в Чили останется закрытым до середины января",
+      "title_en": "Chile Copper Mine to Stay Shut Into January",
+      "date": "2026-12-24",
+      "summary": "Компания Anglo American объявила, что ее медный рудник Los Bronces в Чили останется приостановленным на 15 рабочих дней с 24 декабря, примерно до середины января.",
+      "category": "economy",
+      "region": "Чили",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/chile-los-bronces-copper-mine-shut-15-business-days/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "b5eadfe68702"
+    },
+    {
+      "title_ru": "Турция рассматривает финансовые вознаграждения для информаторов после скандала с инвестиционным фондом",
+      "title_en": "Turkey considers financial rewards for whistleblowers after investment fund scandal: report",
+      "date": "2026-12-23",
+      "summary": "Правительство Турции рассматривает введение финансовых стимулов для лиц, сообщающих о финансовых нарушениях. Это часть усилий по укреплению надзора за рынком после скандала с инвестиционным фондом.",
+      "category": "politics",
+      "region": "Турция",
+      "sources": [
+        "www.turkishminute.com"
+      ],
+      "links": [
+        "https://www.turkishminute.com/2026/12/23/turkey-considers-financial-rewards-for-whistleblowers-after-investment-fund-scandal-report/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "e20de2b8ea74"
+    },
+    {
+      "title_ru": "В Англии мужчина осужден за жестокое обращение с жертвой, которая подавала сигналы незнакомцу",
+      "title_en": "Man jailed after abuse victim signalled stranger",
+      "date": "2026-12-23",
+      "summary": "Мужчина по фамилии Георгиев был осужден за жестокое обращение с женщиной, контролируя ее жизнь вплоть до указаний, сколько шампуня использовать. Жертва подавала сигналы незнакомцу, чтобы сообщить о ситуации.",
+      "category": "politics",
+      "region": "Великобритания",
+      "sources": [
+        "feeds.bbci.co.uk"
+      ],
+      "links": [
+        "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "41142fbf976f"
+    },
+    {
+      "title_ru": "Иранские спортсменки заняли второе место на чемпионате мира по борьбе на поясах",
+      "title_en": "Seven-medal haul propels Iranian women to runner-up title at World Belt Wrestling Championships",
+      "date": "2026-12-19",
+      "summary": "Женская сборная Ирана по борьбе на поясах (Alysh) заняла второе место на чемпионате мира 2026 года в Индии, завоевав семь медалей, включая два золота, и набрав 135 очков.",
+      "category": "politics",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/19/783543/seven-medal-haul-propels-irans-senior-women-to-world-belt-wrestling-silver"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-19",
+      "id": "114337cbae77"
+    },
+    {
+      "title_ru": "Сенатор США предупредил об отсутствии угрозы со стороны Кубы",
+      "title_en": "US mulls military aggression against Cuba despite calls for caution: Report",
+      "date": "2026-12-24",
+      "summary": "Сенатор США Джерри Моран заявил, что нет никаких признаков того, что Куба представляет непосредственную угрозу для Соединенных Штатов. Это прозвучало в контексте сообщений о возможной военной агрессии США против Кубы.",
+      "category": "statement",
+      "region": "США",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/24/783952/us-mulls-military-aggression-against-cuba-despite-calls-for-caution-report"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "5301a9298225"
+    },
+    {
+      "title_ru": "Приложение Darkroom обновилось с поддержкой AVIF, JPEG XL и инструментами для редактирования видео",
+      "title_en": "Darkroom Update Adds AVIF and JPEG XL Export, Video Editing Tools, and More",
+      "date": "2026-12-23",
+      "summary": "Приложение для обработки фотографий Darkroom выпустило крупное обновление, добавив поддержку экспорта в форматы AVIF и JPEG XL, инструменты для редактирования видео и возможность делиться пресетами как отдельными файлами.",
+      "category": "photo",
+      "region": "Мир",
+      "sources": [
+        "petapixel.com"
+      ],
+      "links": [
+        "https://petapixel.com/2026/12/23/darkroom-update-adds-avif-and-jpeg-xl-export-video-editing-tools-and-more/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "c86ee0ab93d4"
+    },
+    {
+      "title_ru": "Михаил Русый рассказал о ходе программы развития Припятского Полесья",
+      "title_en": "Bridge, hospitals, MTC: Rusy told about the progress of the program for the development of the Pripyat Polesie",
+      "date": "2026-12-24",
+      "summary": "Михаил Русый отметил, что юго-западный регион Беларуси демонстрирует позитивную динамику и завершает 2026-й с хорошими результатами. В рамках программы развития Припятского Полесья ведутся работы по строительству моста, больниц и МТК.",
+      "category": "ecology",
+      "region": "Беларусь",
+      "sources": [
+        "www.belta.by"
+      ],
+      "links": [
+        "https://belta.by/regions/view/most-bolnitsy-mtk-rusyj-rasskazal-o-hode-programmy-razvitija-pripjatskogo-polesjja-817151-2026/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "de6bb871fc3b"
     }
   ],
   "_stats": {
-    "total_tokens": 1705048,
-    "total_cost": 108.43671999999998
+    "total_tokens": 1723912,
+    "total_cost": 109.64147999999997
   }
 }
