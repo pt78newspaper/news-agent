@@ -17,195 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Ученые восстановили 120 неизвестных строк вавилонского эпоса об Эрре",
-      "title_en": "Scientists restore 120 previously unknown lines of Babylonian Erra epic",
-      "date": "2026-12-17",
-      "summary": "Ассириологи восстановили около 120 прежде неизвестных строк вавилонского эпоса о боге войны Эрре, сопоставив клинописные таблички. Среди них оказалась часть речи Мардука, покровителя Вавилона.",
-      "category": "tech",
-      "region": "Мир",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/archeology/erra-epic"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "ac433e24d3fe"
-    },
-    {
-      "title_ru": "В Техасе горит нефтехимический завод LyondellBasell",
-      "title_en": "LyondellBasell petrochemical plant on fire in Texas",
-      "date": "2026-12-17",
-      "summary": "Пожар произошел на одной из установок завода нефтехимической компании LyondellBasell в Техасе. Об этом сообщает телеканал ABC13 со ссылкой на заявление компании.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9186957"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "9c52289f437a"
-    },
-    {
-      "title_ru": "UTJ’s Yakov Asher defends joining Eisenkot coalition, reveals rift with Shas",
-      "title_en": "UTJ’s Yakov Asher defends joining Eisenkot coalition, reveals rift with Shas",
-      "date": "2026-12-17",
-      "summary": "Лидер ультраортодоксальной партии UTJ Яков Ашер объяснил, почему предпочел нынешнее правительство Израиля под руководством Айзенкота правительству Нетаньяху. Он заявил, что Нетаньяху хотел, чтобы UTJ и Shas были с ним, но они стали бы «четвертым или пятым колесом».",
-      "category": "politics",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918483"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "8cd3a6037ffd"
-    },
-    {
-      "title_ru": "Peru Backs State Oil Firm With US$2B Pledge",
-      "title_en": "Peru Backs State Oil Firm With US$2B Pledge",
-      "date": "2026-12-17",
-      "summary": "Государственная нефтяная компания Перу Petroperú получает государственные гарантии на финансирование до 2 миллиардов долларов США. Условия кредитования, ставки и сроки погашения пока не обнародованы.",
-      "category": "economy",
-      "region": "Перу",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/peru-petroperu-us2-billion-state-backed-financing/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "170870a607e9"
-    },
-    {
-      "title_ru": "David Jones exits South Australia after closing Rundle Mall store",
-      "title_en": "David Jones exits South Australia after closing Rundle Mall store",
-      "date": "2026-12-17",
-      "summary": "Сеть магазинов David Jones закрывает свой флагманский магазин в Аделаиде, завершая свое присутствие в Южной Австралии. Магазин на Рандл-Молл был последним в штате.",
-      "category": "economy",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/national/david-jones-exits-south-australia-after-closing-rundle-mall-store-20261217-p61ner.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "db2a0e4e5b46"
-    },
-    {
-      "title_ru": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "title_en": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "date": "2026-12-17",
-      "summary": "Президент Украины Владимир Зеленский назвал «чушью» заявление Дональда Трампа о том, что Украина не хочет мирного соглашения. Зеленский заявил, что слова Трампа на саммите G20 в Майами показывают, что тот «встает на сторону России».",
-      "category": "svo",
-      "region": "Украина",
-      "perspective": "Заявление украинской стороны о позиции США и России в конфликте.",
-      "perspective_type": "from_source",
-      "sources": [
-        "feeds.bbci.co.uk"
-      ],
-      "links": [
-        "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "98ac9aff2c53"
-    },
-    {
-      "title_ru": "Sam Wood pleads guilty to domestic violence charges",
-      "title_en": "Sam Wood pleads guilty to domestic violence charges",
-      "date": "2026-12-17",
-      "summary": "Бывший участник шоу «Холостяк» Сэм Вуд признал себя виновным по обвинениям в домашнем насилии после нападения на свою жену во время семейного отдыха в Нусе. Суд состоялся в Австралии.",
-      "category": "life",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/national/sam-wood-pleads-guilty-to-domestic-violence-charges-20261217-p61ndg.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "248108f610ba"
-    },
-    {
-      "title_ru": "В Подмосковье прогнозируют рост трафика на дорогах в конце декабря",
-      "title_en": "Moscow Region predicts traffic increase on roads in late December",
-      "date": "2026-12-17",
-      "summary": "В региональном Министерстве транспорта Московской области прогнозируют рост трафика на дорогах в конце декабря. Граждан призвали заранее планировать маршруты.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/obschestvo/28426939"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "f70cb7f5fc2a"
-    },
-    {
-      "title_ru": "Indian-origin father killed wife & daughter before suicide in California",
-      "title_en": "Indian-origin father killed wife & daughter before suicide in California",
-      "date": "2026-12-17",
-      "summary": "Мужчина индийского происхождения убил свою жену и дочь, а затем совершил самоубийство в Калифорнии. По данным источников, семья находилась в долгах, а дом стоимостью 3,5 миллиона долларов столкнулся с угрозой потери права выкупа.",
-      "category": "life",
-      "region": "США",
-      "sources": [
-        "timesofindia.indiatimes.com"
-      ],
-      "links": [
-        "https://timesofindia.indiatimes.com/world/us/indian-origin-father-killed-wife-daughter-before-suicide-in-california-family-was-under-debt-3-5m-home-faced-foreclosure/articleshow/136816305.cms"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "7ca09dea1d46"
-    },
-    {
-      "title_ru": "How Higgsfield built a fast-growing business around AI video",
-      "title_en": "How Higgsfield built a fast-growing business around AI video",
-      "date": "2026-12-17",
-      "summary": "Сооснователь стартапа Higgsfield объяснил, что способствует быстрому росту бизнеса в области искусственного интеллекта для видео. Компания нацелена на опережение конкурентов в этой сфере.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "ef62bec49d84"
-    },
-    {
-      "title_ru": "В Иркутской области задержали шесть предпринимателей за хищение 37 млн рублей",
-      "title_en": "Six entrepreneurs detained in Irkutsk region for embezzlement of 37 million rubles",
-      "date": "2026-12-17",
-      "summary": "Шесть предпринимателей задержаны в Иркутской области по уголовному делу о мошенничестве при строительстве школы в Жигаловском районе. Следственные органы установили факт хищения средств.",
-      "category": "politics",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9187196"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "7f00ddca2fe1"
-    },
-    {
       "title_ru": "В Энгельсе задержали курьера мошенников, похитившего 33 миллиона рублей",
       "title_en": "Courier of fraudsters detained in Engels for stealing 33 million rubles",
       "date": "2026-12-18",
@@ -308,40 +119,6 @@
       "id": "d5f637d31ee3"
     },
     {
-      "title_ru": "DTIC ЮАР превысил инвестиционные цели на фоне торговой напряженности",
-      "title_en": "Parks Tau",
-      "date": "2026-12-17",
-      "summary": "Департамент торговли, промышленности и конкуренции ЮАР превысил инвестиционные цели. Это произошло на фоне торговой напряженности, неопределенности по AGOA и промышленных спасательных операций.",
-      "category": "economy",
-      "region": "ЮАР",
-      "sources": [
-        "mg.co.za"
-      ],
-      "links": [
-        "https://mg.co.za/cabinet-report-cards-2026-parks-tau/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "47833e44ba47"
-    },
-    {
-      "title_ru": "Планетологи выяснили, почему молодая Луна так быстро отдалялась от Земли",
-      "title_en": "Planetary scientists found out why the young Moon moved away from Earth so quickly",
-      "date": "2026-12-17",
-      "summary": "Сегодня Луна ежегодно отдаляется от Земли на несколько сантиметров. В первые миллионы лет ее существования расстояние могло увеличиваться на сотни тысяч километров, то есть на порядки быстрее.",
-      "category": "tech",
-      "region": "Мир",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/astronomy/planetologi-pochemu-molodaya"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "ad5d331a7a8b"
-    },
-    {
       "title_ru": "Верховный суд Канады вынесет решение по делу о случайных полицейских остановках",
       "title_en": "Supreme Court to rule today on random police stops in landmark Quebec case",
       "date": "2026-12-18",
@@ -359,23 +136,6 @@
       "id": "d90327b8e642"
     },
     {
-      "title_ru": "Конституционный суд Южной Кореи не обсуждал импичмент председателя Верховного суда на пленарном заседании",
-      "title_en": "Jo's impeachment not discussed in Constitutional Court's full-bench deliberations: official",
-      "date": "2026-12-17",
-      "summary": "Конституционный суд Южной Кореи провел пленарное заседание, но не обсуждал вопрос импичмента председателя Верховного суда. Об этом заявил официальный представитель.",
-      "category": "politics",
-      "region": "Южная Корея",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261217003151315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "db79b933384a"
-    },
-    {
       "title_ru": "Верховный суд Южной Кореи вернул на пересмотр дело о лжесвидетельстве бывшего командира морской пехоты",
       "title_en": "Supreme Court remands ex-Marine commander's perjury case after overturning conviction",
       "date": "2026-12-18",
@@ -391,74 +151,6 @@
       "is_development": false,
       "first_reported": "2026-12-18",
       "id": "5e708ee3824e"
-    },
-    {
-      "title_ru": "OpenAI заявила, что доказательства в Британской Колумбии покажут 'каскад провалов' в деле стрелка из Тамблер-Ридж",
-      "title_en": "OpenAI says evidence in B.C. will show a 'cascade of failures' involving Tumbler Ridge shooter",
-      "date": "2026-12-17",
-      "summary": "OpenAI заявила, что свидетели, судебные протоколы и доказательства в Британской Колумбии покажут 'каскад провалов' в деле стрелка из Тамблер-Ридж. Эти провалы произошли до того, как она подключилась к ChatGPT.",
-      "category": "ai",
-      "region": "Канада",
-      "sources": [
-        "www.cbc.ca"
-      ],
-      "links": [
-        "https://www.cbc.ca/news/canada/british-columbia/openai-lawyers-tumbler-ridge-evidence-cascade-of-failures-9.7466782?cmp=rss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "38c855f5fa23"
-    },
-    {
-      "title_ru": "Полиция ошибочно арестовывает людей из-за несовершенного ИИ-распознавания лиц",
-      "title_en": "Police Are Wrongfully Arresting People Due to Flawed AI Facial Recognition",
-      "date": "2026-12-17",
-      "summary": "Правоохранительные органы все чаще полагаются на технологию распознавания лиц на основе ИИ и совершают серьезные ошибки из-за ее несовершенства.",
-      "category": "ai",
-      "region": "Мир",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/12/17/police-are-wrongfully-arresting-people-due-to-flawed-ai-facial-recognition/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "aea989635fb5"
-    },
-    {
-      "title_ru": "Андские крестьяне подали новый климатический иск против немецкого энергетического гиганта",
-      "title_en": "Peruvians target German energy giant in new climate lawsuit",
-      "date": "2026-12-17",
-      "summary": "Группа андских крестьян подала новый иск против немецкой энергетической компании. Они требуют помощи в защите своего города от угрозы наводнения из-за таяния ледникового озера.",
-      "category": "ecology",
-      "region": "Перу",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "91c4e5cedb62"
-    },
-    {
-      "title_ru": "Конгресс США запретил продажи китайских автомобилей на 15 лет",
-      "title_en": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-      "date": "2026-12-17",
-      "summary": "Конгресс США принял закон, запрещающий продажи китайских автомобилей в стране на срок не менее 15 лет. Законодатели заявили, что мера направлена на защиту национальной безопасности.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "www.wired.com"
-      ],
-      "links": [
-        "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "91c8693376de"
     },
     {
       "title_ru": "Южная Корея одобрила $7,6 млрд для строительства электростанции в Техасе",
@@ -493,23 +185,6 @@
       "is_development": false,
       "first_reported": "2026-12-19",
       "id": "150cf75e27a8"
-    },
-    {
-      "title_ru": "Сейсмологи подсчитали количество гигантских песчаных червей на Арракисе",
-      "title_en": "Сейсмологи посчитали количество гигантских песчаных червей на Арракисе",
-      "date": "2026-12-17",
-      "summary": "Исследователи провели расчёты количества гигантских песчаных червей на вымышленной планете Арракис из вселенной \"Дюны\". Работа основана на сейсмологических методах и литературных описаниях.",
-      "category": "ai",
-      "region": "Мир",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/sci-fi/how-many-huluds-a-lot"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-17",
-      "id": "366a12468ea7"
     },
     {
       "title_ru": "В Благовещенске более 50 многоквартирных домов остались без тепла",
@@ -2035,10 +1710,163 @@
       "is_development": false,
       "first_reported": "2026-12-24",
       "id": "de6bb871fc3b"
+    },
+    {
+      "title_ru": "Tesla поставила первый Cybercab частному клиенту",
+      "title_en": "Tesla delivers its first Cybercab to a private customer",
+      "date": "2026-12-23",
+      "summary": "Компания Tesla осуществила первую продажу своего двухместного роботакси Cybercab частному клиенту. Автомобиль не имеет руля и педалей, при этом продолжается федеральное расследование безопасности транспортного средства.",
+      "category": "tech",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-23",
+      "id": "63b633443a91"
+    },
+    {
+      "title_ru": "США предложили правила импорта компонентов для энергосетей",
+      "title_en": "US proposes rules on importing parts for power grids",
+      "date": "2026-12-25",
+      "summary": "Администрация США предложила новые правила импорта компонентов для энергетических сетей. Решение направлено на регулирование поставок критически важного оборудования.",
+      "category": "tech",
+      "region": "США",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870046"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "5f39dab4ad0d"
+    },
+    {
+      "title_ru": "Российские исследователи разработали систему проверки выводов нейросетей",
+      "title_en": "Researchers from Russia learned to detect when a neural network passes off an assumption as a fact",
+      "date": "2026-12-25",
+      "summary": "Ученые из лаборатории МФТИ и университета Иннополис создали систему MetaPCR-LLM. Она проверяет, насколько языковая модель вправе опираться на предыдущий вывод при многошаговом рассуждении.",
+      "category": "ai",
+      "region": "Россия",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/column/predpolozhenie-za-fakt"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "37474696160d"
+    },
+    {
+      "title_ru": "В Судане продолжается гуманитарный кризис из-за войны",
+      "title_en": "Sudan tops IRC emergency watchlist as returning families struggle to survive",
+      "date": "2026-12-25",
+      "summary": "Война между суданской армией и парамилитарными формированиями Rapid Support Forces привела к углублению гуманитарного кризиса в стране. Международный комитет спасения включил Судан в список чрезвычайных ситуаций.",
+      "category": "conflicts",
+      "region": "Судан",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/23/783909/sudan-tops-irc-emergency-watchlist-as-returning-families-struggle-to-survive"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "d242a0febec2"
+    },
+    {
+      "title_ru": "Совфед РФ установил внесудебную блокировку сайтов с продажей закиси азота",
+      "title_en": "Sovfed established extrajudicial blocking of sites selling nitrous oxide",
+      "date": "2026-12-25",
+      "summary": "Совет Федерации РФ принял решение о внесудебной блокировке интернет-ресурсов, распространяющих закись азота. После внесения в реестр регулятор получит право блокировать такие сайты без решения суда.",
+      "category": "politics",
+      "region": "Россия",
+      "sources": [
+        "ria.ru"
+      ],
+      "links": [
+        "https://ria.ru/20261225/sovfed-2141269212.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "30ce79d89f79"
+    },
+    {
+      "title_ru": "Президент Бразилии пообещал бесплатный проезд в общественном транспорте по выходным",
+      "title_en": "Lula Promises Free Weekend Transit Next Year",
+      "date": "2026-12-25",
+      "summary": "Президент Бразилии Лула да Силва в рождественском обращении пообещал ввести бесплатный проезд в общественном транспорте по выходным с 2027 года. Реализация обещания зависит от одобрения Конгресса.",
+      "category": "politics",
+      "region": "Бразилия",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/lula-christmas-address-free-weekend-transit/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "eb67b76003d5"
+    },
+    {
+      "title_ru": "Верховный суд Канады опубликовал хронологию кибератак 2026 года",
+      "title_en": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+      "date": "2026-12-25",
+      "summary": "Верховный суд Канады обнародовал хронологию крупнейших кибератак 2026 года, затронувших канадские компании и государственные учреждения. Документ показывает масштаб утечек данных за год.",
+      "category": "politics",
+      "region": "Канада",
+      "sources": [
+        "www.cbc.ca"
+      ],
+      "links": [
+        "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss"
+      ],
+      "is_development": true,
+      "first_reported": "2026-12-25",
+      "id": "d489bf9415a0"
+    },
+    {
+      "title_ru": "Израильский министр заявил о готовности действовать после убийства иранского химического оружия",
+      "title_en": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
+      "date": "2026-12-24",
+      "summary": "Министр обороны Израиля Авигдор Либерман заявил, что страна 'сделает то, что необходимо' после ликвидации главы программы химического оружия Ирана. Он также отметил, что Франция и другие страны могут развернуть миротворцев на границе Ливана и Сирии.",
+      "category": "statement",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/defense-news/article-919321"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "1c5eedb7f86a"
+    },
+    {
+      "title_ru": "Тайвань передал 228 тонн риса Сомалиленду",
+      "title_en": "Taiwan donates 228 tonnes of rice to Somaliland",
+      "date": "2026-12-25",
+      "summary": "Тайвань осуществил гуманитарную поставку 228 тонн риса непризнанной республике Сомалиленд. Это дипломатический жест поддержки со стороны Тайбэя.",
+      "category": "politics",
+      "region": "Тайвань",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870084"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "bdbe051677e8"
     }
   ],
   "_stats": {
-    "total_tokens": 1723912,
-    "total_cost": 109.64147999999997
+    "total_tokens": 1741811,
+    "total_cost": 110.76261999999997
   }
 }
