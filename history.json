@@ -17,142 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "В Энгельсе задержали курьера мошенников, похитившего 33 миллиона рублей",
-      "title_en": "Courier of fraudsters detained in Engels for stealing 33 million rubles",
-      "date": "2026-12-18",
-      "summary": "В Энгельсе задержан курьер преступной группы, занимавшейся мошенничеством. Он похитил 33 миллиона рублей.",
-      "category": "politics",
-      "region": "Россия",
-      "sources": [
-        "ria.ru"
-      ],
-      "links": [
-        "https://ria.ru/20261218/engels-2139429671.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "1919e821d133"
-    },
-    {
-      "title_ru": "На Ямале нашли семью с детьми, пропавшую в тундре",
-      "title_en": "Family with children missing in tundra found in Yamal",
-      "date": "2026-12-18",
-      "summary": "В Ямало-Ненецком автономном округе найдена семья с детьми, пропавшая в тундре. В поисковых работах участвовала группа спасателей.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/obschestvo/28431401"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "adfe53004d63"
-    },
-    {
-      "title_ru": "Второй водитель обвинен в гибели беременной женщины в результате уличных гонок",
-      "title_en": "Second driver charged after 'drag racing' crash that killed heavily pregnant woman",
-      "date": "2026-12-18",
-      "summary": "В Наре-Уоррен полиция предъявила обвинения второму подростку-водителю после аварии, в результате которой погибла беременная женщина. Полиция утверждает, что двое подростков участвовали в уличных гонках.",
-      "category": "life",
-      "region": "Австралия",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/politics/victoria/second-driver-charged-after-drag-racing-crash-that-killed-heavily-pregnant-woman-20261218-p61nn8.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "2a23b9b0c0ff"
-    },
-    {
-      "title_ru": "Запорізька АЕС у небезпечному стані: у ГУР розповіли, що роблять росіяни на станції та в Енергодарі",
-      "title_en": "Zaporizhzhia NPP in dangerous condition: HUR told what Russians are doing at the station and in Energodar",
-      "date": "2026-12-18",
-      "summary": "Россия продолжает удерживать Запорізьку атомну электростанцию в опасном состоянии. Одновременно создаются условия для незаконной интеграции станции в российское правовое поле.",
-      "category": "svo",
-      "region": "Украина",
-      "sources": [
-        "www.ukrinform.ua"
-      ],
-      "links": [
-        "https://www.ukrinform.ua/rubric-economy/4196619-zaporizka-aes-u-nebezpecnomu-stani-u-gur-rozpovili-so-roblat-rosiani-na-stancii-ta-v-energodari.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "d2eab9d95b33"
-    },
-    {
-      "title_ru": "Иранцы провели митинг в поддержку страны в снежном Ардебиле",
-      "title_en": "Iranians rally in snowy Ardabil in support of homeland",
-      "date": "2026-12-18",
-      "summary": "В иранском городе Ардебиль прошла демонстрация в поддержку страны. Участники выразили поддержку Ирану на фоне угроз со стороны США и Израиля.",
-      "category": "politics",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/17/783439/iranians-gather-amid-snowfall-for-pro-government-rally-in-ardabil"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "6e27f6cd883b"
-    },
-    {
-      "title_ru": "Экономика Ирана находится в осаде, но сопротивляется коллапсу",
-      "title_en": "Iran's economy is under siege, but resisting collapse for now - analysis",
-      "date": "2026-12-18",
-      "summary": "В Иране магазины остаются заполненными товарами, фабрики продолжают производство. Однако инфляция поглощает заработные платы и сбережения, предприятия борются за выживание.",
-      "category": "economy",
-      "region": "Иран",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/middle-east/iran-news/article-918630"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "d5f637d31ee3"
-    },
-    {
-      "title_ru": "Верховный суд Канады вынесет решение по делу о случайных полицейских остановках",
-      "title_en": "Supreme Court to rule today on random police stops in landmark Quebec case",
-      "date": "2026-12-18",
-      "summary": "Верховный суд Канады решит, оставить ли в силе решение суда Квебека, признавшее случайные полицейские остановки недействительными. Это дело может изменить практику полиции по всей стране.",
-      "category": "politics",
-      "region": "Канада",
-      "sources": [
-        "www.cbc.ca"
-      ],
-      "links": [
-        "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "d90327b8e642"
-    },
-    {
-      "title_ru": "Верховный суд Южной Кореи вернул на пересмотр дело о лжесвидетельстве бывшего командира морской пехоты",
-      "title_en": "Supreme Court remands ex-Marine commander's perjury case after overturning conviction",
-      "date": "2026-12-18",
-      "summary": "Верховный суд Южной Кореи вернул на пересмотр дело о лжесвидетельстве бывшего командира морской пехоты после отмены обвинительного приговора.",
-      "category": "politics",
-      "region": "Южная Корея",
-      "sources": [
-        "en.yna.co.kr"
-      ],
-      "links": [
-        "https://en.yna.co.kr/view/AEN20261218007900315"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "5e708ee3824e"
-    },
-    {
       "title_ru": "Южная Корея одобрила $7,6 млрд для строительства электростанции в Техасе",
       "title_en": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
       "date": "2026-12-19",
@@ -238,42 +102,6 @@
       "is_development": false,
       "first_reported": "2026-12-19",
       "id": "03c78eb41723"
-    },
-    {
-      "title_ru": "Зеленский поблагодарил европейских лидеров за поддержку на саммите G20",
-      "title_en": "Zelenskyy rallies European backing as Ukraine steps up global peace push",
-      "date": "2026-12-18",
-      "summary": "Президент Украины Владимир Зеленский поблагодарил европейских лидеров за поддержку на саммите G20. Он заявил, что их солидарность напомнила о единстве в начале конфликта.",
-      "category": "svo",
-      "region": "Украина",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/world/europe/zelenskyy-rallies-european-backing-as-ukraine-steps-up-global-peace-push"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "de884a92c914"
-    },
-    {
-      "title_ru": "Верховный суд Канады признал случайные остановки транспорта расовым профилированием",
-      "title_en": "Canada Supreme Court rules random traffic stops 'racial profiling'",
-      "date": "2026-12-18",
-      "summary": "Верховный суд Канады постановил, что случайные остановки транспорта в Квебеке являются расовым профилированием. Суд заявил, что такие остановки наносят \"значительный вред\" чернокожим людям.",
-      "category": "politics",
-      "region": "Канада",
-      "perspective": "Суд признал практику случайных остановок нарушающей права чернокожих граждан",
-      "perspective_type": "from_source",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-18",
-      "id": "0b39e16e13af"
     },
     {
       "title_ru": "В Австралии предложили ввести жёсткое лицензирование для технологических гигантов",
@@ -533,57 +361,6 @@
       "is_development": false,
       "first_reported": "2026-12-19",
       "id": "70ba6269e118"
-    },
-    {
-      "title_ru": "Судья запретил администрации Трампа отправлять иммигрантов в Гуантанамо",
-      "title_en": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
-      "date": "2026-12-18",
-      "summary": "Окружной судья США Спаркл Сукнанан запретил администрации президента Трампа содержать иммигрантов на военно-морской базе Гуантанамо на Кубе. Судья признал эту политику незаконной, дорогостоящей и неэффективной.",
-      "category": "politics",
-      "region": "США",
-      "sources": [
-        "feeds.washingtonpost.com"
-      ],
-      "links": [
-        "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "d2b48445db99"
-    },
-    {
-      "title_ru": "Секс не является 'супружеской обязанностью' по новому французскому закону",
-      "title_en": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
-      "date": "2026-12-18",
-      "summary": "Франция внесла изменения в гражданский кодекс, прямо указав, что супруги не обязаны вступать в сексуальные отношения. Ранее суды часто трактовали старую формулировку как наличие такой обязанности.",
-      "category": "culture",
-      "region": "Франция",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "5435b4df83cb"
-    },
-    {
-      "title_ru": "Фотография схватки ягуара с кайманом победила в конкурсе National Wildlife Photo Contest",
-      "title_en": "Life-and-Death Battle Between Jaguar and Caiman Wins Wildlife Photo Contest",
-      "date": "2026-12-18",
-      "summary": "Фотография беременной ягуары, сражающейся с кайманом в Бразилии, победила в конкурсе National Wildlife Photo Contest 2026 года. Снимок запечатлел драматичную сцену борьбы в дикой природе.",
-      "category": "photo",
-      "region": "Бразилия",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/12/18/life-and-death-battle-between-jaguar-and-caiman-wins-wildlife-photo-contest/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-18",
-      "id": "b1ecd83f0052"
     },
     {
       "title_ru": "Южная Корея усиливает учет школьной травли при поступлении в вузы",
@@ -1863,10 +1640,265 @@
       "is_development": false,
       "first_reported": "2026-12-25",
       "id": "bdbe051677e8"
+    },
+    {
+      "title_ru": "Япония планирует добычу редкоземельных металлов у острова Минамитори",
+      "title_en": "Japan seeks to tap rare earths near Minamitori Island",
+      "date": "2026-12-26",
+      "summary": "Япония планирует освоение месторождений редкоземельных металлов в районе острова Минамитори. Это направлено на обеспечение стратегических ресурсов для высокотехнологичных отраслей.",
+      "category": "tech",
+      "region": "Япония",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870098"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "99330a043135"
+    },
+    {
+      "title_ru": "Россия ввела в эксплуатацию новые установки на НПЗ для увеличения переработки нефти",
+      "title_en": "Russia commissions new refinery units to increase primary oil refining volumes",
+      "date": "2026-12-25",
+      "summary": "В России введены в эксплуатацию новые установки на нефтеперерабатывающих заводах. Это позволит увеличить объемы первичной переработки нефти и улучшить ситуацию на внутреннем рынке.",
+      "category": "tech",
+      "region": "Россия",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/economy/2241251"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "2ae83e103523"
+    },
+    {
+      "title_ru": "Израильский депутат призвал создать глобальный исследовательский центр по согласованию ИИ",
+      "title_en": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
+      "date": "2026-12-25",
+      "summary": "Депутат Кнессета Нафтали Беннетт заявил, что ИИ может превзойти людей так же, как люди превосходят собак. Он призвал Израиль создать глобальный исследовательский центр по проблеме согласования ИИ.",
+      "category": "ai",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "3aa29fbac7f4"
+    },
+    {
+      "title_ru": "Исследование: популистские лидеры чаще угрожают применением военной силы",
+      "title_en": "Populist leaders are more likely to threaten military force, Israeli-led study finds",
+      "date": "2026-12-26",
+      "summary": "Исследование под руководством израильских ученых показало, что популистские лидеры чаще угрожают применением военной силы. Популизм определяется как политическая стратегия, а не фиксированная идеология.",
+      "category": "ai",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/science/article-919276"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "b3496ce3edf3"
+    },
+    {
+      "title_ru": "Пожар в Перте повредил дома от углей травяного пожара",
+      "title_en": "Homes damaged by embers from a grass fire in Perth",
+      "date": "2026-12-26",
+      "summary": "В Перте, Австралия, дома были повреждены углями от травяного пожара. Инцидент произошел 26 декабря 2026 года.",
+      "category": "life",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/homes-damaged-by-embers-from-a-grass-fire-in-perth-20261226-p61ouv.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "6308ead6cd69"
+    },
+    {
+      "title_ru": "В Австралии расследуют смерть аборигена под стражей",
+      "title_en": "Probe into death in custody",
+      "date": "2026-12-26",
+      "summary": "В Аделаиде, Австралия, абориген умер после ареста в западных пригородах. Полиция начала расследование инцидента.",
+      "category": "life",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/probe-into-death-in-custody-20261226-p61oup.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "5c5fc1cfe9f7"
+    },
+    {
+      "title_ru": "Иранские силы сбили 61-й американский беспилотник MQ-9 в Персидском заливе",
+      "title_en": "IRGC brings down 61st US MQ-9 drone after 90-minute electronic warfare op",
+      "date": "2026-12-24",
+      "summary": "Корпус стражей исламской революции Ирана сбил 61-й американский беспилотник MQ-9 Reaper в Персидском заливе. Операция по перехвату заняла 90 минут и включала электронную борьбу.",
+      "category": "conflicts",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/24/783997/irgc-brings-down-61st-us-mq-9-drone-after-90-minute-electronic-warfare-operation"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "eb8991443140"
+    },
+    {
+      "title_ru": "Израильские силы отследили воздушные шары с наркотиками из Египта",
+      "title_en": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
+      "date": "2026-12-26",
+      "summary": "Армия обороны Израиля отследила воздушные шары, пересекшие границу из Египта и приземлившиеся возле Нахаль-Оз. Шары перевозили наркотики.",
+      "category": "conflicts",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/defense-news/article-919394"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "241b71034145"
+    },
+    {
+      "title_ru": "Российские средства ПВО сбили 248 украинских беспилотников и крылатую ракету",
+      "title_en": "Средства ПВО РФ поразили 248 украинских БПЛА",
+      "date": "2026-12-26",
+      "summary": "Российские средства противовоздушной обороны сбили 248 украинских беспилотных летательных аппаратов и одну крылатую ракету. Об этом сообщило Министерство обороны РФ 26 декабря 2026 года.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "tass.ru"
+      ],
+      "links": [
+        "https://tass.ru/armiya-i-opk/28455939"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "73f63c7c4c81"
+    },
+    {
+      "title_ru": "ВСУ потеряли до 80 военных в зоне действий группировки 'Юг'",
+      "title_en": "ВСУ потеряли до 80 военных в зоне действий 'Юга' по окончании перемирия",
+      "date": "2026-12-26",
+      "summary": "Вооруженные силы Украины потеряли до 80 военнослужащих в зоне ответственности группировки 'Юг' российских войск. Потери зафиксированы по окончании перемирия.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "ria.ru"
+      ],
+      "links": [
+        "https://ria.ru/20261226/yug-2141485182.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "137f375104c7"
+    },
+    {
+      "title_ru": "Иностранные инвесторы активно скупают японские акции, отвлекаясь от ИИ",
+      "title_en": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
+      "date": "2026-12-26",
+      "summary": "Иностранные инвесторы увеличили покупки японских акций до 13-летнего максимума. Активность связана со смещением фокуса с технологий искусственного интеллекта на другие сектора.",
+      "category": "economy",
+      "region": "Япония",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "c9f1d2a5b2f8"
+    },
+    {
+      "title_ru": "Nissan ищет инвестиции от Toyota и Honda на фоне реструктуризации автопрома Японии",
+      "title_en": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
+      "date": "2026-12-26",
+      "summary": "Компания Nissan ведет переговоры о привлечении инвестиций от Toyota и Honda. Это происходит на фоне структурных изменений в автомобильной промышленности Японии.",
+      "category": "economy",
+      "region": "Япония",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "764126ac4f5b"
+    },
+    {
+      "title_ru": "Финляндия подозревает новое нарушение воздушного пространства Россией",
+      "title_en": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
+      "date": "2026-12-26",
+      "summary": "Финляндия подозревает новое нарушение своего воздушного пространства Россией. Инцидент произошел вечером в пятницу, 26 декабря 2026 года.",
+      "category": "politics",
+      "region": "Финляндия",
+      "sources": [
+        "www.france24.com"
+      ],
+      "links": [
+        "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "56e2eb4dcd9e"
+    },
+    {
+      "title_ru": "Командующий КСИР предупредил врагов о беспрецедентных издержках за просчеты",
+      "title_en": "IRGC chief warns enemies of unprecedented cost for any miscalculation",
+      "date": "2026-12-25",
+      "summary": "Командующий Корпусом стражей исламской революции Ирана генерал-майор Ахмад Вахиди предупредил, что любой просчет врагов будет стоить им беспрецедентных издержек. Заявление сделано на 300-ю ночь публичных собраний.",
+      "category": "politics",
+      "region": "Иран",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/25/784050/irgc-chief-warns-enemies-of-unprecedented-cost-for-any-miscalculation"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-25",
+      "id": "979115b469bf"
+    },
+    {
+      "title_ru": "Российский бизнес предложил изменить экологические нормы для ЦОДов в шахтах",
+      "title_en": "Шохин: бизнес обсудил с Путиным смену экологических норм для ЦОДов в шахтах",
+      "date": "2026-12-24",
+      "summary": "Представители российского бизнеса на встрече с президентом Владимиром Путиным предложили изменить экологические нормы для размещения центров обработки данных в шахтах. Об этом сообщил уполномоченный по защите прав предпринимателей Александр Шохин.",
+      "category": "ecology",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9208130"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-24",
+      "id": "daf8c8079149"
     }
   ],
   "_stats": {
-    "total_tokens": 1741811,
-    "total_cost": 110.76261999999997
+    "total_tokens": 1759935,
+    "total_cost": 111.90715999999998
   }
 }
