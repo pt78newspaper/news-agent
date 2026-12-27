@@ -17,182 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Южная Корея одобрила $7,6 млрд для строительства электростанции в Техасе",
-      "title_en": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
-      "date": "2026-12-19",
-      "summary": "Южная Корея утвердила финансирование в размере 7,6 млрд долларов для строительства электростанции в Техасе. Решение принято перед переговорами президента Ли с Дональдом Трампом.",
-      "category": "tech",
-      "region": "Южная Корея",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "659a6a62b958"
-    },
-    {
-      "title_ru": "Olympus прекращает деятельность в Иране из-за нестабильности",
-      "title_en": "Olympus to exit Iran as turmoil hampers medical device business",
-      "date": "2026-12-19",
-      "summary": "Японская компания Olympus объявила о прекращении деятельности в Иране. Решение связано с нестабильностью в стране, которая мешает бизнесу медицинского оборудования.",
-      "category": "tech",
-      "region": "Иран",
-      "sources": [
-        "asia.nikkei.com"
-      ],
-      "links": [
-        "https://asia.nikkei.com/spotlight/iran-tensions/olympus-to-exit-iran-as-turmoil-hampers-medical-device-business"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "150cf75e27a8"
-    },
-    {
-      "title_ru": "В Благовещенске более 50 многоквартирных домов остались без тепла",
-      "title_en": "В Благовещенске свыше 50 многоквартирных домов остались без тепла",
-      "date": "2026-12-19",
-      "summary": "В Благовещенске произошла повторная авария на тепловых сетях. Более 50 многоквартирных домов остались без отопления.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/proisshestviya/28434797"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "3e31bd6059d3"
-    },
-    {
-      "title_ru": "В Тунисе прошли массовые протесты из-за экономических трудностей",
-      "title_en": "Thousands protest in Tunisia over economic hardship, public discontent",
-      "date": "2026-12-19",
-      "summary": "В Тунисе тысячи человек вышли на протесты против экономических трудностей. В демонстрации участвовали профсоюзы, гражданские группы и сторонники оппозиции, требовавшие экономических реформ.",
-      "category": "life",
-      "region": "Тунис",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/18/783453/thousands-protest-in-tunisia-over-economic-hardship-public-discontent"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "83e9b7a9ff28"
-    },
-    {
-      "title_ru": "ЦАХАЛ нанёс удары по подозреваемым в нарушении буферной зоны в Газе",
-      "title_en": "IDF strikes suspects breaching Gaza's Yellow Line ceasefire buffer",
-      "date": "2026-12-19",
-      "summary": "Армия обороны Израиля нанесла удары по подозреваемым, нарушившим буферную зону прекращения огня в Газе. Военные заявили, что это ответ на попытки ХАМАС восстановить контроль над территорией.",
-      "category": "conflicts",
-      "region": "Израиль",
-      "perspective": "Израиль заявляет о контртеррористической операции в ответ на действия ХАМАС",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/defense-news/article-918674"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "03c78eb41723"
-    },
-    {
-      "title_ru": "В Австралии предложили ввести жёсткое лицензирование для технологических гигантов",
-      "title_en": "Fresh free speech battle looms as antisemitism inquiry urges tough licensing for tech giants",
-      "date": "2026-12-19",
-      "summary": "В Австралии предложили ввести жёсткое лицензирование для технологических гигантов для борьбы с онлайн-ненавистью. Лидер коренных народов Марсия Лэнгтон призвала к немедленным действиям по реформе соцсетей.",
-      "category": "politics",
-      "region": "Австралия",
-      "perspective": "Предложение направлено на борьбу с антисемитизмом и онлайн-ненавистью через регулирование соцсетей",
-      "perspective_type": "from_source",
-      "sources": [
-        "www.smh.com.au"
-      ],
-      "links": [
-        "https://www.smh.com.au/politics/federal/fresh-free-speech-battle-looms-as-antisemitism-inquiry-urges-tough-licensing-for-tech-giants-20261219-p61np4.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "da6a04d1271f"
-    },
-    {
-      "title_ru": "В Курске открыли памятник Леониду Брежневу",
-      "title_en": "В Курске открыли памятник Леониду Брежневу",
-      "date": "2026-12-19",
-      "summary": "В Курске состоялось открытие памятника бывшему генеральному секретарю ЦК КПСС Леониду Брежневу. Монумент создан по проекту заслуженного художника России Игоря Бурганова.",
-      "category": "politics",
-      "region": "Россия",
-      "perspective": "Установка памятника советскому лидеру",
-      "perspective_type": "from_source",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/obschestvo/28434933"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "f675fc86c38d"
-    },
-    {
-      "title_ru": "Палеонтологи выяснили, как травоядные динозавры делили между собой пищу",
-      "title_en": "Paleontologists discover how herbivorous dinosaurs shared food",
-      "date": "2026-12-19",
-      "summary": "Ученые установили, что разные виды травоядных динозавров занимали разные экологические ниши: одни объедали верхушки деревьев, другие питались у земли. Это позволило им сосуществовать без конкуренции за пищевые ресурсы.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/paleontology/paleontologi-kak-travoyadny"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "f6deab449239"
-    },
-    {
-      "title_ru": "Необычный радиосигнал указал на существование неизвестной экзопланеты",
-      "title_en": "Unusual radio signal indicates existence of unknown exoplanet",
-      "date": "2026-12-19",
-      "summary": "Астрономы обнаружили радиосигнал, характерный для полярных сияний планет-гигантов, в звездной системе за пределами Солнечной системы. Это указывает на возможное существование ранее неизвестной экзопланеты.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/astronomy/neobychnyj-radiosignal-ukazal-na"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "c4b762257645"
-    },
-    {
-      "title_ru": "Художники показали, как упаковать четырехэтажный лунный дом под обтекатель ракеты",
-      "title_en": "Artists show how to pack a four-story lunar house under a rocket fairing",
-      "date": "2026-12-19",
-      "summary": "Американское архитектурное бюро SOM разработало проект лунного модуля, который в полете имеет меньшие габариты, чем после развертывания на поверхности. Иллюстрации демонстрируют компактную упаковку четырехэтажного жилого модуля.",
-      "category": "tech",
-      "region": "Мир",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/sci-fi/som-moon-village"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "8b68b7f1554e"
-    },
-    {
       "title_ru": "В Пензе при пожаре в многоэтажке погиб человек",
       "title_en": "One person died in a fire in a high-rise building in Penza",
       "date": "2026-12-20",
@@ -208,57 +32,6 @@
       "is_development": false,
       "first_reported": "2026-12-20",
       "id": "e91caad882a0"
-    },
-    {
-      "title_ru": "Семь контрактников погибли при пожаре в госпитале в Волгограде",
-      "title_en": "Seven contract soldiers died in a fire at a hospital in Volgograd",
-      "date": "2026-12-19",
-      "summary": "В Волгограде в результате пожара в госпитале погибли семь военнослужащих по контракту. Они находились в изоляторе для больных туберкулезом. Минобороны России подтвердило факт гибели.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9203616"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "22fb9a467510"
-    },
-    {
-      "title_ru": "Дети среди 16 мигрантов погибли в кораблекрушении у Лампедузы",
-      "title_en": "Children among 16 migrants killed in deadly Lampedusa shipwreck",
-      "date": "2026-12-19",
-      "summary": "Резиновая лодка с мигрантами из Ливии разбилась о скалы у итальянского острова Лампедуза. Погибли не менее 16 человек, в том числе семь детей и восемь женщин.",
-      "category": "conflicts",
-      "region": "Италия",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/world/europe/children-among-16-migrants-killed-in-deadly-lampedusa-shipwreck"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "10342705346d"
-    },
-    {
-      "title_ru": "Бангладеш: 6 человек погибли в столкновениях со сторонниками свергнутого премьера Хасины",
-      "title_en": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-      "date": "2026-12-19",
-      "summary": "В Бангладеше в столкновениях сил безопасности со сторонниками свергнутого премьер-министра Шейх Хасины погибли шесть человек. Более 50 получили ранения, протестующие блокировали автомагистрали, требуя ее возвращения из Индии.",
-      "category": "conflicts",
-      "region": "Бангладеш",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "54675f0ec76d"
     },
     {
       "title_ru": "Израиль не покинет Газу в ближайшее время, заявил Айзенкот",
@@ -295,40 +68,6 @@
       "id": "3012310bc5f1"
     },
     {
-      "title_ru": "Ограничения в Газе остаются неизменными при новом кабинете Израиля, сообщают гуманитарные организации",
-      "title_en": "Gaza restrictions remain unchanged under Israel’s new cabinet: Aid groups",
-      "date": "2026-12-19",
-      "summary": "Гуманитарные организации сообщают об отсутствии смягчения ограничений на поставки помощи и передвижение в секторе Газа после формирования нового правительства Израиля во главе с премьер-министром Гади Айзенкотом.",
-      "category": "conflicts",
-      "region": "Палестина",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/19/783525/aid-groups-gaza-restrictions-remain-unchanged-under-israels-new-cabinet"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "c3571a4a1f6c"
-    },
-    {
-      "title_ru": "Администрация Трампа продвигает продажу оружия Израилю на 7 млрд долларов",
-      "title_en": "Trump administration to advance Israel nearly US$7-billion in weapons, officials say",
-      "date": "2026-12-19",
-      "summary": "Администрация президента США Дональда Трампа уведомила Конгресс о намерении осуществить поставки вооружений Израилю на сумму около 7 миллиардов долларов. Уведомление поступило за несколько дней до встречи Трампа с президентом Израиля.",
-      "category": "economy",
-      "region": "США",
-      "sources": [
-        "www.theglobeandmail.com"
-      ],
-      "links": [
-        "https://www.theglobeandmail.com/world/article-trump-administration-advance-israel-weapons-7-billion/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "5dbab36cf59f"
-    },
-    {
       "title_ru": "ОАЭ продали долю в египетском производителе кабелей на 106 млн долларов",
       "title_en": "UAE Firm Sells US$106M of Egypt Cable Maker",
       "date": "2026-12-20",
@@ -344,23 +83,6 @@
       "is_development": false,
       "first_reported": "2026-12-20",
       "id": "bc1188cddd06"
-    },
-    {
-      "title_ru": "Французское правительство утвердило бюджет на 2027 год при поддержке ультраправых",
-      "title_en": "French government survives no-confidence votes with far right's support to pass 2027 budget",
-      "date": "2026-12-19",
-      "summary": "Парламент Франции отклонил вотумы недоверия по проектам государственного бюджета и бюджета социального обеспечения на 2027 год. Это первый за три года случай, когда Национальное собрание поддержало бюджет при голосовании ультраправых.",
-      "category": "politics",
-      "region": "Франция",
-      "sources": [
-        "www.lemonde.fr"
-      ],
-      "links": [
-        "https://www.lemonde.fr/en/politics/article/2026/12/19/french-government-survives-no-confidence-votes-with-far-right-s-support-to-pass-2027-budget_6808111_5.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "70ba6269e118"
     },
     {
       "title_ru": "Южная Корея усиливает учет школьной травли при поступлении в вузы",
@@ -418,25 +140,6 @@
       "is_development": false,
       "first_reported": "2026-12-21",
       "id": "8874c22ab8de"
-    },
-    {
-      "title_ru": "Во Франции во время протестов задержали более 660 человек",
-      "title_en": "Во Франции во время протестов задержали более 660 человек",
-      "date": "2026-12-19",
-      "summary": "В ходе акций протеста во Франции задержано 663 человека, из них 163 в Париже. Протесты связаны с ростом стоимости жизни.",
-      "category": "conflicts",
-      "region": "Франция",
-      "perspective": "Правительство Франции рассматривает протесты как нарушение общественного порядка, участники протестов выступают против экономической политики.",
-      "perspective_type": "assumed",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9203691"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "a42d1ebbab8b"
     },
     {
       "title_ru": "Столкновения в нескольких городах Франции во время протестов против роста стоимости жизни",
@@ -1421,23 +1124,6 @@
       "id": "41142fbf976f"
     },
     {
-      "title_ru": "Иранские спортсменки заняли второе место на чемпионате мира по борьбе на поясах",
-      "title_en": "Seven-medal haul propels Iranian women to runner-up title at World Belt Wrestling Championships",
-      "date": "2026-12-19",
-      "summary": "Женская сборная Ирана по борьбе на поясах (Alysh) заняла второе место на чемпионате мира 2026 года в Индии, завоевав семь медалей, включая два золота, и набрав 135 очков.",
-      "category": "politics",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/19/783543/seven-medal-haul-propels-irans-senior-women-to-world-belt-wrestling-silver"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-19",
-      "id": "114337cbae77"
-    },
-    {
       "title_ru": "Сенатор США предупредил об отсутствии угрозы со стороны Кубы",
       "title_en": "US mulls military aggression against Cuba despite calls for caution: Report",
       "date": "2026-12-24",
@@ -1656,7 +1342,8 @@
       ],
       "is_development": false,
       "first_reported": "2026-12-26",
-      "id": "99330a043135"
+      "id": "99330a043135",
+      "last_reported": "2026-12-26"
     },
     {
       "title_ru": "Россия ввела в эксплуатацию новые установки на НПЗ для увеличения переработки нефти",
@@ -1895,10 +1582,219 @@
       "is_development": false,
       "first_reported": "2026-12-24",
       "id": "daf8c8079149"
+    },
+    {
+      "title_ru": "Россия провела 20-й космический пуск с начала года",
+      "title_en": "Russia conducts 20th space launch since start of year",
+      "date": "2026-12-26",
+      "summary": "Ракета «Союз-2.1б» вывела на орбиту спутник для Минобороны России. С начала 2026 года Россия провела 20 космических пусков, а за весь 2025 год — 17.",
+      "category": "tech",
+      "region": "Россия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/cosmonautics/plesetsk-20"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "ea6dd8f58d84"
+    },
+    {
+      "title_ru": "Google Gemini AI Gems становятся навыками и доступны всем бесплатно",
+      "title_en": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "date": "2026-12-26",
+      "summary": "Google сделала функции Gems в ИИ Gemini доступными как навыки для всех пользователей, включая бесплатные тарифы. Это позволяет настраивать взаимодействие с ИИ без платной подписки.",
+      "category": "ai",
+      "region": "США",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.wired.com"
+      ],
+      "links": [
+        "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "2df83762855c"
+    },
+    {
+      "title_ru": "Пожар в доме престарелых в Бразилии унёс жизни 14 человек",
+      "title_en": "Fire engulfs nursing home in southern Brazil, kills 14",
+      "date": "2026-12-27",
+      "summary": "Пожар в доме престарелых на юге Бразилии привёл к гибели 14 человек, ещё несколько пострадали. Инцидент произошёл в городе на юге страны.",
+      "category": "life",
+      "region": "Бразилия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/27/784157/fire-engulfs-nursing-home-in-southern-brazil-claiming-lives"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "564678a899df"
+    },
+    {
+      "title_ru": "Наводнения в Киншасе унесли жизни не менее 115 человек",
+      "title_en": "Kinshasa floods leave at least 115 dead",
+      "date": "2026-12-27",
+      "summary": "Сильные наводнения в столице Демократической Республики Конго Киншасе привели к гибели не менее 115 человек. Стихийное бедствие вызвано проливными дождями.",
+      "category": "life",
+      "region": "ДР Конго",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/world/archives/2026/12/27/2003870173"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "e69a2a422e4f"
+    },
+    {
+      "title_ru": "Израильские удары в Газе убили 11 палестинцев, включая 12-летнего ребёнка",
+      "title_en": "Israeli strikes kill 11 Palestinians in Gaza, including 12-year-old child",
+      "date": "2026-12-27",
+      "summary": "Израильские удары и обстрелы убили не менее 11 палестинцев в секторе Газа, включая 12-летнего ребёнка. Атаки продолжаются несмотря на действующее с октября 2025 года перемирие.",
+      "category": "conflicts",
+      "region": "Палестина",
+      "perspective": "Израиль проводит операции против вооружённых группировок, палестинские источники сообщают о жертвах среди мирного населения.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.lemonde.fr"
+      ],
+      "links": [
+        "https://www.lemonde.fr/en/international/article/2026/12/27/israeli-strikes-kill-11-palestinians-in-gaza-including-12-year-old-child_6813886_4.html"
+      ],
+      "is_development": true,
+      "first_reported": "2026-12-27",
+      "id": "5d69936adef2"
+    },
+    {
+      "title_ru": "Власти Малави планируют увеличить долю горнодобычи в ВВП до 10% к 2030 году",
+      "title_en": "Malawi’s mining ambitions expose gaps in power, policy and governance",
+      "date": "2026-12-26",
+      "summary": "Малави поставила цель увеличить долю горнодобывающей отрасли в ВВП до 10% к 2030 году, изучая опыт Зимбабве. Реализации планов мешают дефицит электроэнергии, инфраструктурные и регуляторные барьеры.",
+      "category": "economy",
+      "region": "Малави",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "mg.co.za"
+      ],
+      "links": [
+        "https://mg.co.za/thought-leader/2026-12-26-malawi-s-mining-ambitions-expose-gaps-in-power-policy-and-governance/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "50db56ab609b"
+    },
+    {
+      "title_ru": "Индия и США заключили временную торговую сделку",
+      "title_en": "Indian exporters bank on US trade deal to regain lost ground",
+      "date": "2026-12-27",
+      "summary": "Индия и США заключили временную торговую сделку, которая даёт индийским экспортёрам надежду вернуть утраченную долю на американском рынке после месяцев тарифных противоречий.",
+      "category": "economy",
+      "region": "Индия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/25/784079/indian-exporters-bank-on-us-trade-deal-to-regain-lost-ground"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "603536319b2e"
+    },
+    {
+      "title_ru": "Бангладеш требует экстрадиции Шейх Хасины через формальный процесс",
+      "title_en": "Hasina Extradition: Bangladesh seeks return through formal process; security tightened nationwide",
+      "date": "2026-12-27",
+      "summary": "Бангладеш сообщил Индии, что будет добиваться возвращения бывшего премьер-министра Шейх Хасины только через формальную процедуру экстрадиции. Власти усилили безопасность по всей стране.",
+      "category": "politics",
+      "region": "Бангладеш",
+      "perspective": "Бангладеш настаивает на правовых процедурах, сторонники Хасины проводят уличные акции.",
+      "perspective_type": "assumed",
+      "sources": [
+        "timesofindia.indiatimes.com"
+      ],
+      "links": [
+        "https://timesofindia.indiatimes.com/world/rest-of-world/bangladesh-tells-india-it-will-accept-sheikh-hasina-only-through-legal-extradition-report/articleshow/137074650.cms"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "fa9193049251"
+    },
+    {
+      "title_ru": "Индонезия опровергла получение российских С-400 от Турции",
+      "title_en": "Questions mount over Turkey’s S-400 transfer as Indonesia denies receiving missiles",
+      "date": "2026-12-26",
+      "summary": "Индонезия официально опровергла информацию о том, что Турция начала передачу российских зенитных ракетных систем С-400 в эту страну. Это ставит под вопрос планы Анкары по избавлению от этих вооружений.",
+      "category": "politics",
+      "region": "Индонезия",
+      "perspective": "Турция пытается решить проблему с С-400, Индонезия отрицает получение систем.",
+      "perspective_type": "assumed",
+      "sources": [
+        "www.turkishminute.com"
+      ],
+      "links": [
+        "https://www.turkishminute.com/2026/12/26/questions-mount-over-turkeys-s-400-transfer-as-indonesia-denies-receiving-missiles/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "f75e8f885fec"
+    },
+    {
+      "title_ru": "Власти Австралии ужесточили борьбу с мошенничеством с баллами водительских прав",
+      "title_en": "NSW cracks down on driver’s licence demerit point scammers",
+      "date": "2026-12-27",
+      "summary": "Власти штата Новый Южный Уэльс в Австралии усилили меры против мошенников, которые перекладывают штрафные баллы за нарушения ПДД на людей, находящихся за границей, в тюрьме или умерших.",
+      "category": "politics",
+      "region": "Австралия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/nsw-cracks-down-on-driver-s-licence-demerit-point-scammers-20261227-p61oxj.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "2ba3c4a62c7b"
+    },
+    {
+      "title_ru": "Депутат от Ликуда призвал к созданию правительства национального единства в Израиле",
+      "title_en": "'This gov't is dangerous': Likud MK Saada renews call for national unity amid growing unrest",
+      "date": "2026-12-27",
+      "summary": "Депутат Кнессета от партии Ликуд Шломо Саада заявил, что нынешнее правительство опасно, и призвал к созданию правительства национального единства для преодоления глубокого раскола в израильском обществе.",
+      "category": "statement",
+      "region": "Израиль",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919444"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "36f41cf8d14a"
     }
   ],
   "_stats": {
-    "total_tokens": 1759935,
-    "total_cost": 111.90715999999998
+    "total_tokens": 1777586,
+    "total_cost": 113.02085999999997
   }
 }
