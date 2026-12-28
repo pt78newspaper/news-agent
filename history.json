@@ -17,74 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "В Пензе при пожаре в многоэтажке погиб человек",
-      "title_en": "One person died in a fire in a high-rise building in Penza",
-      "date": "2026-12-20",
-      "summary": "В Пензе произошел пожар в многоквартирном доме, в результате которого погиб один человек. Обстоятельства происшествия устанавливаются.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "ria.ru"
-      ],
-      "links": [
-        "https://ria.ru/20261220/penza-2139827889.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "e91caad882a0"
-    },
-    {
-      "title_ru": "Израиль не покинет Газу в ближайшее время, заявил Айзенкот",
-      "title_en": "Israel to not leave Gaza anytime soon: Eisenkot",
-      "date": "2026-12-20",
-      "summary": "Премьер-министр Израиля Гади Айзенкот заявил, что Израиль не планирует выводить войска из сектора Газа в ближайшее время. Заявление сделано на фоне продолжающихся военных действий.",
-      "category": "conflicts",
-      "region": "Израиль",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869777"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "615b19658842"
-    },
-    {
-      "title_ru": "Израильские удары по Газе убили 10 палестинцев, включая женщину и девочку-подростка",
-      "title_en": "Israeli strikes on Gaza kill 10 Palestinians, including woman and teenage girl",
-      "date": "2026-12-20",
-      "summary": "В результате израильских авиаударов по сектору Газа погибли 10 палестинцев, среди них женщина и девочка-подросток. Сообщается о продолжающихся военных действиях в регионе.",
-      "category": "conflicts",
-      "region": "Палестина",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/20/783614/israeli-strikes-on-gaza-kill-10-palestinians-including-woman-teenage-girl"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "3012310bc5f1"
-    },
-    {
-      "title_ru": "ОАЭ продали долю в египетском производителе кабелей на 106 млн долларов",
-      "title_en": "UAE Firm Sells US$106M of Egypt Cable Maker",
-      "date": "2026-12-20",
-      "summary": "Инвестор из ОАЭ сократил свою долю в египетской компании Elsewedy Electric до 16,37%, продав 2,5% акций примерно за 106 миллионов долларов. Покупатель не назван.",
-      "category": "economy",
-      "region": "ОАЭ",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/electra-sells-elsewedy-electric-stake-egypt-2026/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "bc1188cddd06"
-    },
-    {
       "title_ru": "Южная Корея усиливает учет школьной травли при поступлении в вузы",
       "title_en": "Gov't steps up efforts to ensure school bullying records affect college admissions",
       "date": "2026-12-21",
@@ -292,80 +224,6 @@
       "is_development": false,
       "first_reported": "2026-12-21",
       "id": "d64b79c512b2"
-    },
-    {
-      "title_ru": "Иран запретил Grand Theft Auto VI из-за насилия и криминальных тем",
-      "title_en": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-      "date": "2026-12-20",
-      "summary": "Иран запретил видеоигру Grand Theft Auto VI, сославшись на насилие и криминальные темы. В Иране около 30 миллионов геймеров, и предыдущие версии игры были популярны, несмотря на ограничения.",
-      "category": "culture",
-      "region": "Иран",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "36056139572a"
-    },
-    {
-      "title_ru": "Телескоп Chandra нашел космическую рождественскую елку и Рудольфа в космосе",
-      "title_en": "Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
-      "date": "2026-12-20",
-      "summary": "Рентгеновская обсерватория NASA Chandra обнаружила в космосе структуры, напоминающие рождественскую елку и оленя Рудольфа. Находка сделана в рамках астрономических наблюдений.",
-      "category": "photo",
-      "region": "Мир",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "petapixel.com"
-      ],
-      "links": [
-        "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "f53baaef7aeb"
-    },
-    {
-      "title_ru": "Перелетные птицы приносят жизнь в природные места обитания Ирана",
-      "title_en": "Iran’s winter visitors: Migrant birds bring life to natural habitats",
-      "date": "2026-12-20",
-      "summary": "Перелетные птицы, преодолевающие тысячи километров из Сибири и Северной Европы, наполняют равнины, реки, водно-болотные угодья и озера Ирана. Их миграция оживляет природные экосистемы в зимний период.",
-      "category": "ecology",
-      "region": "Иран",
-      "perspective": "",
-      "perspective_type": "",
-      "sources": [
-        "en.irna.ir"
-      ],
-      "links": [
-        "https://en.irna.ir/photo/86355066/Iran-s-winter-visitors-Migrant-birds-bring-life-to-natural-habitats"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "47a80c5b067d"
-    },
-    {
-      "title_ru": "SpaceX готовится к 16-му запуску Starship с попыткой вернуть обе ступени",
-      "title_en": "Live: 16th launch of Starship and new attempt to return both stages of the space rocket",
-      "date": "2026-12-20",
-      "summary": "Компания SpaceX готовится к испытательному запуску ракеты Starship, который может стать важной вехой в создании полностью многоразовой космической системы. На этот раз компания намерена не только вывести корабль на орбиту, но и вернуть обе ступени ракеты.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/live/16-j-zapusk-starship"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-20",
-      "id": "c40014233f1b"
     },
     {
       "title_ru": "Microsoft CEO критикует AI-лаборатории за создание кибербезопасного кризиса",
@@ -1791,10 +1649,257 @@
       "is_development": false,
       "first_reported": "2026-12-27",
       "id": "36f41cf8d14a"
+    },
+    {
+      "title_ru": "Иран переходит от экспорта сырой нефти к переработанным продуктам в бюджете",
+      "title_en": "Crude oil revenue set at zero in 1406 budget bill",
+      "date": "2026-12-28",
+      "summary": "Иран установил нулевые доходы от экспорта сырой нефти в бюджетном законе на 1406 год. Глава Организации планирования и бюджета заявил, что страна переходит от экспорта сырой нефти к переработанным продуктам, назвав это историческим шагом.",
+      "category": "economy",
+      "region": "Иран",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/28/784255/crude-oil-revenue-set-at-zero-in-1406-budget-bill"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "6e05b81a0e83"
+    },
+    {
+      "title_ru": "Тайваньские НПЗ сохраняют цены на топливо 15 недель подряд",
+      "title_en": "Refiners keep fuel prices unchanged for 15th week",
+      "date": "2026-12-28",
+      "summary": "Тайваньские нефтеперерабатывающие компании сохранили цены на топливо неизменными в течение 15-й недели подряд. Решение принято на фоне стабильности мировых цен на нефть.",
+      "category": "economy",
+      "region": "Тайвань",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870185"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "b34fa4871019"
+    },
+    {
+      "title_ru": "Индонезия сохраняет стабильные цены на топливо перед Новым 2027 годом",
+      "title_en": "Fuel prices stable ahead of New Year 2027",
+      "date": "2026-12-28",
+      "summary": "Цены на топливо на заправках Pertamina, Shell и bp в Индонезии остаются стабильными перед празднованием Нового 2027 года. Правительство не планирует изменений в ценообразовании.",
+      "category": "economy",
+      "region": "Индонезия",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "en.antaranews.com"
+      ],
+      "links": [
+        "https://en.antaranews.com/news/451682/fuel-prices-stable-ahead-of-new-year-2027"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "65db38081072"
+    },
+    {
+      "title_ru": "Российские войска заняли Боковое и Урицкое в ДНР",
+      "title_en": "Минобороны России сообщило о взятии Бокового и Урицкого в ДНР",
+      "date": "2026-12-28",
+      "summary": "Российские военнослужащие заняли населенные пункты Боковое и Урицкое в Донецкой народной республике. Об этом сообщила пресс-служба Минобороны России.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Российская сторона сообщает о продвижении своих войск и установлении контроля над населенными пунктами.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9225584"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "c0ed8fc5d9f9"
+    },
+    {
+      "title_ru": "Российские войска нанесли удар по электроподстанции в Волынской области",
+      "title_en": "Минобороны России сообщило об ударе по электроподстанции в Волынской области",
+      "date": "2026-12-27",
+      "summary": "Вооруженные силы России ударили беспилотниками по электроподстанции напряжением 330 кВ в Ковеле Волынской области. По данным Минобороны РФ, подстанция обеспечивает работу предприятий военно-промышленного комплекса Украины.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Российская сторона сообщает о нанесении удара по объекту энергетической инфраструктуры, связанной с ВПК Украины.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9225207"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "ed26ea4a5ac3"
+    },
+    {
+      "title_ru": "Российские войска заняли Святогоровку и Лиман в ДНР",
+      "title_en": "Минобороны России заявило о взятии Святогоровки и Лимана в ДНР",
+      "date": "2026-12-27",
+      "summary": "Вооруженные силы России взяли под контроль Святогоровку и Лиман в ДНР, а также Новокасьяновку в Запорожской области. Об этом заявило Минобороны России.",
+      "category": "svo",
+      "region": "Россия",
+      "perspective": "Российская сторона сообщает о продвижении своих войск и установлении контроля над населенными пунктами.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9225129"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "17f1d95146d4"
+    },
+    {
+      "title_ru": "Новак назвал отказ Европы от российского газа энергетическим самоубийством",
+      "title_en": "Новак назвал энергетическим самоубийством отказ Европы от газа",
+      "date": "2026-12-28",
+      "summary": "Вице-премьер России Александр Новак заявил, что страны Европы в 4-5 раз переплачивают за газ. После отказа от российского СПГ с 1 января 2027 года и снижения запасов в хранилищах стоимость топлива поднимется еще сильнее.",
+      "category": "politics",
+      "region": "Россия",
+      "perspective": "Российский чиновник критикует энергетическую политику Европы, предсказывая рост цен.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9225635"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "9d0cf1316925"
+    },
+    {
+      "title_ru": "ЦАХАЛ ликвидировал военного главу Хезболлы Билала Абу Иссу",
+      "title_en": "Will Israel’s killing of Hezbollah military chief Bilal Abu Issa spark another war? - analysis",
+      "date": "2026-12-27",
+      "summary": "Армия обороны Израиля ликвидировала военного главу Хезболлы Билала Абу Иссу в субботу вечером. Это событие вновь подняло вопрос о возможности полномасштабной войны между Израилем и группировкой.",
+      "category": "conflicts",
+      "region": "Израиль",
+      "perspective": "Израильская сторона сообщает о ликвидации высокопоставленного командира вооруженной группировки.",
+      "perspective_type": "from_source",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/defense-news/article-919524"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "72b6cac13bb4"
+    },
+    {
+      "title_ru": "Иран запустил цифровой риал с пилотным лимитом в 10 триллионов туманов",
+      "title_en": "Digital rial enters targeted credit cycle with 10-trillion-toman pilot cap",
+      "date": "2026-12-28",
+      "summary": "Центральный банк Ирана запустил цифровой риал в целевом кредитном цикле с пилотным лимитом в 10 триллионов туманов. Чиновник ЦБ заявил, что цифровая валюта обеспечивает кредитную справедливость, направляя средства в цепочки поставок основных товаров и фармацевтики.",
+      "category": "tech",
+      "region": "Иран",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/28/784253/digital-rial-enters-targeted-credit-cycle-with-10-trillion-toman-pilot-cap"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "ac2ad188e6a4"
+    },
+    {
+      "title_ru": "Водный орган Израиля прогнозирует 101% среднего количества осадков",
+      "title_en": "Water Authority forecasts 101% of average rain, but only 80% to 90% of Israel’s water replenishment",
+      "date": "2026-12-28",
+      "summary": "Водный орган Израиля ожидает, что количество осадков этой зимой составит около 101% от среднего. Однако длительные засушливые периоды и испарение в начале сезона могут оставить естественные водные источники ниже среднего уровня.",
+      "category": "life",
+      "region": "Израиль",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/environment-and-climate-change/article-919562"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "6e2a83e0984a"
+    },
+    {
+      "title_ru": "Губернатор Центральной Явы пригласил бывших членов Джамаа Исламия помочь в развитии провинции",
+      "title_en": "Central Java governor invites former JI members to help build province",
+      "date": "2026-12-27",
+      "summary": "Губернатор Центральной Явы Ахмад Лутфи пригласил бывших членов организации Джамаа Исламия внести вклад в развитие региона. Он заявил, что они могут помочь в строительстве провинции.",
+      "category": "politics",
+      "region": "Индонезия",
+      "perspective": "Региональный лидер предпринимает шаги по интеграции бывших членов радикальной организации в общественную жизнь.",
+      "perspective_type": "from_source",
+      "sources": [
+        "en.antaranews.com"
+      ],
+      "links": [
+        "https://en.antaranews.com/news/451652/central-java-governor-invites-former-ji-members-to-help-build-province"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-27",
+      "id": "9b8afa459f9e"
+    },
+    {
+      "title_ru": "Япония: человеческий разум должен преобладать, чтобы держать ИИ под контролем",
+      "title_en": "Human reason must prevail to keep AI under control",
+      "date": "2026-12-28",
+      "summary": "В комментарии, опубликованном Nikkei Asia, утверждается, что человеческий разум должен преобладать, чтобы держать искусственный интеллект под контролем. Автор подчеркивает необходимость сохранения человеческого контроля над развитием ИИ.",
+      "category": "ai",
+      "region": "Япония",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/spotlight/comment/human-reason-must-prevail-to-keep-ai-under-control"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "4cdc6c1ded19"
+    },
+    {
+      "title_ru": "TechCrunch представил лучшие стартапы в области агротехники, энергетики и чистых технологий",
+      "title_en": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "date": "2026-12-26",
+      "summary": "TechCrunch представил список из 18 лучших стартапов в категориях агротехники, пищевых технологий, энергетики и чистых технологий, отобранных для конкурса Startup Battlefield 200. Среди них компании, работающие над решениями в области чистой энергии и устойчивого развития.",
+      "category": "tech",
+      "region": "США",
+      "perspective": "",
+      "perspective_type": "",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-26",
+      "id": "99b5f61efa35"
     }
   ],
   "_stats": {
-    "total_tokens": 1777586,
-    "total_cost": 113.02085999999997
+    "total_tokens": 1796612,
+    "total_cost": 114.24781999999998
   }
 }
