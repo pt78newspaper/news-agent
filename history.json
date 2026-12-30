@@ -17,165 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Центробанк Тайваня предупредил о растущих рисках для экономики от ИИ",
-      "title_en": "Central bank warns of growing AI headwinds",
-      "date": "2026-12-22",
-      "summary": "Центральный банк Тайваня выпустил предупреждение о растущих экономических рисках, связанных с развитием искусственного интеллекта. В заявлении отмечены потенциальные вызовы для финансовой стабильности и рынка труда.",
-      "category": "ai",
-      "region": "Тайвань",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/biz/archives/2026/12/22/2003869870"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "caf27dc5127c"
-    },
-    {
-      "title_ru": "Взрывы произошли в Чугуеве",
-      "title_en": "Explosions occurred in Chuguev",
-      "date": "2026-12-22",
-      "summary": "В городе Чугуев произошли взрывы. Подробности инцидента не приводятся, информация поступает от официальных источников.",
-      "category": "life",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/proisshestviya/28442087"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "dcf4f8e8ed16"
-    },
-    {
-      "title_ru": "Генконсульство РФ в Хургаде не получало обращений из-за отравления туристов",
-      "title_en": "Russian Consulate General in Hurghada has not received appeals due to tourist poisoning",
-      "date": "2026-12-22",
-      "summary": "Российское дипломатическое представительство в Хургаде заявило, что не получало обращений по поводу массовых отравлений туристов. По информации туристических компаний и страховых ассистентов, массовых жалоб не зарегистрировано.",
-      "category": "life",
-      "region": "Египет",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/obschestvo/28442185"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "adbb1feebada"
-    },
-    {
-      "title_ru": "Конгрессмены США призвали продать Украине не менее 100 истребителей F-16",
-      "title_en": "US congressmen call for selling Ukraine at least 100 F-16 fighters",
-      "date": "2026-12-22",
-      "summary": "Группа из более чем 60 законодателей Конгресса США направила письмо госсекретарю Марко Рубио и министру обороны Питу Хегсету с предложением организовать продажу Украине дополнительных истребителей F-16 в количестве не менее 100 единиц.",
-      "category": "svo",
-      "region": "США",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9205316"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "ab8cfe81adb6"
-    },
-    {
-      "title_ru": "Оренбургская область разместила облигации на 5 млрд рублей",
-      "title_en": "Orenburg region placed bonds for 5 billion rubles",
-      "date": "2026-12-22",
-      "summary": "Оренбургская область впервые за 10 лет разместила региональные ценные бумаги на сумму 5 млрд рублей. Выпуск облигаций направлен на финансирование региональных проектов.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/ekonomika/28442103"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "99adf14fbd59"
-    },
-    {
-      "title_ru": "В Забайкалье необходимо более 90 млрд рублей на расселение аварийного жилья",
-      "title_en": "Trans-Baikal region needs over 90 billion rubles for emergency housing resettlement",
-      "date": "2026-12-22",
-      "summary": "В Забайкальском крае требуется более 90 млрд рублей на расселение аварийного жилья, в котором проживает более 26 тысяч граждан. Финансирование необходимо для реализации программы переселения.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "tass.ru"
-      ],
-      "links": [
-        "https://tass.ru/nedvizhimost/28442145"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "4628a38d1372"
-    },
-    {
-      "title_ru": "Верховный суд Бразилии одобрил сделку по урегулированию долга Рондонии на 177 млн долларов",
-      "title_en": "Supreme Court Approves US$177M Rondônia Deal",
-      "date": "2026-12-22",
-      "summary": "Верховный суд Бразилии одобрил соглашение, позволяющее федеральному правительству урегулировать долг в размере 177 млн долларов перед штатом Рондония путём сокращения собственного федерального долга штата.",
-      "category": "politics",
-      "region": "Бразилия",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/brazil-supreme-court-approves-rondonia-federal-debt-settlement-2026/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "6817910a362f"
-    },
-    {
-      "title_ru": "Колумбия может закрыть памятник мира 'Фрагменты', созданный из 9000 переплавленных стволов",
-      "title_en": "Colombia May be Closing 'Fragmentos,' a Peace Monument Made of 9,000 Melted Guns",
-      "date": "2026-12-22",
-      "summary": "Колумбия рассматривает возможность закрытия памятника мира 'Фрагменты' работы Дорис Сальседо, созданного из 9000 переплавленных стволов оружия повстанческой армии. Инсталляция посвящена мирному соглашению.",
-      "category": "culture",
-      "region": "Колумбия",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "3090a53dfe02"
-    },
-    {
-      "title_ru": "SpaceX впервые вернула обе ступени ракеты Starship",
-      "title_en": "SpaceX recovered Starship and its booster together for the first time",
-      "date": "2026-12-22",
-      "summary": "Компания SpaceX в ходе 16-го испытательного полета ракеты Starship впервые успешно вернула обе ступени — ускоритель Super Heavy и корабль Starship. Корабль Ship 43 был пойман механическими манипуляторами стартовой башни на базе Starbase в Техасе.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "techcrunch.com",
-        "www.kommersant.ru",
-        "tass.ru",
-        "www.france24.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-        "https://www.kommersant.ru/doc/9206477",
-        "https://tass.ru/kosmos/28446325",
-        "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "6df878c27440"
-    },
-    {
       "title_ru": "Honda сворачивает проекты с GM по мере роста потребности в новых альянсах",
       "title_en": "Honda's GM projects wind down as need for new alliances grows",
       "date": "2026-12-23",
@@ -193,23 +34,6 @@
       "id": "0be4f3eb1c8d"
     },
     {
-      "title_ru": "ИИ-подвеска Friend's теперь выполняет поручения за 999 долларов в месяц",
-      "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "date": "2026-12-22",
-      "summary": "Стартап Friend's добавил функции веб-браузинга и онлайн-покупок в свой ИИ-компаньон в виде подвески. Компания перешла на премиальную подписочную модель стоимостью 999 долларов в месяц.",
-      "category": "ai",
-      "region": "США",
-      "sources": [
-        "techcrunch.com"
-      ],
-      "links": [
-        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "96ef026e08b9"
-    },
-    {
       "title_ru": "В Австралии подросток предстал перед судом по делу об аварии со смертельным исходом",
       "title_en": "Teen charged over crash that killed pregnant woman faces court",
       "date": "2026-12-23",
@@ -225,40 +49,6 @@
       "is_development": false,
       "first_reported": "2026-12-23",
       "id": "4945a152ed89"
-    },
-    {
-      "title_ru": "В Турции при обрушении здания погибли два человека",
-      "title_en": "2 killed as apartment building undergoing reinforcement collapses in central Turkey",
-      "date": "2026-12-22",
-      "summary": "Два человека погибли и 11 были спасены после частичного обрушения шестиэтажного жилого дома в центральной турецкой провинции Конья. Здание находилось в процессе усиления конструкции.",
-      "category": "life",
-      "region": "Турция",
-      "sources": [
-        "www.turkishminute.com"
-      ],
-      "links": [
-        "https://www.turkishminute.com/2026/12/22/2-killed-as-apartment-building-undergoing-reinforcement-collapses-in-central-turkey/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "776ec380ce6a"
-    },
-    {
-      "title_ru": "Иран заявил о готовности использовать все средства для защиты граждан от атак США",
-      "title_en": "Iran to use all means to defend nationals, interests against US assassinations: Foreign Ministry",
-      "date": "2026-12-22",
-      "summary": "Министерство иностранных дел Ирана заявило, что будет использовать все средства для защиты своих граждан и интересов от атак США. В ведомстве отметили, что продолжающиеся атаки США подчеркивают необходимость укрепления оборонительных возможностей стран региона.",
-      "category": "conflicts",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/22/783792/foreign-ministry-iran-will-utilize-all-means-to-defend-nationals-rights-against-us-aggression"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "cc91df1e1ab5"
     },
     {
       "title_ru": "В Курской области за сутки сбили более 200 украинских беспилотников",
@@ -327,91 +117,6 @@
       "is_development": false,
       "first_reported": "2026-12-23",
       "id": "007854d1871b"
-    },
-    {
-      "title_ru": "Канцлер Мерц отказался от совместной рабочей группы по запрету АдГ",
-      "title_en": "Germany news: Merz rejects joint working group on AfD ban",
-      "date": "2026-12-22",
-      "summary": "Канцлер Германии Фридрих Мерц отклонил предложение о создании совместной рабочей группы на федеральном уровне для изучения возможного запрета правопопулистской партии \"Альтернатива для Германии\" (АдГ).",
-      "category": "politics",
-      "region": "Германия",
-      "sources": [
-        "rss.dw.com"
-      ],
-      "links": [
-        "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-xml-mrss"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "b7a6167d50af"
-    },
-    {
-      "title_ru": "Президент турецкой футбольной федерации заявил о намерении остаться в должности до июня",
-      "title_en": "Hacıosmanoğlu digs in, vows to stay on as TFF president until June",
-      "date": "2026-12-22",
-      "summary": "Президент Турецкой футбольной федерации Ибрагим Хаджыосманоглу объявил, что останется в должности до запланированного общего собрания федерации 19 июня, отклонив призывы к отставке.",
-      "category": "politics",
-      "region": "Турция",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/sports/football/haciosmanoglu-digs-in-vows-to-stay-on-as-tff-president-until-june"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "ecd677861e97"
-    },
-    {
-      "title_ru": "Иранский министр иностранных дел заявил, что каждое обвинение Израиля против Ирана является признанием",
-      "title_en": "Every Israeli accusation against Iran is a confession: Araghchi",
-      "date": "2026-12-22",
-      "summary": "Министр иностранных дел Ирана Хоссейн Амирабдоллахиан заявил, что \"израильские первопроходцы\" стремятся отвлечь внимание от собственных усилий режима по разработке химического и ядерного оружия, постоянно выдвигая обвинения против Ирана. Он назвал каждое израильское обвинение признанием.",
-      "category": "statement",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/22/783837/every-israeli-accusation-against-iran-is-a-confession-fm-araghchi"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "f4448016784e"
-    },
-    {
-      "title_ru": "ЕС выделил почти 1,2 млрд евро на безопасность границ в Турции",
-      "title_en": "EU allocates nearly €1.2 bln for border security in Turkey: German gov’t",
-      "date": "2026-12-22",
-      "summary": "Европейский союз выделил 1,19 миллиарда евро на безопасность границ, оборудование и наращивание потенциала в Турции в рамках программ финансирования на период 2021–2027 годов, согласно ответу правительства Германии.",
-      "category": "culture",
-      "region": "Турция",
-      "sources": [
-        "www.turkishminute.com"
-      ],
-      "links": [
-        "https://www.turkishminute.com/2026/12/22/eu-allocates-nearly-e1-2-bln-for-border-security-in-turkey-german-govt/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "568a3acf4daa"
-    },
-    {
-      "title_ru": "ИИ может помочь спасти климат или поддерживать добычу нефти",
-      "title_en": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
-      "date": "2026-12-22",
-      "summary": "Технологические лидеры ранее продвигали ИИ как мощный инструмент борьбы с глобальным потеплением. Однако нефтяные компании теперь используют его для более быстрой и дешевой добычи ископаемого топлива, что может привести к увеличению выбросов.",
-      "category": "ecology",
-      "region": "Мир",
-      "sources": [
-        "rss.nytimes.com"
-      ],
-      "links": [
-        "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "e56c4034915e"
     },
     {
       "title_ru": "Исследователи выяснили механизм устойчивости туберкулеза к антибиотикам",
@@ -567,23 +272,6 @@
       "is_development": false,
       "first_reported": "2026-12-24",
       "id": "064105396e9f"
-    },
-    {
-      "title_ru": "«Газпром» повысил прогноз EBITDA по итогам 2026 года до 4 трлн рублей",
-      "title_en": "Gazprom raised EBITDA forecast for 2026 to 4 trillion rubles",
-      "date": "2026-12-22",
-      "summary": "Компания «Газпром» ожидает, что по итогам 2026 года показатель EBITDA достигнет рекордных 4 трлн рублей. В 2027 году показатель составит не менее 3,5 трлн рублей.",
-      "category": "economy",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9206262"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-22",
-      "id": "d6becfbeaf4d"
     },
     {
       "title_ru": "Toyota планирует увеличить производство автомобилей до 10 млн в год к 2027 году",
@@ -1891,10 +1579,301 @@
       "is_development": false,
       "first_reported": "2026-12-29",
       "id": "4ee00277e529"
+    },
+    {
+      "title_ru": "Южная Корея вводит новую визовую политику для привлечения иностранных талантов",
+      "title_en": "Seoul to introduce new student visa policy to cultivate foreign talent, meet local labor needs",
+      "date": "2026-12-30",
+      "summary": "Южная Корея планирует ввести новую визовую политику для иностранных студентов, чтобы привлечь таланты и удовлетворить потребности местного рынка труда. Решение направлено на решение кадрового дефицита.",
+      "category": "tech",
+      "region": "Южная Корея",
+      "sources": [
+        "en.yna.co.kr"
+      ],
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261230006900315"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "cb4a467d03f3"
+    },
+    {
+      "title_ru": "Японская Eisai выводит на китайский рынок инъекционный препарат от болезни Альцгеймера для домашнего применения",
+      "title_en": "Japan's Eisai debuts at-home injectable Alzheimer's drug in China",
+      "date": "2026-12-30",
+      "summary": "Японская фармацевтическая компания Eisai начала продажи инъекционного препарата от болезни Альцгеймера для домашнего применения на рынке Китая. Препарат предназначен для самостоятельного введения пациентами.",
+      "category": "tech",
+      "region": "Китай",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/pharmaceuticals/japan-s-eisai-debuts-at-home-injectable-alzheimer-s-drug-in-china"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "0685ec6f8b43"
+    },
+    {
+      "title_ru": "Китайские исследователи извлекли радий-226 из урановой руды для производства противораковых препаратов",
+      "title_en": "В Китае из урана извлекли сырье для препаратов против рака",
+      "date": "2026-12-30",
+      "summary": "Исследовательская группа из Южно-Китайского университета извлекла 55,27 мг радия-226 с чистотой свыше 99,5% из урановой руды. Радий-226 является ключевым сырьем для производства радиофармацевтических препаратов против рака.",
+      "category": "tech",
+      "region": "Китай",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9226858"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "77997fba5ff2"
+    },
+    {
+      "title_ru": "Исследователи изучили солому в штукатурке для определения времени запечатывания китайской пещеры-библиотеки",
+      "title_en": "Солома опровергла гипотезу о том, почему замуровали китайскую «пещеру-библиотеку»",
+      "date": "2026-12-29",
+      "summary": "Международная группа ученых изучила солому в слоях штукатурки в пещере древнекитайского храмового комплекса Могао. Анализ позволил определить время запечатывания пещеры, где хранятся тысячи средневековых рукописей.",
+      "category": "tech",
+      "region": "Китай",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/archeology/soloma-pomogla-vyyasnit"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-29",
+      "id": "cc24d01ab65b"
+    },
+    {
+      "title_ru": "Израильский ученый оспорил исследование об «стирании палестинцев» в ИИ, введя термин «рекурсивное отравление знаний»",
+      "title_en": "'Wikipedia is not a public opinion poll': Haifa scholar challenges Palestinian erasure study",
+      "date": "2026-12-30",
+      "summary": "Доктор Шломит Ахарони Лир повторно проанализировала 80 ответов ИИ и шесть наборов данных, оспорив исследование об «стирании палестинцев». Она ввела термин «рекурсивное отравление знаний» для описания процесса искажения информации в ИИ.",
+      "category": "ai",
+      "region": "Израиль",
+      "sources": [
+        "www.jpost.com"
+      ],
+      "links": [
+        "https://www.jpost.com/israel-news/article-919781"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "b374824e0294"
+    },
+    {
+      "title_ru": "Квинсленд переживает пик сильной жары с температурами выше 40 градусов",
+      "title_en": "Queensland swelters through peak of severe heatwave",
+      "date": "2026-12-30",
+      "summary": "В штате Квинсленд, Австралия, температура поднялась до середины 40-х градусов по Цельсию. Жители ищут спасения от жары на катках и в бассейнах.",
+      "category": "life",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/queensland-swelters-through-peak-of-severe-heatwave-20261230-p61pf8.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "9d396bb228df"
+    },
+    {
+      "title_ru": "Бразильский футболист пропал после смертельной аварии на лодке у побережья Рио-де-Жанейро",
+      "title_en": "Brazilian player Diogenes missing after fatal boat accident",
+      "date": "2026-12-30",
+      "summary": "Вратарь футбольного клуба «Сантос» Диогенес Винисиус да Силва пропал после аварии на лодке к востоку от Рио-де-Жанейро. В результате инцидента погибли три человека.",
+      "category": "life",
+      "region": "Бразилия",
+      "sources": [
+        "feeds.bbci.co.uk"
+      ],
+      "links": [
+        "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "99056a450989"
+    },
+    {
+      "title_ru": "Иракское движение сопротивления «Катаиб Хезболла» заявило о необходимости разрешать разногласия с правительством через госинституты",
+      "title_en": "Kata’ib Hezbollah: Differences with Iraqi government must be resolved through state institutions",
+      "date": "2026-12-30",
+      "summary": "Иракское движение сопротивления «Катаиб Хезболла» заявило, что любые разногласия с правительством в Багдаде должны разрешаться через государственные институты. Заявление последовало после встречи секретаря организации с премьер-министром.",
+      "category": "conflicts",
+      "region": "Ирак",
+      "perspective": "Движение заявляет о приверженности институциональным методам разрешения конфликтов с центральным правительством.",
+      "perspective_type": "from_source",
+      "sources": [
+        "en.irna.ir"
+      ],
+      "links": [
+        "https://en.irna.ir/news/86363297/Kata-ib-Hezbollah-Differences-with-Iraqi-government-must-be"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "ad692ad1bd12"
+    },
+    {
+      "title_ru": "В Курской области поврежден энергообъект, четыре района остались без электроснабжения после атаки ВСУ",
+      "title_en": "Четыре района Курской области обесточены из-за атаки ВСУ",
+      "date": "2026-12-30",
+      "summary": "В результате атаки ВСУ на город Льгов в Курской области поврежден объект энергетики. Электроснабжение нарушено в самом Льгове, а также в Льговском, Рыльском, Хомутовском и Конышевском районах.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9227049"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "921e0abf3f99"
+    },
+    {
+      "title_ru": "В Невинномысске введен режим ЧС после массированной атаки беспилотников",
+      "title_en": "В Невинномыскe объявили режим ЧС после атаки беспилотников",
+      "date": "2026-12-28",
+      "summary": "Власти города Невинномысска Ставропольского края ввели режим чрезвычайной ситуации после массированной атаки беспилотников. Соответствующее постановление опубликовано на сайте городской администрации.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9225727"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-28",
+      "id": "f0ecc92e0d2a"
+    },
+    {
+      "title_ru": "Японские автопроизводители впервые продадут в Индии больше автомобилей, чем в Китае",
+      "title_en": "Japan automakers set to sell more cars in India than China for 1st time",
+      "date": "2026-12-30",
+      "summary": "Японские автопроизводители впервые продадут в Индии больше автомобилей, чем в Китае. Продажи в Индии, по прогнозам, превысят китайские в текущем году.",
+      "category": "economy",
+      "region": "Япония",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/business/automobiles/japan-automakers-set-to-sell-more-cars-in-india-than-china-for-1st-time"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "2eba4c7f2f90"
+    },
+    {
+      "title_ru": "Бразильский экспорт на Кубу упал на 28% в 2026 году из-за санкций США",
+      "title_en": "Brazil Exports to Cuba Fall 28% in 2026",
+      "date": "2026-12-30",
+      "summary": "Бразилия продала товаров на сумму 184,9 млн долларов США Кубе с января по ноябрь 2026 года, что на 28,1% меньше, чем годом ранее. Снижение экспорта связано с американскими санкциями, которые отпугивают суда и банки.",
+      "category": "economy",
+      "region": "Бразилия",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/brazil-exports-to-cuba-fall-28-percent-2026/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "d37682affd0e"
+    },
+    {
+      "title_ru": "Франция перенесла даты президентских выборов 2027 года на 11 и 25 апреля",
+      "title_en": "2027 French presidential election: New voting dates bring fresh challenges",
+      "date": "2026-12-30",
+      "summary": "Франция перенесла даты президентских выборов 2027 года на 11 и 25 апреля, на неделю раньше первоначального графика. Это увеличивает промежуток между избранием преемника Эмманюэля Макрона и его официальным вступлением в должность.",
+      "category": "politics",
+      "region": "Франция",
+      "sources": [
+        "www.lemonde.fr"
+      ],
+      "links": [
+        "https://www.lemonde.fr/en/politics/article/2026/12/30/2027-french-presidential-election-new-voting-dates-bring-fresh-challenges_6816163_5.html"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "d97cdb3a9aa8"
+    },
+    {
+      "title_ru": "Президент Индонезии призвал родителей оберегать молодежь от наркотиков",
+      "title_en": "Prabowo urges parents to guard youth against drugs, fishers to watch",
+      "date": "2026-12-29",
+      "summary": "Президент Индонезии Прабово Субианто призвал родителей внимательно следить за своими детьми и сообщать о подозрительной деятельности, связанной с наркотиками. Он также обратился к рыбакам с просьбой следить за морскими границами.",
+      "category": "politics",
+      "region": "Индонезия",
+      "sources": [
+        "en.antaranews.com"
+      ],
+      "links": [
+        "https://en.antaranews.com/news/451892/prabowo-urges-parents-to-guard-youth-against-drugs-fishers-to-watch"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-29",
+      "id": "48fa7d84dafc"
+    },
+    {
+      "title_ru": "В Вене прошла демонстрация солидарности с Кубой у посольства США",
+      "title_en": "People in Vienna march in solidarity with Cuba",
+      "date": "2026-12-30",
+      "summary": "В столице Австрии Вене демонстранты прошли маршем через центр города к посольству США, чтобы выразить солидарность с Кубой. Акция была направлена на поддержку острова.",
+      "category": "politics",
+      "region": "Австрия",
+      "sources": [
+        "www.presstv.ir"
+      ],
+      "links": [
+        "https://presstv.co.uk/Detail/2026/12/29/784352/people-in-vienna-march-in-solidarity-with-cuba"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "a3aea637891f"
+    },
+    {
+      "title_ru": "Россия разделяет озабоченность Таджикистана угрозами со стороны Афганистана для ОДКБ",
+      "title_en": "Russia shares Dushanbe's concerns over threats from Afghanistan to CSTO — diplomat",
+      "date": "2026-12-30",
+      "summary": "Заместитель министра иностранных дел России Александр Панкин заявил, что Москва разделяет озабоченность Душанбе угрозами со стороны Афганистана для ОДКБ. Россия неоднократно подчеркивала поддержку приоритетов Таджикистана во время его председательства в организации в 2027 году.",
+      "category": "politics",
+      "region": "Россия",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/politics/2243343"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-30",
+      "id": "e75e4553b78d"
+    },
+    {
+      "title_ru": "Спутниковая компания SpaceX принесла большие доходы инвесторам Future Ventures",
+      "title_en": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "date": "2026-12-29",
+      "summary": "Стив Джурветсон и Марианна Саенко принесли своим инвесторам в Future Ventures значительную прибыль, в основном благодаря успехам SpaceX. Несмотря на растущий интерес новых инвесторов, основатели сохраняют свой новый фонд небольшим.",
+      "category": "tech",
+      "region": "США",
+      "sources": [
+        "techcrunch.com"
+      ],
+      "links": [
+        "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
+      ],
+      "is_development": false,
+      "first_reported": "2026-12-29",
+      "id": "57020dbeb5f8"
     }
   ],
   "_stats": {
-    "total_tokens": 1815375,
-    "total_cost": 115.44629999999998
+    "total_tokens": 1835243,
+    "total_cost": 116.71689999999998
   }
 }
