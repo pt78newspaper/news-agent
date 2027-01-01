@@ -17,142 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "Исследователи выяснили механизм устойчивости туберкулеза к антибиотикам",
-      "title_en": "Researchers saw how mutation in mysterious enzyme of tuberculosis pathogen hinders antibiotic work",
-      "date": "2026-12-24",
-      "summary": "Международный коллектив ученых из МФТИ, Сколтеха и других центров выяснил, как частая мутация в малоизученном ферменте Mycobacterium tuberculosis влияет на его взаимодействие с рифампицином. Это объясняет механизм устойчивости возбудителя туберкулеза к антибиотикам.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/column/mutatsiya-v-zagadochnom-fermente"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "2e0d610620cb"
-    },
-    {
-      "title_ru": "Смертность от оползня в Перу, связанного с Эль-Ниньо, достигла 61 человека",
-      "title_en": "Death toll from Peru's El Nino-linked mudslide climbs to 61",
-      "date": "2026-12-24",
-      "summary": "Число погибших в результате оползня, вызванного дождями из-за феномена Эль-Ниньо в юго-восточном Перу, достигло 61 человека. Оползень обрушился на дорогу, накрыв несколько транспортных средств.",
-      "category": "life",
-      "region": "Перу",
-      "sources": [
-        "www.dailysabah.com"
-      ],
-      "links": [
-        "https://www.dailysabah.com/world/americas/death-toll-from-perus-el-nino-linked-mudslide-climbs-to-61"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "90690029b2c0"
-    },
-    {
-      "title_ru": "ЦАХАЛ ликвидировал боевика ХАМАС, причастного к похищению трех солдат 7 октября",
-      "title_en": "IDF kills Hamas terrorist linked to kidnapping three soldiers during Oct. 7 massacre",
-      "date": "2026-12-24",
-      "summary": "Армия обороны Израиля ликвидировала боевика ХАМАС по имени Абу Махди, который участвовал в похищении трех израильских солдат из офисов Администрации по координации и связи в Газе во время событий 7 октября.",
-      "category": "conflicts",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/defense-news/article-919207"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "1af63a240109"
-    },
-    {
-      "title_ru": "ЦАХАЛ усилил безопасность вокруг Вифлеема на фоне восстановления рождественского туризма",
-      "title_en": "IDF bolsters security around Bethlehem as Christmas tourism shows signs of recovery",
-      "date": "2026-12-24",
-      "summary": "Армия обороны Израиля усилила меры безопасности вокруг Вифлеема в преддверии Рождества. Инциденты вызвали опасения, что атаки на святые места могут быстро перерасти в более широкие кризисы.",
-      "category": "conflicts",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/defense-news/article-919226"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "8f1631d334ec"
-    },
-    {
-      "title_ru": "Президенты Молдавии и Румынии обсудили возможность объединения двух стран",
-      "title_en": "Presidents of Moldova and Romania discussed unification of two countries",
-      "date": "2026-12-24",
-      "summary": "Президент Молдавии Майя Санду сообщила, что обсуждала со своим румынским коллегой Никушором Даном возможность объединения двух государств. Об этом она рассказала в эфире телеканала TVR Moldova.",
-      "category": "politics",
-      "region": "Молдавия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9207540"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "064105396e9f"
-    },
-    {
-      "title_ru": "Медный рудник Los Bronces в Чили останется закрытым до середины января",
-      "title_en": "Chile Copper Mine to Stay Shut Into January",
-      "date": "2026-12-24",
-      "summary": "Компания Anglo American объявила, что ее медный рудник Los Bronces в Чили останется приостановленным на 15 рабочих дней с 24 декабря, примерно до середины января.",
-      "category": "economy",
-      "region": "Чили",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/chile-los-bronces-copper-mine-shut-15-business-days/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "b5eadfe68702"
-    },
-    {
-      "title_ru": "Сенатор США предупредил об отсутствии угрозы со стороны Кубы",
-      "title_en": "US mulls military aggression against Cuba despite calls for caution: Report",
-      "date": "2026-12-24",
-      "summary": "Сенатор США Джерри Моран заявил, что нет никаких признаков того, что Куба представляет непосредственную угрозу для Соединенных Штатов. Это прозвучало в контексте сообщений о возможной военной агрессии США против Кубы.",
-      "category": "statement",
-      "region": "США",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/24/783952/us-mulls-military-aggression-against-cuba-despite-calls-for-caution-report"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "5301a9298225"
-    },
-    {
-      "title_ru": "Михаил Русый рассказал о ходе программы развития Припятского Полесья",
-      "title_en": "Bridge, hospitals, MTC: Rusy told about the progress of the program for the development of the Pripyat Polesie",
-      "date": "2026-12-24",
-      "summary": "Михаил Русый отметил, что юго-западный регион Беларуси демонстрирует позитивную динамику и завершает 2026-й с хорошими результатами. В рамках программы развития Припятского Полесья ведутся работы по строительству моста, больниц и МТК.",
-      "category": "ecology",
-      "region": "Беларусь",
-      "sources": [
-        "www.belta.by"
-      ],
-      "links": [
-        "https://belta.by/regions/view/most-bolnitsy-mtk-rusyj-rasskazal-o-hode-programmy-razvitija-pripjatskogo-polesjja-817151-2026/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "de6bb871fc3b"
-    },
-    {
       "title_ru": "США предложили правила импорта компонентов для энергосетей",
       "title_en": "US proposes rules on importing parts for power grids",
       "date": "2026-12-25",
@@ -253,23 +117,6 @@
       "is_development": true,
       "first_reported": "2026-12-25",
       "id": "d489bf9415a0"
-    },
-    {
-      "title_ru": "Израильский министр заявил о готовности действовать после убийства иранского химического оружия",
-      "title_en": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
-      "date": "2026-12-24",
-      "summary": "Министр обороны Израиля Авигдор Либерман заявил, что страна 'сделает то, что необходимо' после ликвидации главы программы химического оружия Ирана. Он также отметил, что Франция и другие страны могут развернуть миротворцев на границе Ливана и Сирии.",
-      "category": "statement",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/defense-news/article-919321"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "1c5eedb7f86a"
     },
     {
       "title_ru": "Тайвань передал 228 тонн риса Сомалиленду",
@@ -392,23 +239,6 @@
       "id": "5c5fc1cfe9f7"
     },
     {
-      "title_ru": "Иранские силы сбили 61-й американский беспилотник MQ-9 в Персидском заливе",
-      "title_en": "IRGC brings down 61st US MQ-9 drone after 90-minute electronic warfare op",
-      "date": "2026-12-24",
-      "summary": "Корпус стражей исламской революции Ирана сбил 61-й американский беспилотник MQ-9 Reaper в Персидском заливе. Операция по перехвату заняла 90 минут и включала электронную борьбу.",
-      "category": "conflicts",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/24/783997/irgc-brings-down-61st-us-mq-9-drone-after-90-minute-electronic-warfare-operation"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "eb8991443140"
-    },
-    {
       "title_ru": "Израильские силы отследили воздушные шары с наркотиками из Египта",
       "title_en": "Drug-carrying balloons cross from Egypt into Israel, land near Nahal Oz, IDF says",
       "date": "2026-12-26",
@@ -526,23 +356,6 @@
       "is_development": false,
       "first_reported": "2026-12-25",
       "id": "979115b469bf"
-    },
-    {
-      "title_ru": "Российский бизнес предложил изменить экологические нормы для ЦОДов в шахтах",
-      "title_en": "Шохин: бизнес обсудил с Путиным смену экологических норм для ЦОДов в шахтах",
-      "date": "2026-12-24",
-      "summary": "Представители российского бизнеса на встрече с президентом Владимиром Путиным предложили изменить экологические нормы для размещения центров обработки данных в шахтах. Об этом сообщил уполномоченный по защите прав предпринимателей Александр Шохин.",
-      "category": "ecology",
-      "region": "Россия",
-      "sources": [
-        "www.kommersant.ru"
-      ],
-      "links": [
-        "https://www.kommersant.ru/doc/9208130"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-24",
-      "id": "daf8c8079149"
     },
     {
       "title_ru": "Россия провела 20-й космический пуск с начала года",
