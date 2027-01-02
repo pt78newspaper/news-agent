@@ -17,125 +17,6 @@
       "id": "6a433d7a6e57"
     },
     {
-      "title_ru": "США предложили правила импорта компонентов для энергосетей",
-      "title_en": "US proposes rules on importing parts for power grids",
-      "date": "2026-12-25",
-      "summary": "Администрация США предложила новые правила импорта компонентов для энергетических сетей. Решение направлено на регулирование поставок критически важного оборудования.",
-      "category": "tech",
-      "region": "США",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870046"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "5f39dab4ad0d"
-    },
-    {
-      "title_ru": "Российские исследователи разработали систему проверки выводов нейросетей",
-      "title_en": "Researchers from Russia learned to detect when a neural network passes off an assumption as a fact",
-      "date": "2026-12-25",
-      "summary": "Ученые из лаборатории МФТИ и университета Иннополис создали систему MetaPCR-LLM. Она проверяет, насколько языковая модель вправе опираться на предыдущий вывод при многошаговом рассуждении.",
-      "category": "ai",
-      "region": "Россия",
-      "sources": [
-        "naked-science.ru"
-      ],
-      "links": [
-        "https://naked-science.ru/article/column/predpolozhenie-za-fakt"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "37474696160d"
-    },
-    {
-      "title_ru": "В Судане продолжается гуманитарный кризис из-за войны",
-      "title_en": "Sudan tops IRC emergency watchlist as returning families struggle to survive",
-      "date": "2026-12-25",
-      "summary": "Война между суданской армией и парамилитарными формированиями Rapid Support Forces привела к углублению гуманитарного кризиса в стране. Международный комитет спасения включил Судан в список чрезвычайных ситуаций.",
-      "category": "conflicts",
-      "region": "Судан",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/23/783909/sudan-tops-irc-emergency-watchlist-as-returning-families-struggle-to-survive"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "d242a0febec2"
-    },
-    {
-      "title_ru": "Совфед РФ установил внесудебную блокировку сайтов с продажей закиси азота",
-      "title_en": "Sovfed established extrajudicial blocking of sites selling nitrous oxide",
-      "date": "2026-12-25",
-      "summary": "Совет Федерации РФ принял решение о внесудебной блокировке интернет-ресурсов, распространяющих закись азота. После внесения в реестр регулятор получит право блокировать такие сайты без решения суда.",
-      "category": "politics",
-      "region": "Россия",
-      "sources": [
-        "ria.ru"
-      ],
-      "links": [
-        "https://ria.ru/20261225/sovfed-2141269212.html"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "30ce79d89f79"
-    },
-    {
-      "title_ru": "Президент Бразилии пообещал бесплатный проезд в общественном транспорте по выходным",
-      "title_en": "Lula Promises Free Weekend Transit Next Year",
-      "date": "2026-12-25",
-      "summary": "Президент Бразилии Лула да Силва в рождественском обращении пообещал ввести бесплатный проезд в общественном транспорте по выходным с 2027 года. Реализация обещания зависит от одобрения Конгресса.",
-      "category": "politics",
-      "region": "Бразилия",
-      "sources": [
-        "riotimesonline.com"
-      ],
-      "links": [
-        "https://www.riotimesonline.com/lula-christmas-address-free-weekend-transit/"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "eb67b76003d5"
-    },
-    {
-      "title_ru": "Верховный суд Канады опубликовал хронологию кибератак 2026 года",
-      "title_en": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
-      "date": "2026-12-25",
-      "summary": "Верховный суд Канады обнародовал хронологию крупнейших кибератак 2026 года, затронувших канадские компании и государственные учреждения. Документ показывает масштаб утечек данных за год.",
-      "category": "politics",
-      "region": "Канада",
-      "sources": [
-        "www.cbc.ca"
-      ],
-      "links": [
-        "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss"
-      ],
-      "is_development": true,
-      "first_reported": "2026-12-25",
-      "id": "d489bf9415a0"
-    },
-    {
-      "title_ru": "Тайвань передал 228 тонн риса Сомалиленду",
-      "title_en": "Taiwan donates 228 tonnes of rice to Somaliland",
-      "date": "2026-12-25",
-      "summary": "Тайвань осуществил гуманитарную поставку 228 тонн риса непризнанной республике Сомалиленд. Это дипломатический жест поддержки со стороны Тайбэя.",
-      "category": "politics",
-      "region": "Тайвань",
-      "sources": [
-        "www.taipeitimes.com"
-      ],
-      "links": [
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870084"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "bdbe051677e8"
-    },
-    {
       "title_ru": "Япония планирует добычу редкоземельных металлов у острова Минамитори",
       "title_en": "Japan seeks to tap rare earths near Minamitori Island",
       "date": "2026-12-26",
@@ -152,40 +33,6 @@
       "first_reported": "2026-12-26",
       "id": "99330a043135",
       "last_reported": "2026-12-26"
-    },
-    {
-      "title_ru": "Россия ввела в эксплуатацию новые установки на НПЗ для увеличения переработки нефти",
-      "title_en": "Russia commissions new refinery units to increase primary oil refining volumes",
-      "date": "2026-12-25",
-      "summary": "В России введены в эксплуатацию новые установки на нефтеперерабатывающих заводах. Это позволит увеличить объемы первичной переработки нефти и улучшить ситуацию на внутреннем рынке.",
-      "category": "tech",
-      "region": "Россия",
-      "sources": [
-        "tass.com"
-      ],
-      "links": [
-        "https://tass.com/economy/2241251"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "2ae83e103523"
-    },
-    {
-      "title_ru": "Израильский депутат призвал создать глобальный исследовательский центр по согласованию ИИ",
-      "title_en": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
-      "date": "2026-12-25",
-      "summary": "Депутат Кнессета Нафтали Беннетт заявил, что ИИ может превзойти людей так же, как люди превосходят собак. Он призвал Израиль создать глобальный исследовательский центр по проблеме согласования ИИ.",
-      "category": "ai",
-      "region": "Израиль",
-      "sources": [
-        "www.jpost.com"
-      ],
-      "links": [
-        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "3aa29fbac7f4"
     },
     {
       "title_ru": "Исследование: популистские лидеры чаще угрожают применением военной силы",
@@ -339,23 +186,6 @@
       "is_development": false,
       "first_reported": "2026-12-26",
       "id": "56e2eb4dcd9e"
-    },
-    {
-      "title_ru": "Командующий КСИР предупредил врагов о беспрецедентных издержках за просчеты",
-      "title_en": "IRGC chief warns enemies of unprecedented cost for any miscalculation",
-      "date": "2026-12-25",
-      "summary": "Командующий Корпусом стражей исламской революции Ирана генерал-майор Ахмад Вахиди предупредил, что любой просчет врагов будет стоить им беспрецедентных издержек. Заявление сделано на 300-ю ночь публичных собраний.",
-      "category": "politics",
-      "region": "Иран",
-      "sources": [
-        "www.presstv.ir"
-      ],
-      "links": [
-        "https://presstv.co.uk/Detail/2026/12/25/784050/irgc-chief-warns-enemies-of-unprecedented-cost-for-any-miscalculation"
-      ],
-      "is_development": false,
-      "first_reported": "2026-12-25",
-      "id": "979115b469bf"
     },
     {
       "title_ru": "Россия провела 20-й космический пуск с начала года",
@@ -1426,10 +1256,390 @@
       "is_development": false,
       "first_reported": "2026-12-29",
       "id": "57020dbeb5f8"
+    },
+    {
+      "title_ru": "Тайвань прекращает строительство солнечных электростанций на водохранилищах",
+      "title_en": "No more reservoir solar plants to be built: agency",
+      "date": "2027-01-02",
+      "summary": "Тайваньские власти приняли решение о прекращении строительства солнечных электростанций на водохранилищах. Решение связано с экологическими соображениями и эффективностью использования водных ресурсов.",
+      "category": "tech",
+      "region": "Тайвань",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/taiwan/archives/2027/01/02/2003870494"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "55438b62005a"
+    },
+    {
+      "title_ru": "NASA показало видео изменения вида Луны с Земли за 2027 год",
+      "title_en": "NASA shows how the Moon's appearance from Earth will change in 2027",
+      "date": "2027-01-01",
+      "summary": "NASA создало видеоролик, демонстрирующий все фазы Луны за 2027 год. В январе лунный диск будет на 13,5% больше, чем в июле, из-за изменения расстояния между Землей и Луной.",
+      "category": "tech",
+      "region": "Мир",
+      "sources": [
+        "naked-science.ru"
+      ],
+      "links": [
+        "https://naked-science.ru/article/video/moon-2027"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "ac07d4319dcc"
+    },
+    {
+      "title_ru": "В Бразилии не могут восстановить электроснабжение после шторма",
+      "title_en": "No Date Yet to Restore Power in South Brazil",
+      "date": "2027-01-02",
+      "summary": "В Риу-Гранди-ду-Сул после шторма 30 декабря сохраняется отключение электроэнергии. Компания CEEE Equatorial не может назвать сроки восстановления электроснабжения.",
+      "category": "tech",
+      "region": "Бразилия",
+      "sources": [
+        "riotimesonline.com"
+      ],
+      "links": [
+        "https://www.riotimesonline.com/ceee-equatorial-no-date-restore-power-rio-grande-do-sul/"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "7b2f97155c6a"
+    },
+    {
+      "title_ru": "В Дудинке остались четыре дома без тепла после аварии",
+      "title_en": "Four houses remain without heating in Dudinka",
+      "date": "2027-01-01",
+      "summary": "В Дудинке Красноярского края после коммунальной аварии остались четыре жилых дома без теплоснабжения. К 1 января горячее водоснабжение восстановлено в 107 домах из 126.",
+      "category": "tech",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9227815"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "aacd9eb7ebd7"
+    },
+    {
+      "title_ru": "США и Тайвань подписали закон о сотрудничестве в космосе",
+      "title_en": "Trump signs NASA-Taiwan cooperation act into law",
+      "date": "2027-01-02",
+      "summary": "Президент США Дональд Трамп подписал закон о сотрудничестве NASA с Тайванем. Закон предусматривает совместные космические исследования и проекты.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870485"
+      ],
+      "perspective": "США рассматривают это как укрепление научного сотрудничества, Китай может расценивать как нарушение принципа одного Китая",
+      "perspective_type": "assumed",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "3c474a2197bb"
+    },
+    {
+      "title_ru": "Трамп возродил антикоммунистический закон времен холодной войны",
+      "title_en": "Trump revives anti-communist Cold War law",
+      "date": "2027-01-01",
+      "summary": "Президент США Дональд Трамп возродил редко используемый антикоммунистический закон времен холодной войны. Критики называют это атакой на свободу слова, Трамп заявляет о национальной безопасности.",
+      "category": "ai",
+      "region": "США",
+      "sources": [
+        "rss.dw.com"
+      ],
+      "links": [
+        "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-xml-mrss"
+      ],
+      "perspective": "Администрация Трампа рассматривает как меру национальной безопасности, критики видят угрозу свободе слова",
+      "perspective_type": "from_source",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "d3fba9990396"
+    },
+    {
+      "title_ru": "В Тайване обсуждают изменение пенсионного возраста",
+      "title_en": "Retirement age needs to change with society",
+      "date": "2027-01-02",
+      "summary": "В Тайване обсуждается необходимость изменения пенсионного возраста в связи с изменениями в обществе. Вопрос связан с демографическими изменениями и продолжительностью жизни.",
+      "category": "life",
+      "region": "Тайвань",
+      "sources": [
+        "www.taipeitimes.com"
+      ],
+      "links": [
+        "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870477"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "d603c9626b15"
+    },
+    {
+      "title_ru": "В Берлине в новогоднюю ночь задержали 409 человек",
+      "title_en": "409 people detained in Berlin on New Year's Eve",
+      "date": "2027-01-01",
+      "summary": "В ночь на 1 января 2027 года в Берлине полиция задержала 409 человек. Задержания связаны с нападениями на прохожих, неправильным обращением с пиротехникой, поджогами и нарушением законов об оружии.",
+      "category": "life",
+      "region": "Германия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9227813"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "2dbbd96621d3"
+    },
+    {
+      "title_ru": "В Австралии дерево упало на купающихся в национальном парке",
+      "title_en": "Victims recount terrifying moment tree hit swimmers",
+      "date": "2027-01-02",
+      "summary": "В национальном парке на Голд-Косте в Австралии упало дерево на купающихся. Несколько человек пострадали, двое из них описали свой ужасающий опыт.",
+      "category": "life",
+      "region": "Австралия",
+      "sources": [
+        "www.smh.com.au"
+      ],
+      "links": [
+        "https://www.smh.com.au/national/victims-recount-terrifying-moment-tree-hit-swimmers-20270102-p61ps3.html?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "42307734994f"
+    },
+    {
+      "title_ru": "Израиль нанес удары по университетам Ирана",
+      "title_en": "Three university centers targeted in US-Israeli attacks: Iranian official",
+      "date": "2027-01-02",
+      "summary": "Иранское министерство науки заявило, что несколько университетов и исследовательских центров страны стали целью последних атак США и Израиля. Среди целей - университеты в Ширазе и других городах.",
+      "category": "conflicts",
+      "region": "Иран",
+      "sources": [
+        "en.irna.ir"
+      ],
+      "links": [
+        "https://en.irna.ir/news/86366124/Three-university-centers-targeted-in-US-Israeli-attacks-Iranian"
+      ],
+      "perspective": "Иран рассматривает как атаку на образовательные учреждения, Израиль и США могут считать военными целями",
+      "perspective_type": "assumed",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "9abeb7d6bd3a"
+    },
+    {
+      "title_ru": "Взрывы произошли в нескольких городах Ирана",
+      "title_en": "Explosions hit several Iranian cities",
+      "date": "2027-01-02",
+      "summary": "Взрывы были зафиксированы в Машхаде, Тегеране, Исфахане, Казвине, Иламе и Мариване. Российские источники сообщают о взрывах в нескольких иранских городах.",
+      "category": "conflicts",
+      "region": "Иран",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/world/2244165"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "f6c3c42bf960"
+    },
+    {
+      "title_ru": "Турция осудила израильские атаки на южную Сирию",
+      "title_en": "Türkiye condemns Israeli attacks on southern Syria, urges pullout",
+      "date": "2026-12-31",
+      "summary": "Турция осудила последние израильские атаки на южную Сирию и призвала к выводу войск. Анкара предупредила, что продолжающиеся нарушения международного права рискуют дестабилизировать весь регион.",
+      "category": "conflicts",
+      "region": "Сирия",
+      "sources": [
+        "www.dailysabah.com"
+      ],
+      "links": [
+        "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israeli-attacks-on-southern-syria-urges-pullout"
+      ],
+      "perspective": "Турция рассматривает как нарушение международного права, Израиль может считать необходимыми мерами безопасности",
+      "perspective_type": "from_source",
+      "is_development": false,
+      "first_reported": "2026-12-31",
+      "id": "8fd138da1bd0"
+    },
+    {
+      "title_ru": "Новогоднее перемирие между Россией и Украиной завершилось",
+      "title_en": "New Year truce between Russia and Ukraine ends",
+      "date": "2027-01-01",
+      "summary": "48-часовое новогоднее перемирие между Россией и Украиной завершилось. Украина заявила о 4007 нарушениях режима прекращения огня со стороны России за период перемирия.",
+      "category": "svo",
+      "region": "Украина",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/defense/2244141"
+      ],
+      "perspective": "Россия и Украина обвиняют друг друга в нарушениях перемирия",
+      "perspective_type": "from_source",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "9a78220cc704"
+    },
+    {
+      "title_ru": "Россия предупредила Нидерланды о риске участия в конфликте",
+      "title_en": "Russia warns Netherlands of risk of becoming party to Ukraine conflict — envoy",
+      "date": "2027-01-01",
+      "summary": "Россия предупредила Нидерланды о риске стать стороной конфликта на Украине. Заявление связано с потенциальным участием сотрудников голландского оборонного производителя Destinus в атаках на российскую территорию.",
+      "category": "svo",
+      "region": "Россия",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/politics/2244097"
+      ],
+      "perspective": "Россия рассматривает как эскалацию, Нидерланды могут считать законной поддержкой Украины",
+      "perspective_type": "assumed",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "c8c71d47c6f8"
+    },
+    {
+      "title_ru": "Финляндия присоединилась к системе воздушного наблюдения НАТО",
+      "title_en": "Finland joins NATO's air surveillance system — news outlet",
+      "date": "2027-01-01",
+      "summary": "Финляндия получила доступ к общей системе воздушной обстановки НАТО. Система собирает данные с радаров, датчиков, спутников и самолетов дальнего радиолокационного обнаружения AWACS.",
+      "category": "svo",
+      "region": "Финляндия",
+      "sources": [
+        "tass.com"
+      ],
+      "links": [
+        "https://tass.com/world/2244133"
+      ],
+      "perspective": "НАТО рассматривает как укрепление обороны, Россия может считать угрозой своей безопасности",
+      "perspective_type": "assumed",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "dee45ebeb691"
+    },
+    {
+      "title_ru": "Глобальный договор о пластиковых отходах может исключить ограничения производства",
+      "title_en": "Global plastic waste treaty could exclude manufacturing curbs",
+      "date": "2027-01-02",
+      "summary": "Разрабатываемый глобальный договор о пластиковых отходах может исключить ограничения на производство пластика. Переговоры продолжаются, но промышленные лоббисты выступают против мер, затрагивающих производство.",
+      "category": "economy",
+      "region": "Мир",
+      "sources": [
+        "asia.nikkei.com"
+      ],
+      "links": [
+        "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "3d0357a5c509"
+    },
+    {
+      "title_ru": "В России с 1 января вступили в силу более 100 законов",
+      "title_en": "More than 100 laws came into force on January 1",
+      "date": "2027-01-01",
+      "summary": "С 1 января 2027 года в России начала действовать государственная система наблюдения за формированием стоимости социально значимых продовольственных товаров. Всего с начала года вступили в силу более 100 законов.",
+      "category": "economy",
+      "region": "Россия",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9227755"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "228b58c55a68"
+    },
+    {
+      "title_ru": "В состав Совета безопасности ООН вошли пять новых стран",
+      "title_en": "Five countries joined the UN Security Council",
+      "date": "2027-01-01",
+      "summary": "С января 2027 года в состав Совета безопасности ООН вошли Киргизия, Австрия, Португалия, Зимбабве, Тринидад и Тобаго. Они сменили Данию, Грецию, Пакистан, Панаму и Сомали.",
+      "category": "politics",
+      "region": "Мир",
+      "sources": [
+        "www.kommersant.ru"
+      ],
+      "links": [
+        "https://www.kommersant.ru/doc/9227702"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "a603c1263f09"
+    },
+    {
+      "title_ru": "Демократы планируют инициировать импичмент Трампа",
+      "title_en": "Democrats plan to initiate Trump impeachment on first day of new Congress",
+      "date": "2027-01-02",
+      "summary": "Конгрессмен-демократ Ро Кханна и новоизбранная член Палаты представителей Анджела Гонсалес-Торрес планируют инициировать процедуру импичмента президента США Дональда Трампа. Действия связаны с восстановлением американских авиаударов по Ирану.",
+      "category": "politics",
+      "region": "США",
+      "sources": [
+        "www.ukrinform.ua"
+      ],
+      "links": [
+        "https://www.ukrinform.ua/rubric-world/4201096-demokrati-planuut-iniciuvati-impicment-trampa-u-persij-den-roboti-novogo-kongresu.html"
+      ],
+      "perspective": "Демократы рассматривают как необходимую меру подотчетности, республиканцы могут считать политически мотивированной",
+      "perspective_type": "assumed",
+      "is_development": false,
+      "first_reported": "2027-01-02",
+      "id": "49adf2c27621"
+    },
+    {
+      "title_ru": "Папа Лев XIV призвал к миру в новогоднем обращении",
+      "title_en": "Pope Leo XIV appeals for peace in New Year's message",
+      "date": "2027-01-01",
+      "summary": "Папа Лев XIV в новогоднем обращении призвал к миру и гармонии в мире, который, по его словам, слишком часто сосредоточен на \"поклонении силе\". Он заявил, что \"жажда мира и свободы растет\".",
+      "category": "statement",
+      "region": "Ватикан",
+      "sources": [
+        "rss.nytimes.com"
+      ],
+      "links": [
+        "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html"
+      ],
+      "perspective": "",
+      "perspective_type": "",
+      "is_development": false,
+      "first_reported": "2027-01-01",
+      "id": "d41d2f4527ba"
     }
   ],
   "_stats": {
-    "total_tokens": 1851022,
-    "total_cost": 117.66373999999998
+    "total_tokens": 1869210,
+    "total_cost": 118.83421999999997
   }
 }
